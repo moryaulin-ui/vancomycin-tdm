@@ -787,6 +787,315 @@
       background: #27354d;
       opacity: 1;
     }
+
+    /* Batch 9: Non-HD Assessment Header, Demographics Card, Doses Given Card & LD Panel */
+    .pk-top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0.25rem 0 0.1rem;
+    }
+    .pk-top-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--slate-900);
+      flex-wrap: wrap;
+    }
+    .pk-top-sub {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--slate-400);
+      margin-left: 0.2rem;
+    }
+    .pk-demo-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-left: 3.5px solid var(--blue-500);
+      border-radius: 0.75rem;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.05);
+      overflow: hidden;
+    }
+    .pk-demo-hd {
+      padding: 0.9rem 1.4rem;
+      border-bottom: 1px solid var(--slate-100);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .pk-demo-hd-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #1e3a5f;
+    }
+    .pk-demo-hd-sub {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--blue-600);
+    }
+    .pk-demo-top-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+      align-items: stretch;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--slate-200);
+      margin-bottom: 0.9rem;
+    }
+    @media (max-width: 720px) { .pk-demo-top-grid { grid-template-columns: 1fr; } }
+    .pk-bmi-panel {
+      background: #fafcff;
+      border: 1px solid var(--slate-200);
+      border-radius: 0.65rem;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.7rem;
+    }
+    .pk-bmi-panel-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--slate-600);
+    }
+    .pk-bmi-kpi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.7rem;
+    }
+    .pk-bmi-kpi {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 0.5rem;
+      padding: 0.65rem 0.5rem;
+      text-align: center;
+    }
+    .pk-bmi-kpi .k { font-size: 0.72rem; color: var(--slate-500); font-weight: 700; }
+    .pk-bmi-kpi .v { font-size: 1.55rem; font-weight: 800; color: var(--blue-600); line-height: 1.25; }
+    .pk-bmi-kpi .u { font-size: 0.7rem; color: var(--slate-400); }
+    .pk-obesity-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--slate-600);
+    }
+    .pk-right-stack {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+    .pk-icu-box {
+      border: 1px solid var(--slate-200);
+      border-radius: 0.5rem;
+      padding: 0.6rem 0.85rem;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--slate-700);
+      cursor: pointer;
+    }
+    .pk-icu-box.active {
+      background: var(--rose-50);
+      border-color: var(--rose-300);
+      color: var(--rose-700);
+    }
+    .pk-smart-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 0.6rem;
+      padding: 0.75rem 0.95rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .pk-smart-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #92400e;
+    }
+    .pk-smart-model {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #451a03;
+      margin-top: 2px;
+    }
+    .btn-adopt-model {
+      background: #d97706;
+      color: #fff;
+      border: none;
+      border-radius: 0.4rem;
+      padding: 0.48rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 1px 3px rgba(180,83,9,0.3);
+    }
+    .btn-adopt-model:hover { background: #b45309; }
+    .pk-demo-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem 1.8rem;
+    }
+    @media (max-width: 700px) { .pk-demo-fields { grid-template-columns: 1fr; } }
+    .pk-demo-field-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid var(--slate-100);
+    }
+    .pk-demo-field-row .lbl {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--slate-700);
+      white-space: nowrap;
+    }
+    .pk-demo-field-row .ctrl {
+      width: 155px;
+      flex-shrink: 0;
+    }
+    .unit-badge-gray {
+      background: #94a3b8;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0 0.65rem;
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .input-readonly-gray {
+      background: var(--slate-50) !important;
+      color: var(--slate-500) !important;
+      cursor: not-allowed;
+      font-weight: 700;
+      text-align: right;
+    }
+    .pk-formula-chip {
+      background: #f0f6ff;
+      border: 1px solid #dbeafe;
+      color: #1d4ed8;
+      border-radius: 0.4rem;
+      padding: 0.42rem 0.65rem;
+      font-size: 0.77rem;
+      text-align: center;
+      margin-top: 0.35rem;
+      line-height: 1.45;
+    }
+    .pk-formula-chip .trust-warn {
+      color: #d97706;
+      font-weight: 800;
+    }
+    .pk-ld-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 0.6rem;
+      padding: 0.75rem 0.95rem;
+      margin: 0.35rem 0;
+    }
+    .pk-ld-details {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed #fcd34d;
+    }
+    .pk-dual-panel {
+      background: #f8fafc;
+      border: 1px solid var(--slate-200);
+      border-radius: 0.55rem;
+      padding: 0.5rem 0.85rem;
+      margin-bottom: 0.35rem;
+    }
+    .init-ld-preview-card {
+      background: #f8fafc;
+      border: 1px solid var(--indigo-200);
+      border-radius: 0.6rem;
+      padding: 0.85rem 1rem;
+    }
+    .init-ld-preview-hd {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Batch 9 Supplement: Actual DateTime LD/MD1 & Sampling Cross-Reference */
+    .pk-ld-dt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+    }
+    @media (max-width: 640px) { .pk-ld-dt-grid { grid-template-columns: 1fr; } }
+    .pk-ld-interval-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      background: #fff;
+      border: 1px solid #fcd34d;
+      border-radius: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.79rem;
+      color: var(--slate-800);
+    }
+    .pk-ld-interval-bar.is-danger { background: var(--rose-50); border-color: var(--rose-300); color: var(--rose-700); }
+    .pk-ld-interval-bar.is-warn { background: var(--orange-50); border-color: var(--orange-200); color: var(--orange-800); }
+    .pk-ld-interval-bar.is-ok { background: var(--emerald-50); border-color: var(--emerald-200); color: var(--emerald-700); }
+    .pk-sample-dt-box {
+      background: #f0f6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 0.5rem;
+      padding: 0.55rem 0.8rem;
+      margin: 0.2rem 0 0.5rem;
+      font-size: 0.78rem;
+      color: var(--slate-700);
+    }
+    .pk-sample-dt-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .pk-sample-dt-row input[type="datetime-local"] {
+      padding: 0.36rem 0.55rem;
+      border: 1px solid var(--blue-200);
+      border-radius: 0.375rem;
+      font-size: 0.82rem;
+      background: #fff;
+      color: var(--slate-800);
+    }
+    .pk-sample-dt-meta {
+      margin-top: 0.32rem;
+      color: #1e40af;
+      font-size: 0.75rem;
+      line-height: 1.45;
+    }
+    .pk-ld-alert-inline {
+      border-radius: 0.45rem;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.78rem;
+      border-left: 4px solid;
+      line-height: 1.45;
+    }
   </style>
 </head>
 <body>
@@ -845,7 +1154,7 @@
               </div>
               <div class="input-ctrl-col">
                 <div class="input-group">
-                  <input type="number" id="ptAge" value="50" min="0" max="120" oninput="syncAndRecalc()" />
+                  <input type="number" id="ptAge" value="65" min="0" max="120" oninput="syncAndRecalc()" />
                   <span class="unit-badge">歲</span>
                 </div>
               </div>
@@ -856,7 +1165,7 @@
               <div class="input-ctrl-col">
                 <select class="select-plain" id="ptSex" onchange="syncAndRecalc()">
                   <option value="M">男性 (Male)</option>
-                  <option value="F">女性 (Female)</option>
+                  <option value="F" selected>女性 (Female)</option>
                 </select>
               </div>
             </div>
@@ -865,7 +1174,7 @@
               <div class="input-label-col"><div class="input-label">身高 (Height)</div></div>
               <div class="input-ctrl-col">
                 <div class="input-group">
-                  <input type="number" id="ptHeight" value="175" min="80" max="230" step="0.5" oninput="syncAndRecalc()" />
+                  <input type="number" id="ptHeight" value="160" min="80" max="230" step="0.5" oninput="syncAndRecalc()" />
                   <span class="unit-badge">cm</span>
                 </div>
               </div>
@@ -877,7 +1186,7 @@
               </div>
               <div class="input-ctrl-col">
                 <div class="input-group">
-                  <input type="number" id="ptWeight" value="75" min="20" max="300" step="0.1" oninput="syncAndRecalc()" />
+                  <input type="number" id="ptWeight" value="65" min="20" max="300" step="0.1" oninput="syncAndRecalc()" />
                   <span class="unit-badge">kg</span>
                 </div>
               </div>
@@ -1018,6 +1327,20 @@
             </div>
             <!-- 查表索引結果對照（Vancomycin_Dosing_Database.csv） -->
             <div class="formula-hint-box" id="initTableLookupBox"></div>
+
+            <!-- 初次給藥負荷劑量動態曲線預覽（LD + MD vs 純 MD 對照） -->
+            <div class="init-ld-preview-card" id="initLDPreviewCard">
+              <div class="init-ld-preview-hd">
+                <strong style="font-size:0.86rem;color:var(--indigo-700);">📈 負荷劑量動態曲線預覽（25–30 mg/kg ABW，單次上限 3,000 mg）</strong>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+                  <button type="button" id="initLd25Btn" class="btn btn-indigo" style="padding:3px 9px;font-size:0.74rem;" onclick="setInitLdMgKg(25)">25 mg/kg</button>
+                  <button type="button" id="initLd30Btn" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="setInitLdMgKg(30)">30 mg/kg</button>
+                  <button type="button" class="btn btn-blue" style="padding:3px 10px;font-size:0.74rem;" onclick="sendInitLDToPK()">帶入非洗腎動態圖完整模擬 →</button>
+                </div>
+              </div>
+              <div id="initLDPreviewMetrics" style="font-size:0.78rem;color:var(--slate-700);margin-bottom:0.45rem;"></div>
+              <div id="initLDPreviewSvg"></div>
+            </div>
           </div>
         </div>
 
@@ -1074,27 +1397,141 @@
          分頁 2：非洗腎病人評估
          ==================================================================== -->
     <section id="tab-pk" class="space-y-6 hidden">
-      <!-- 2.1 標題＋採血點模式 Segmented -->
-      <div class="card">
-        <div class="card-hd">
-          <span>非洗腎病人動態 PK / Bayesian 評估</span>
-          <div class="segmented" role="tablist" aria-label="採血點模式">
-            <button id="seg-0" onclick="setSampleMode(0)">0 點（先驗）</button>
-            <button id="seg-1" class="active" onclick="setSampleMode(1)">1 點（Bayesian MAP）</button>
-            <button id="seg-2" onclick="setSampleMode(2)">2 點（Sawchuk-Zaske）</button>
-          </div>
+      <!-- 2.1 標題列＋右側 segmented「單採血點評估／雙採血點評估」 -->
+      <div class="pk-top-header">
+        <div class="pk-top-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="2 12 6 12 9 3 15 21 18 12 22 12"/></svg>
+          <span>非洗腎病人動態評估</span>
+          <span class="pk-top-sub">(Non-HD Dynamic Assessment)</span>
         </div>
-        <div class="card-bd space-y-3">
-          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-            <span style="font-size:0.78rem;color:var(--slate-500);font-weight:700;">快速範例：</span>
-            <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;" onclick="loadCasePreset('case3')">案例3 ICU MAP</button>
-            <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;" onclick="loadCasePreset('case4')">案例4 雙點 SZ</button>
-            <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;" onclick="loadCasePreset('case6')">案例6 Q8→Q12</button>
-            <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;" onclick="loadCasePreset('case7')">案例7 Q12→Q8</button>
-            <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;" onclick="loadCasePreset('case8')">案例8 Q8→Q6</button>
-            <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;" onclick="loadCasePreset('case13')">案例13 ClinCalc</button>
+        <div class="segmented" role="tablist" aria-label="採血點評估模式">
+          <button type="button" id="seg-single" class="active" onclick="setSampleMode(1)">單採血點評估</button>
+          <button type="button" id="seg-dual" onclick="setSampleMode(2)">雙採血點評估</button>
+        </div>
+      </div>
+
+      <!-- 快速範例帶入列 -->
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:0.75rem;">
+        <span style="font-size:0.76rem;color:var(--slate-500);font-weight:700;">快速範例：</span>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('default')">截圖預設</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;border-color:#d97706;color:#92400e;background:#fffbeb;" onclick="loadCasePreset('ld_stat')">LD 1/2 03:00→09:00</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('case3')">案例3 ICU MAP</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('case4')">案例4 雙點 SZ</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('case6')">案例6 Q8→Q12</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('case7')">案例7 Q12→Q8</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('case8')">案例8 Q8→Q6</button>
+        <button type="button" class="btn btn-outline" style="padding:3px 9px;font-size:0.74rem;" onclick="loadCasePreset('case13')">案例13 ClinCalc</button>
+      </div>
+
+      <!-- 2.2 病患基本特徵卡 (Patient Demographics) -->
+      <div class="pk-demo-card">
+        <div class="pk-demo-hd">
+          <span class="pk-demo-hd-title">病患基本特徵 (Patient Demographics)</span>
+          <span class="pk-demo-hd-sub">Cockcroft-Gault &amp; BMI</span>
+        </div>
+        <div class="card-bd">
+          <!-- 上半：左 BMI/CrCl 迷你卡＋肥胖分級徽章；右 ICU 勾選＋黃色智慧建議框＋橘鈕 -->
+          <div class="pk-demo-top-grid">
+            <div class="pk-bmi-panel">
+              <div class="pk-bmi-panel-title">身體質量指數與肌酸酐清除率</div>
+              <div class="pk-bmi-kpi-grid">
+                <div class="pk-bmi-kpi">
+                  <div class="k">BMI</div>
+                  <div class="v mono" id="pkBmiVal">25.4</div>
+                  <div class="u">kg/m²</div>
+                </div>
+                <div class="pk-bmi-kpi">
+                  <div class="k">CrCl</div>
+                  <div class="v mono" id="pkCrclKpiVal">50.8</div>
+                  <div class="u">mL/min</div>
+                </div>
+              </div>
+              <div class="pk-obesity-row">
+                <span>肥胖分級：</span>
+                <span class="badge b-amber" id="pkObesityBadge">Overweight (過重)</span>
+              </div>
+            </div>
+
+            <div class="pk-right-stack">
+              <div>
+                <div style="font-size:0.8rem;font-weight:700;color:var(--slate-600);margin-bottom:0.4rem;">臨床重症狀態判定</div>
+                <label class="pk-icu-box" id="pkIcuBox">
+                  <input type="checkbox" id="pkICU" onchange="syncDemoFromPK()" />
+                  <span>病患目前處於 ICU / 重症監護狀態 (Critically Ill)</span>
+                </label>
+              </div>
+
+              <div class="pk-smart-box">
+                <div style="flex:1;min-width:170px;">
+                  <div class="pk-smart-title">智慧建議先驗族群模型：</div>
+                  <div class="pk-smart-model" id="pkSmartModelText">Buelga Model (常規住院病人首選)</div>
+                  <div style="font-size:0.71rem;color:#92400e;margin-top:2px;" id="pkSmartModelReason"></div>
+                </div>
+                <button type="button" class="btn-adopt-model" onclick="adoptRecommendedModel()">採用建議模型</button>
+              </div>
+            </div>
           </div>
-          <div class="formula-hint-box" id="pkPatientSummary"></div>
+
+          <!-- 下半：性別 / 年齡 / 身高 / 體重 / SCr / 動態計算 CrCl（兩欄排列，藍色單位徽章） -->
+          <div class="pk-demo-fields">
+            <div class="pk-demo-field-row">
+              <span class="lbl">生理性別 (Gender):</span>
+              <div class="ctrl">
+                <select class="select-plain" id="pkSex" onchange="syncDemoFromPK()">
+                  <option value="F" selected>女性 (Female)</option>
+                  <option value="M">男性 (Male)</option>
+                </select>
+              </div>
+            </div>
+            <div class="pk-demo-field-row">
+              <span class="lbl">病患年齡 (Age):</span>
+              <div class="ctrl">
+                <div class="input-group">
+                  <input type="number" id="pkAge" value="65" min="0" max="120" style="text-align:right;" oninput="syncDemoFromPK()" />
+                  <span class="unit-badge">歲</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pk-demo-field-row">
+              <span class="lbl">身高 (Height):</span>
+              <div class="ctrl">
+                <div class="input-group">
+                  <input type="number" id="pkHeight" value="160" min="80" max="230" step="0.5" style="text-align:right;" oninput="syncDemoFromPK()" />
+                  <span class="unit-badge">cm</span>
+                </div>
+              </div>
+            </div>
+            <div class="pk-demo-field-row">
+              <span class="lbl">體重 (Weight):</span>
+              <div class="ctrl">
+                <div class="input-group">
+                  <input type="number" id="pkWeight" value="65" min="20" max="300" step="0.1" style="text-align:right;" oninput="syncDemoFromPK()" />
+                  <span class="unit-badge">kg</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pk-demo-field-row">
+              <span class="lbl">血清肌酸酐 (Scr):</span>
+              <div class="ctrl">
+                <div class="input-group">
+                  <input type="number" id="pkScr" value="1" min="0.1" max="20" step="0.01" style="text-align:right;" oninput="syncDemoFromPK()" />
+                  <span class="unit-badge">mg/dL</span>
+                </div>
+              </div>
+            </div>
+            <div class="pk-demo-field-row">
+              <span class="lbl">動態計算 CrCl:</span>
+              <div class="ctrl">
+                <div class="input-group">
+                  <input type="text" id="pkCrclReadonly" class="input-readonly-gray" value="50.8" readonly />
+                  <span class="unit-badge-gray">mL/min</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="pkCrclNoteLine" style="font-size:0.74rem;color:var(--blue-600);text-align:right;margin-top:0.35rem;"></div>
         </div>
       </div>
 
@@ -1102,182 +1539,260 @@
       <div id="pkBlockAlert" class="alert-box alert-rose hidden"></div>
 
       <div id="pkMainWrap" class="space-y-6">
-        <!-- 2.2 給藥療程與實測輸入 -->
+        <!-- 2.3 給藥療程與實測輸入 (Doses Given) 深色標題卡 -->
         <div class="card">
           <div class="card-hd">
-            <span>給藥療程、先驗模型與 TDM 實測輸入</span>
-            <span class="badge b-blue" id="pkModeBadge">1 點：Bayesian MAP</span>
+            <span>給藥療程與實測輸入 (Doses Given)</span>
+            <span style="font-size:0.8rem;color:#cbd5e1;font-weight:600;" id="pkModeBadge">單採血點評估</span>
           </div>
-          <div class="card-bd space-y-4">
+          <div class="card-bd space-y-3">
+            <!-- 適應症與波谷濃度目標下拉 (10 分類) -->
             <div class="input-row">
               <div class="input-label-col">
-                <div class="input-label">族群先驗模型（CL / Vd）</div>
-                <div class="input-hint">預設依 ClinCalc 門檻自動選用（已修正原碼 Vd 標籤與算式一致）</div>
+                <div class="input-label">適應症與波谷濃度目標 (Infection &amp; Target):</div>
               </div>
-              <div class="input-ctrl-col" style="width:310px;">
-                <select class="select-plain" id="pkModelSelect" onchange="recalcPK()">
-                  <option value="auto">自動判斷（ClinCalc 四先驗順序）</option>
-                  <option value="Buelga">Buelga 2005 — Vd 0.98 L/kg（一般成人）</option>
-                  <option value="Roberts">Roberts 2011 — Vd 1.53 L/kg（ICU 且 BMI&lt;30）</option>
-                  <option value="Adane">Adane 2015 — Vd 0.51 L/kg（非ICU 且 BMI&gt;40, ≥120kg）</option>
-                  <option value="Masich">Masich 2020 — Vd 0.78 L/kg（ICU 且 BMI≥30, &gt;100kg）</option>
-                </select>
+              <div class="input-ctrl-col" style="width:320px;">
+                <select class="select-plain" id="pkIndication" onchange="syncIndicationFromPK()"></select>
+                <div class="pk-formula-chip" id="pkTargetHintBox">目標 Ctrough = 10 - 15 μg/mL（非侵入性/表淺感染）</div>
               </div>
             </div>
 
+            <!-- 臨床菌株最低抑菌濃度 MIC 下拉 -->
             <div class="input-row">
-              <div class="input-label-col"><div class="input-label">現行單次劑量 (Current Dose)</div></div>
-              <div class="input-ctrl-col">
+              <div class="input-label-col">
+                <div class="input-label">臨床菌株最低抑菌濃度 (Pathogen MIC Target):</div>
+              </div>
+              <div class="input-ctrl-col" style="width:320px;">
+                <select class="select-plain" id="pkMicSelect" onchange="syncMicFromPK()">
+                  <option value="0.5">MIC = 0.5 μg/mL（高敏感菌株）</option>
+                  <option value="1" selected>MIC = 1.0 μg/mL (預設常規菌株值)</option>
+                  <option value="1.5">MIC = 1.5 μg/mL</option>
+                  <option value="2">MIC = 2.0 μg/mL（高 MIC，須審慎評估替代藥物）</option>
+                </select>
+                <div class="pk-formula-chip">臨床決策依據：<strong class="mono">AUC24 / MIC ≥ 400</strong>（目標 400–600）</div>
+              </div>
+            </div>
+
+            <!-- CL 估算公式 (Clearance Prior) -->
+            <div class="input-row">
+              <div class="input-label-col">
+                <div class="input-label">CL 估算公式 (Clearance Prior):</div>
+              </div>
+              <div class="input-ctrl-col" style="width:320px;">
+                <select class="select-plain" id="pkCLModel" onchange="recalcPK()">
+                  <option value="Buelga" selected>Buelga Model (一般成人/血液腫瘤首選)</option>
+                  <option value="Adane">Adane Model (極重度肥胖非 ICU)</option>
+                  <option value="Roberts">Roberts Model (重症 ICU 且 BMI &lt; 30)</option>
+                  <option value="Masich">Masich Model (重症合併肥胖 ICU)</option>
+                  <option value="Bauer">Bauer Model (標準常規經驗公式)</option>
+                  <option value="Matzke">Matzke Model (傳統腎功能線性迴歸)</option>
+                </select>
+                <div class="pk-formula-chip mono" id="pkCLFormulaBox"></div>
+              </div>
+            </div>
+
+            <!-- Vd 估算公式 (Vd Prior) -->
+            <div class="input-row">
+              <div class="input-label-col">
+                <div class="input-label">Vd 估算公式 (Vd Prior):</div>
+              </div>
+              <div class="input-ctrl-col" style="width:320px;">
+                <select class="select-plain" id="pkVdModel" onchange="onVdModelChange()">
+                  <option value="Buelga" selected>Buelga Vd (0.98 L/kg)</option>
+                  <option value="Adane">Adane Vd (0.51 L/kg)</option>
+                  <option value="Roberts">Roberts Vd (1.53 L/kg)</option>
+                  <option value="Masich">Masich Vd (0.78 L/kg)</option>
+                  <option value="Bauer">Bauer Vd (0.70 L/kg)</option>
+                  <option value="Matzke">Matzke Vd (CrCl&gt;60: 0.72 / ≤60: 0.89 L/kg)</option>
+                  <option value="custom">自訂 Vd 係數 (Custom L/kg)</option>
+                </select>
+                <div class="pk-formula-chip mono" id="pkVdFormulaBox"></div>
+                <div id="pkCustomVdInline" class="hidden" style="margin-top:0.35rem;">
+                  <div class="input-group">
+                    <input type="number" id="pkCustomVd" placeholder="例 0.70" step="0.05" min="0.2" max="3" style="text-align:right;" oninput="recalcPK()" />
+                    <span class="unit-badge">L/kg</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 貝氏擬合信任度 (Bayesian Weight) -->
+            <div class="input-row">
+              <div class="input-label-col">
+                <div class="input-label">貝氏擬合信任度 (Bayesian Weight):</div>
+              </div>
+              <div class="input-ctrl-col" style="width:320px;">
+                <select class="select-plain" id="pkBayesWeight" onchange="recalcPK()">
+                  <option value="standard" selected>標準平衡 (Standard / 1.0× σ)</option>
+                  <option value="moderate">適度信任實測值 (Moderate Trust / 0.5× σ)</option>
+                  <option value="trustObs">高度信任實測值 (Trust Observation)</option>
+                  <option value="trustPrior">保守信任先驗 (Trust Prior / 2.0× σ)</option>
+                </select>
+                <div class="pk-formula-chip" id="pkBayesHintBox"></div>
+              </div>
+            </div>
+
+            <!-- 單次劑量 / 給藥間隔 Tau / 輸注時間 Tinf -->
+            <div class="input-row">
+              <div class="input-label-col"><div class="input-label">單次劑量 (Dose):</div></div>
+              <div class="input-ctrl-col" style="width:240px;">
                 <div class="input-group">
-                  <input type="number" id="pkDose" value="1000" step="250" oninput="recalcPK()" />
+                  <input type="number" id="pkDose" value="1000" step="250" min="250" max="4000" style="text-align:right;" oninput="recalcPK()" />
                   <span class="unit-badge">mg</span>
                 </div>
               </div>
             </div>
 
             <div class="input-row">
-              <div class="input-label-col"><div class="input-label">現行給藥間隔 (<span class="abbr-tip" data-tip="給藥頻次間隔（小時）。">Tau</span>)</div></div>
-              <div class="input-ctrl-col">
-                <select class="select-plain" id="pkTau" onchange="recalcPK()">
-                  <option value="6">Q6H（每 6 小時）</option>
-                  <option value="8">Q8H（每 8 小時）</option>
-                  <option value="12" selected>Q12H（每 12 小時）</option>
-                  <option value="18">Q18H（每 18 小時）</option>
-                  <option value="24">Q24H（每 24 小時）</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="input-row">
-              <div class="input-label-col">
-                <div class="input-label">輸注時間 (<span class="abbr-tip" data-tip="建議 ≤10–15 mg/min 且至少 1 小時；>1000 mg 每多 500 mg 延長 0.5 小時。">Tinf</span>)</div>
-                <div id="pkInfWarn" class="input-hint">建議 1–3 小時</div>
-              </div>
-              <div class="input-ctrl-col">
+              <div class="input-label-col"><div class="input-label">給藥間隔 (Dosing Interval - <span class="abbr-tip" data-tip="兩劑開始輸注之間的時間間隔（小時），如 Q12H 為 12 hr。">Tau</span>):</div></div>
+              <div class="input-ctrl-col" style="width:240px;">
                 <div class="input-group">
-                  <input type="number" id="pkTinf" value="1" min="0.5" max="6" step="0.5" oninput="recalcPK()" />
+                  <input type="number" id="pkTau" value="12" min="4" max="72" step="1" style="text-align:right;" oninput="onPkTauChange()" />
                   <span class="unit-badge">hr</span>
                 </div>
               </div>
             </div>
 
             <div class="input-row">
-              <div class="input-label-col"><div class="input-label">前序劑量狀態</div><div class="input-hint">穩態與抽血劑次請於下方「穩定與採樣狀態」區塊設定</div></div>
-              <div class="input-ctrl-col" style="width:auto;flex:1;">
-                <div class="check-row">
-                  <label class="check-item"><input type="checkbox" id="pkHadLD" onchange="recalcPK()" /> 首劑曾給予 Loading Dose（動態圖表第 1 劑套用 LD）</label>
+              <div class="input-label-col"><div class="input-label">輸注時間 (Duration of infusion - <span class="abbr-tip" data-tip="建議輸注速率 ≤10–15 mg/min 且至少 1 小時；>1000 mg 每多 500 mg 延長 0.5 小時。">Tinf</span>):</div></div>
+              <div class="input-ctrl-col" style="width:240px;">
+                <div class="input-group">
+                  <input type="number" id="pkTinf" value="1" min="0.5" max="6" step="0.5" style="text-align:right;" oninput="recalcPK()" />
+                  <span class="unit-badge">hr</span>
                 </div>
+                <div id="pkInfWarn" class="input-hint" style="text-align:right;">💡 當前劑量建議輸注時間為 1 hr</div>
               </div>
             </div>
 
-            <!-- 濃度點 1 -->
-            <div id="pkPoint1Wrap">
-              <div class="input-row">
-                <div class="input-label-col">
-                  <div class="input-label">實測濃度 1（C1）</div>
-                  <div class="input-hint">1 點為 Bayesian MAP；2 點須 C1（Peak）&gt; C2（Trough）</div>
+            <!-- 黃色勾選列：初次給藥前已給予負荷劑量 (Loading Dose Given)? -->
+            <div class="pk-ld-box">
+              <label class="check-item" style="font-weight:700;color:var(--slate-800);width:100%;">
+                <input type="checkbox" id="pkHadLD" onchange="onTogglePkLD()" />
+                <span>初次給藥前已給予負荷劑量 (Loading Dose Given)?</span>
+              </label>
+
+              <div id="pkLDDetails" class="pk-ld-details hidden space-y-3">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+                  <span style="font-size:0.78rem;font-weight:700;color:#92400e;">負荷劑量實際日期時間評估（疊加原理納入曲線、殘餘濃度、穩態判定、MAP/AUC/停藥模擬與 SOAP）</span>
+                  <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                    <button type="button" class="btn btn-outline" style="padding:2px 8px;font-size:0.72rem;" onclick="applyLDStatExample()">1/2 03:00→09:00</button>
+                    <button type="button" class="btn btn-outline" style="padding:2px 8px;font-size:0.72rem;" onclick="alignMD1ToTau()">依 Tau 對齊 MD₁</button>
+                    <button type="button" class="btn btn-outline" style="padding:2px 8px;font-size:0.72rem;" onclick="applySuggestedPkLD(25)">帶入 25 mg/kg</button>
+                    <button type="button" class="btn btn-outline" style="padding:2px 8px;font-size:0.72rem;" onclick="applySuggestedPkLD(30)">帶入 30 mg/kg</button>
+                  </div>
                 </div>
-                <div class="input-ctrl-col">
+
+                <!-- 實際日期時間設定 (datetime-local) -->
+                <div class="pk-ld-dt-grid">
+                  <div>
+                    <label for="pkLDDateTime" style="font-size:0.75rem;font-weight:700;color:var(--slate-700);">負荷劑量給予日期時間 (LD stat Start)</label>
+                    <input type="datetime-local" id="pkLDDateTime" class="select-plain mono" value="2027-01-02T03:00" style="margin-top:3px;" oninput="onPkLDDateTimeChange()" onchange="onPkLDDateTimeChange()" />
+                  </div>
+                  <div>
+                    <label for="pkMD1DateTime" style="font-size:0.75rem;font-weight:700;color:var(--slate-700);">維持劑量第一劑開始日期時間 (MD₁ Start)</label>
+                    <input type="datetime-local" id="pkMD1DateTime" class="select-plain mono" value="2027-01-02T09:00" style="margin-top:3px;" oninput="onPkLDDateTimeChange()" onchange="onPkLDDateTimeChange()" />
+                  </div>
+                </div>
+
+                <!-- 自動計算實際間隔與殘餘濃度狀態列 -->
+                <div class="pk-ld-interval-bar is-ok" id="pkLDIntervalBar">
+                  <div>
+                    <strong>實際間隔 (LD → MD₁)：</strong><span class="mono" style="font-weight:800;" id="pkLDIntervalDisplay">6.0 hr</span>
+                    <span style="margin-left:8px;font-size:0.74rem;color:var(--slate-600);">（LD 輸注完後經過：<span class="mono" id="pkLDPostInfDisplay">4.0 hr</span>｜MD₁ 前殘餘 <span class="mono" id="pkLDResConcDisplay">--</span>）</span>
+                  </div>
+                  <span class="badge b-emerald" id="pkLDIntervalBadge">合理銜接</span>
+                </div>
+
+                <div class="grid-3">
+                  <div>
+                    <label style="font-size:0.75rem;font-weight:700;color:var(--slate-700);">負荷劑量 (LD Dose)</label>
+                    <div class="input-group" style="margin-top:3px;">
+                      <input type="number" id="pkLDDose" value="1750" min="500" max="4000" step="250" style="text-align:right;" oninput="recalcPK()" />
+                      <span class="unit-badge">mg</span>
+                    </div>
+                  </div>
+                  <div>
+                    <label style="font-size:0.75rem;font-weight:700;color:var(--slate-700);">LD 輸注時間 (LD Tinf)</label>
+                    <div class="input-group" style="margin-top:3px;">
+                      <input type="number" id="pkLDTinf" value="2" min="0.5" max="6" step="0.5" style="text-align:right;" oninput="recalcPK()" />
+                      <span class="unit-badge">hr</span>
+                    </div>
+                  </div>
+                  <div>
+                    <label style="font-size:0.75rem;font-weight:700;color:var(--slate-700);">實際間隔 Δt (自動計算)</label>
+                    <div class="input-group" style="margin-top:3px;">
+                      <input type="text" id="pkLDInterval" class="input-readonly-gray mono" value="6.0" readonly />
+                      <span class="unit-badge-gray">hr</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="pkLDIntervalAlert" class="hidden"></div>
+                <div id="pkLDSummaryLine" style="font-size:0.76rem;color:#78350f;line-height:1.55;"></div>
+              </div>
+            </div>
+
+            <!-- 雙採血點專屬：測得波峰濃度 + T1 -->
+            <div id="pkPeakWrap" class="pk-dual-panel hidden">
+              <div class="input-row">
+                <div class="input-label-col"><div class="input-label">測得波峰濃度 (Measured Peak):</div></div>
+                <div class="input-ctrl-col" style="width:240px;">
                   <div class="input-group">
-                    <input type="number" id="pkC1" value="15.0" step="0.1" oninput="recalcPK()" />
-                    <span class="unit-badge">mg/L</span>
+                    <input type="number" id="pkPeak" value="32" step="0.1" min="0" style="text-align:right;" oninput="recalcPK()" />
+                    <span class="unit-badge">μg/mL</span>
                   </div>
                 </div>
               </div>
-              <div class="input-row">
-                <div class="input-label-col"><div class="input-label">採血時間 1（自該劑開始輸注起算）與標記</div></div>
-                <div class="input-ctrl-col" style="width:310px;display:flex;gap:6px;">
-                  <div class="input-group" style="flex:1;">
-                    <input type="number" id="pkT1" value="11.5" step="0.1" oninput="recalcPK()" />
+              <div class="input-row" style="border-bottom:none;">
+                <div class="input-label-col"><div class="input-label">輸注開始至測得波峰的時間 (T1):</div></div>
+                <div class="input-ctrl-col" style="width:240px;">
+                  <div class="input-group">
+                    <input type="number" id="pkT1" value="2" step="0.1" min="0.5" style="text-align:right;" oninput="recalcPK()" />
                     <span class="unit-badge">hr</span>
                   </div>
-                  <select class="select-plain" id="pkType1" style="width:110px;" onchange="recalcPK()">
-                    <option value="trough">Trough</option>
-                    <option value="peak">Peak</option>
-                    <option value="random">Random</option>
-                  </select>
+                  <div class="input-hint" id="pkT1Hint" style="text-align:right;">建議輸注結束後 ≥1 小時 (Tinf + 1 = 2 hr)</div>
+                </div>
+              </div>
+              <div id="pkSampleT1DTWrap" class="pk-sample-dt-box hidden">
+                <div class="pk-sample-dt-row">
+                  <label for="pkSampleT1DT" style="font-weight:700;color:#1e3a8a;">Peak 實際採血日期時間對照：</label>
+                  <input type="datetime-local" id="pkSampleT1DT" class="mono" onchange="onSampleDTChange('peak')" />
+                </div>
+                <div class="pk-sample-dt-meta" id="pkSampleT1Meta"></div>
+              </div>
+            </div>
+
+            <!-- 測得波谷濃度 + T2（單雙點皆顯示；留空自動走 0 點族群先驗） -->
+            <div class="input-row">
+              <div class="input-label-col">
+                <div class="input-label">測得波谷濃度 (Measured Trough):</div>
+                <div class="input-hint">留空時自動採 0 點族群先驗估計</div>
+              </div>
+              <div class="input-ctrl-col" style="width:240px;">
+                <div class="input-group">
+                  <input type="number" id="pkTrough" value="14" step="0.1" min="0" placeholder="留空=先驗" style="text-align:right;" oninput="recalcPK()" />
+                  <span class="unit-badge">μg/mL</span>
                 </div>
               </div>
             </div>
 
-            <!-- 濃度點 2 -->
-            <div id="pkPoint2Wrap" class="hidden">
-              <div class="input-row">
-                <div class="input-label-col"><div class="input-label">實測濃度 2（C2，Sawchuk-Zaske 第二點）</div></div>
-                <div class="input-ctrl-col">
-                  <div class="input-group">
-                    <input type="number" id="pkC2" value="11.0" step="0.1" oninput="recalcPK()" />
-                    <span class="unit-badge">mg/L</span>
-                  </div>
+            <div class="input-row">
+              <div class="input-label-col"><div class="input-label">輸注開始至測得波谷的時間 (T2):</div></div>
+              <div class="input-ctrl-col" style="width:240px;">
+                <div class="input-group">
+                  <input type="number" id="pkT2" value="11.5" step="0.1" min="0.5" style="text-align:right;" oninput="State.sampleT2BeforeMD1=false;State.sampleT2CustomAbsDT=null;recalcPK()" />
+                  <span class="unit-badge">hr</span>
                 </div>
-              </div>
-              <div class="input-row">
-                <div class="input-label-col"><div class="input-label">採血時間 2（須晚於時間 1）與標記</div></div>
-                <div class="input-ctrl-col" style="width:310px;display:flex;gap:6px;">
-                  <div class="input-group" style="flex:1;">
-                    <input type="number" id="pkT2" value="11.5" step="0.1" oninput="recalcPK()" />
-                    <span class="unit-badge">hr</span>
-                  </div>
-                  <select class="select-plain" id="pkType2" style="width:110px;" onchange="recalcPK()">
-                    <option value="trough">Trough</option>
-                    <option value="peak">Peak</option>
-                    <option value="random">Random</option>
-                  </select>
-                </div>
+                <div class="input-hint" id="pkT2Hint" style="text-align:right;">通常為給藥前 30 分鐘 (即 Tau - 0.5)</div>
               </div>
             </div>
-
-            <!-- 頻次轉換排程銜接條件輸入 -->
-            <details id="pkTransitionInputDetails">
-              <summary>頻次轉換排程銜接設定（填上一劑時間且新舊頻次不同時自動展開模擬）</summary>
-              <div style="margin-top:0.65rem;">
-                <div class="input-row">
-                  <div class="input-label-col"><div class="input-label">上一劑實際開始時間 (Tlast)</div><div class="input-hint">過渡首 24h AUC 自 Tlast 起算 [Tlast, Tlast+24h]</div></div>
-                  <div class="input-ctrl-col"><input type="time" id="pkLastTime" class="select-plain" value="" oninput="recalcPK()" /></div>
-                </div>
-                <div class="input-row">
-                  <div class="input-label-col"><div class="input-label">擬轉換新頻次</div></div>
-                  <div class="input-ctrl-col">
-                    <select class="select-plain" id="pkTargetNewTau" onchange="recalcPK()">
-                      <option value="auto">依最佳推薦自動帶入</option>
-                      <option value="24">Q24H（09:00）</option>
-                      <option value="12">Q12H（09:00 / 21:00）</option>
-                      <option value="8">Q8H（09:00 / 17:00 / 01:00）</option>
-                      <option value="6">Q6H（05:00 / 11:00 / 17:00 / 23:00）</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="check-row" style="margin:0.5rem 0;">
-                  <label class="check-item"><input type="checkbox" id="pkForceTrans" onchange="recalcPK()" /> 手動開啟排程銜接模擬</label>
-                  <label class="check-item"><input type="checkbox" id="pkUnlockStd" onchange="toggleStdTimesLock()" /> 解鎖微調院內標準給藥時間（預設鎖定）</label>
-                </div>
-                <div class="grid-4" style="margin-top:0.4rem;">
-                  <div><label style="font-size:0.74rem;font-weight:700;">Q24H</label><input type="text" id="stdQ24" class="select-plain" value="09:00" disabled oninput="recalcPK()" /></div>
-                  <div><label style="font-size:0.74rem;font-weight:700;">Q12H</label><input type="text" id="stdQ12" class="select-plain" value="09:00,21:00" disabled oninput="recalcPK()" /></div>
-                  <div><label style="font-size:0.74rem;font-weight:700;">Q8H</label><input type="text" id="stdQ8" class="select-plain" value="09:00,17:00,01:00" disabled oninput="recalcPK()" /></div>
-                  <div><label style="font-size:0.74rem;font-weight:700;">Q6H</label><input type="text" id="stdQ6" class="select-plain" value="05:00,11:00,17:00,23:00" disabled oninput="recalcPK()" /></div>
-                </div>
+            <div id="pkSampleT2DTWrap" class="pk-sample-dt-box hidden">
+              <div class="pk-sample-dt-row">
+                <label for="pkSampleT2DT" style="font-weight:700;color:#1e3a8a;">Trough 實際採血日期時間對照（可直填自動反推劑次與 T2）：</label>
+                <input type="datetime-local" id="pkSampleT2DT" class="mono" onchange="onSampleDTChange('trough')" />
               </div>
-            </details>
-
-            <!-- 進階覆寫（自訂 Vd / 手動指定 CrCl 驗證） -->
-            <details>
-              <summary>進階參數覆寫（自訂 Vd / 驗證對照指定 CrCl）</summary>
-              <div style="margin-top:0.65rem;">
-                <div class="input-row">
-                  <div class="input-label-col"><div class="input-label">自訂 Vd 覆寫（留空用先驗模型）</div></div>
-                  <div class="input-ctrl-col">
-                    <div class="input-group"><input type="number" id="pkCustomVd" placeholder="例 0.7" step="0.05" oninput="recalcPK()" /><span class="unit-badge">L/kg</span></div>
-                  </div>
-                </div>
-                <div class="input-row">
-                  <div class="input-label-col"><div class="input-label">手動指定 CrCl（僅供 ClinCalc 驗證對照）</div></div>
-                  <div class="input-ctrl-col">
-                    <div class="input-group"><input type="number" id="pkCrclOverride" placeholder="留空自動計算" step="1" oninput="syncAndRecalc()" /><span class="unit-badge">mL/min</span></div>
-                  </div>
-                </div>
-              </div>
-            </details>
+              <div class="pk-sample-dt-meta" id="pkSampleT2Meta"></div>
+            </div>
 
             <!-- 穩定與採樣狀態 (Steady State & TDM Sampling Status) -->
             <div class="ss-subcard" id="pkSteadyStateCard">
@@ -1311,10 +1826,56 @@
                     <input type="number" id="pkTdmDoseNum" value="3" min="1" max="30" step="1" style="text-align:right;" oninput="onTdmDoseNumChange()" />
                     <span class="unit-badge">劑</span>
                   </div>
-                  <div class="input-hint" style="text-align:right;">請輸入欲錨定非穩態公式的劑次 (例如: 1, 3)</div>
+                  <div class="input-hint" id="pkTdmDoseHint" style="text-align:right;">請輸入欲錨定非穩態公式的劑次 (例如: 1, 3)</div>
                 </div>
               </div>
             </div>
+
+            <!-- 頻次轉換排程銜接設定（條件展開） -->
+            <details id="pkTransitionInputDetails">
+              <summary>頻次轉換排程銜接設定（填上一劑時間且新舊頻次不同時自動展開模擬）</summary>
+              <div style="margin-top:0.65rem;">
+                <div class="input-row">
+                  <div class="input-label-col"><div class="input-label">上一劑實際開始時間 (Tlast)</div><div class="input-hint">過渡首 24h AUC 自 Tlast 起算 [Tlast, Tlast+24h]</div></div>
+                  <div class="input-ctrl-col"><input type="time" id="pkLastTime" class="select-plain" value="" oninput="recalcPK()" /></div>
+                </div>
+                <div class="input-row">
+                  <div class="input-label-col"><div class="input-label">擬轉換新頻次</div></div>
+                  <div class="input-ctrl-col">
+                    <select class="select-plain" id="pkTargetNewTau" onchange="recalcPK()">
+                      <option value="auto">依最佳推薦自動帶入</option>
+                      <option value="24">Q24H（09:00）</option>
+                      <option value="12">Q12H（09:00 / 21:00）</option>
+                      <option value="8">Q8H（09:00 / 17:00 / 01:00）</option>
+                      <option value="6">Q6H（05:00 / 11:00 / 17:00 / 23:00）</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="check-row" style="margin:0.5rem 0;">
+                  <label class="check-item"><input type="checkbox" id="pkForceTrans" onchange="recalcPK()" /> 手動開啟排程銜接模擬</label>
+                  <label class="check-item"><input type="checkbox" id="pkUnlockStd" onchange="toggleStdTimesLock()" /> 解鎖微調院內標準給藥時間（預設鎖定）</label>
+                </div>
+                <div class="grid-4" style="margin-top:0.4rem;">
+                  <div><label style="font-size:0.74rem;font-weight:700;">Q24H</label><input type="text" id="stdQ24" class="select-plain" value="09:00" disabled oninput="recalcPK()" /></div>
+                  <div><label style="font-size:0.74rem;font-weight:700;">Q12H</label><input type="text" id="stdQ12" class="select-plain" value="09:00,21:00" disabled oninput="recalcPK()" /></div>
+                  <div><label style="font-size:0.74rem;font-weight:700;">Q8H</label><input type="text" id="stdQ8" class="select-plain" value="09:00,17:00,01:00" disabled oninput="recalcPK()" /></div>
+                  <div><label style="font-size:0.74rem;font-weight:700;">Q6H</label><input type="text" id="stdQ6" class="select-plain" value="05:00,11:00,17:00,23:00" disabled oninput="recalcPK()" /></div>
+                </div>
+              </div>
+            </details>
+
+            <!-- 進階驗證對照指定 CrCl -->
+            <details>
+              <summary>進階設定（驗證對照手動指定 CrCl）</summary>
+              <div style="margin-top:0.65rem;">
+                <div class="input-row" style="border-bottom:none;">
+                  <div class="input-label-col"><div class="input-label">手動指定 CrCl（僅供 ClinCalc 驗證對照，留空自動計算）</div></div>
+                  <div class="input-ctrl-col">
+                    <div class="input-group"><input type="number" id="pkCrclOverride" placeholder="留空自動計算" step="1" oninput="syncDemoFromPK()" /><span class="unit-badge">mL/min</span></div>
+                  </div>
+                </div>
+              </div>
+            </details>
 
             <!-- 圖表展示給藥次數滑桿 (nDoses in Chart: 3 - 20 劑) -->
             <div class="ndose-slider-wrap">
@@ -1329,7 +1890,7 @@
             </div>
 
             <!-- 全寬藍計算鈕 -->
-            <button class="btn btn-blue btn-full" onclick="recalcPK(true)">🧮 評估非洗腎目前處方 (Calculate Non-HD)</button>
+            <button type="button" class="btn btn-blue btn-full" onclick="recalcPK(true)">🧮 評估非洗腎目前處方 (Calculate Non-HD)</button>
           </div>
         </div>
 
@@ -1414,7 +1975,9 @@
           <div class="card-bd" style="padding-top:0.25rem;">
             <div class="chart-regimen-heading" id="pkChartTitle">Vancomycin 1000 mg IVPB Q12hrs</div>
             <div class="chart-legend-row">
+              <span class="chart-legend-item" id="pkLegendLD" style="display:none;"><span class="legend-swatch" style="background:rgba(217,119,6,0.35);height:9px;border:1px solid #d97706;"></span>LD 負荷劑量</span>
               <span class="chart-legend-item"><span class="legend-swatch" style="background:#1d4ed8;"></span>個體預估 (Posterior)</span>
+              <span class="chart-legend-item" id="pkLegendNoLD" style="display:none;"><span class="legend-swatch" style="border-top:2px dashed #94a3b8;background:transparent;"></span>未給 LD 對照 (同時間 MD₁ 起)</span>
               <span class="chart-legend-item"><span class="legend-swatch" style="background:#059669;"></span>新處方 (New Regimen)</span>
               <span class="chart-legend-item"><span class="legend-swatch" style="background:rgba(16,185,129,0.28);height:9px;border:1px dashed #10b981;"></span><span id="pkLegendBand">目標谷濃度參考帶 10–15 mcg/mL（AUC/MIC 為主目標）</span></span>
               <span class="chart-legend-item"><span style="display:inline-block;width:8px;height:8px;background:#f97316;transform:rotate(45deg);"></span>實測 TDM</span>
@@ -1817,7 +2380,25 @@
         Buelga: { name: "Buelga 2005", omegaCL_CV: 28.16, omegaVd_CV: 37.15, omegaCL: cvToOmega(28.16), omegaVd: cvToOmega(37.15), sigmaProp: 0.0, sigmaAdd: 3.52, minVar: 0, tier: "原論文值", ref: "Buelga et al., AAC 2005;49(12):4934-4941" },
         Roberts: { name: "Roberts 2011", omegaCL_CV: 38.9, omegaVd_CV: 37.4, omegaCL: cvToOmega(38.9), omegaVd: cvToOmega(37.4), sigmaProp: 0.199, sigmaAdd: 2.4, minVar: 0, tier: "原論文值", ref: "Roberts et al., AAC 2011;55(6):2704-2709" },
         Masich: { name: "Masich 2020", omegaCL_CV: 31.5, omegaVd_CV: 12.4, omegaCL: cvToOmega(31.5), omegaVd: cvToOmega(12.4), sigmaProp: 0.0889, sigmaAdd: 0.0, minVar: 0.25, tier: "原論文值（含變異數下限 0.25 防呆）", ref: "Masich et al., Pharmacotherapy 2020;40(3):211-220" },
-        Adane: { name: "Adane 2015", omegaCL_CV: 26.7, omegaVd_CV: 23.9, omegaCL: cvToOmega(26.7), omegaVd: cvToOmega(23.9), sigmaProp: 0.189, sigmaAdd: 0.0, minVar: 0.25, tier: "綜述表整理值（Nivia 2022 整理 Adane 2015）", ref: "Adane et al., Pharmacotherapy 2015;35(2):127-139; Nivia et al., F1000Research 2022;11:1513" }
+        Adane: { name: "Adane 2015", omegaCL_CV: 26.7, omegaVd_CV: 23.9, omegaCL: cvToOmega(26.7), omegaVd: cvToOmega(23.9), sigmaProp: 0.189, sigmaAdd: 0.0, minVar: 0.25, tier: "綜述表整理值（Nivia 2022 整理 Adane 2015）", ref: "Adane et al., Pharmacotherapy 2015;35(2):127-139; Nivia et al., F1000Research 2022;11:1513" },
+        Bauer: { name: "Bauer 2008", omegaCL_CV: 28.16, omegaVd_CV: 37.15, omegaCL: cvToOmega(28.16), omegaVd: cvToOmega(37.15), sigmaProp: 0.0, sigmaAdd: 3.52, minVar: 0, tier: "舊公式對照（借用 Buelga 變異值）", ref: "Bauer LA, Applied Clinical Pharmacokinetics 2nd ed. 2008" },
+        Matzke: { name: "Matzke 1984", omegaCL_CV: 28.16, omegaVd_CV: 37.15, omegaCL: cvToOmega(28.16), omegaVd: cvToOmega(37.15), sigmaProp: 0.0, sigmaAdd: 3.52, minVar: 0, tier: "舊公式對照（係數 0.689，借用 Buelga 變異值）", ref: "Matzke et al., AAC 1984;25(4):433-437" }
+      };
+
+      const BAYES_WEIGHT_MAP = {
+        standard:   { label: "標準平衡 (Standard)", sigmaScale: 1.0, hint: "採用原論文 ω/σ 標準權重（σ × 1.0），平衡族群先驗與實測值" },
+        moderate:   { label: "適度信任實測值 (Moderate Trust)", sigmaScale: 0.5, hint: "殘差誤差縮小為 0.5× σ（變異數 0.25×），提高實測濃度擬合權重" },
+        trustObs:   { label: "高度信任實測值 (Trust Observation)", sigmaScale: 0.2, hint: "<span class='trust-warn'>放寬/解除限制</span>，強制曲線貼合實測點（σ × 0.2，變異數 0.04×；雙點將切回常規代數法）" },
+        trustPrior: { label: "保守信任先驗 (Trust Prior)", sigmaScale: 2.0, hint: "殘差誤差放大為 2.0× σ（變異數 4.0×），偏向族群先驗（適用採血時間不確定時）" }
+      };
+
+      const CL_FORMULA_TXT = {
+        Buelga:  "CL = CrCl × 0.06 × 1.08 (IDMS 校正)",
+        Adane:   "CL = 6.54 × CrCl(TBW) / 125",
+        Roberts: "CL = 4.58 × CrCl(per 1.73 m²) / 100",
+        Masich:  "CL = 3.23 × (CrCl / 40)^0.69",
+        Bauer:   "CL = [(0.695 × CrCl / Wt) + 0.05] × Wt × 0.06",
+        Matzke:  "CL = (0.689 × CrCl + 3.66) × 0.06"
       };
 
       function calcAnthro({ age, sex, heightCm, weightKg, scr }) {
@@ -1853,49 +2434,103 @@
         };
       }
 
-      function selectPrior(p, anthro, forcedModel = "auto") {
-        const { isICU, weightKg, crclOverride = null, customVdPerKg = null } = p;
-        const { bmi, crclStd, crclBuelga, crclTotalBW, crclBSA173 } = anthro;
-        let modelKey = forcedModel, reason = "", boundaryNote = null;
+      function recommendAutoModel(p, anthro) {
+        const { isICU, weightKg } = p;
+        const { bmi } = anthro;
+        if (isICU && bmi >= 30 && weightKg > 100) {
+          return { key: "Masich", display: "Masich Model (重症合併肥胖首選)", reason: "ICU 且 BMI ≥ 30 且實際體重 > 100 kg", boundaryNote: null };
+        }
+        if (isICU && bmi < 30) {
+          return { key: "Roberts", display: "Roberts Model (重症 ICU 病人首選)", reason: "ICU 且 BMI < 30", boundaryNote: null };
+        }
+        if (!isICU && bmi > 40 && weightKg >= 120) {
+          return { key: "Adane", display: "Adane Model (極重度肥胖首選)", reason: "非 ICU 且 BMI > 40 且實際體重 ≥ 120 kg", boundaryNote: null };
+        }
+        if (isICU && bmi >= 30 && weightKg <= 100) {
+          return {
+            key: "Buelga",
+            display: "Buelga Model (常規住院病人首選)",
+            reason: "ICU 且 BMI ≥ 30 但體重 ≤ 100 kg（盲區落入 Buelga）",
+            boundaryNote: "ClinCalc 盲區邊界：ICU + BMI ≥ 30 但體重 ≤ 100 kg，未達 Masich (>100 kg) 亦不符 Roberts (BMI < 30)，故落入 Buelga 2005。"
+          };
+        }
+        return { key: "Buelga", display: "Buelga Model (常規住院病人首選)", reason: "一般成人住院族群", boundaryNote: null };
+      }
 
-        if (forcedModel === "auto") {
-          if (isICU && bmi >= 30 && weightKg > 100) { modelKey = "Masich"; reason = "重症 (ICU) 且 BMI ≥ 30 且實際體重 > 100 kg"; }
-          else if (isICU && bmi < 30) { modelKey = "Roberts"; reason = "重症 (ICU) 且 BMI < 30"; }
-          else if (!isICU && bmi > 40 && weightKg >= 120) { modelKey = "Adane"; reason = "非 ICU 且 BMI > 40 且實際體重 ≥ 120 kg"; }
-          else {
-            modelKey = "Buelga";
-            if (isICU && bmi >= 30 && weightKg <= 100) {
-              reason = "重症且 BMI ≥ 30 但體重 ≤ 100 kg（未達 Masich 且不符 Roberts），落入 Buelga";
-              boundaryNote = "ClinCalc 盲區邊界：ICU + BMI ≥ 30 但體重 ≤ 100 kg，未達 Masich (>100 kg) 亦不符 Roberts (BMI < 30)，故落入 Buelga 2005。";
-            } else reason = "一般成人住院族群（不符 Masich / Roberts / Adane 特殊門檻）";
+      function computeCLForKey(key, crclOverride, anthro, weightKg) {
+        if (key === "Masich") {
+          const c = crclOverride !== null ? crclOverride : anthro.crclStd;
+          return { crclUsed: c, crclLabel: "CG 絕對值（AdjBW，2010 年後不 IDMS 校正）", cl: 3.23 * Math.pow(c / 40, 0.69) };
+        }
+        if (key === "Roberts") {
+          const c = crclOverride !== null ? crclOverride : anthro.crclBSA173;
+          return { crclUsed: c, crclLabel: "CG BSA 校正（mL/min/1.73 m²，Mosteller，不 IDMS 校正）", cl: 4.58 * (c / 100) };
+        }
+        if (key === "Adane") {
+          const c = crclOverride !== null ? crclOverride : anthro.crclTotalBW;
+          return { crclUsed: c, crclLabel: "CG TotalBW（實際體重，2010 年後不 IDMS 校正）", cl: 6.54 * (c / 125) };
+        }
+        if (key === "Bauer") {
+          const c = crclOverride !== null ? crclOverride : anthro.crclStd;
+          return { crclUsed: c, crclLabel: "CG 標準值（選用體重，Bauer 舊公式對照）", cl: (0.695 * (c / weightKg) + 0.05) * weightKg * 0.06 };
+        }
+        if (key === "Matzke") {
+          const c = crclOverride !== null ? crclOverride : anthro.crclStd;
+          return { crclUsed: c, crclLabel: "CG 標準值（選用體重，Matzke 0.689 對照）", cl: (0.689 * c + 3.66) * 0.06 };
+        }
+        const c = crclOverride !== null ? crclOverride : anthro.crclBuelga;
+        return { crclUsed: c, crclLabel: crclOverride !== null ? "手動指定 CrCl (mL/min)" : "CG 絕對值（選用體重 + 2010 年前 IDMS 校正）", cl: c * (60 / 1000) * 1.08 };
+      }
+
+      function computeVdForKey(key, weightKg, matzkeCrcl, customVdPerKg) {
+        if (key === "custom") {
+          if (customVdPerKg !== null && customVdPerKg > 0) {
+            return { vd: customVdPerKg * weightKg, factor: customVdPerKg, label: `Vd = ${customVdPerKg.toFixed(2)} × Wt (自訂)`, override: true };
           }
-        } else {
-          reason = `藥師手動指定先驗模型：${PRIOR_VAR[forcedModel].name}`;
+          return { vd: 0.98 * weightKg, factor: 0.98, label: "自訂 Vd（請輸入 L/kg，暫用 0.98）", override: false };
         }
-
-        let crclUsed, crclLabel, clPop, vdPop;
-        if (modelKey === "Masich") {
-          crclUsed = crclOverride !== null ? crclOverride : crclStd;
-          crclLabel = "CG 絕對值（AdjBW，2010 年後不 IDMS 校正）";
-          clPop = 3.23 * Math.pow(crclUsed / 40, 0.69); vdPop = 0.78 * weightKg;
-        } else if (modelKey === "Roberts") {
-          crclUsed = crclOverride !== null ? crclOverride : crclBSA173;
-          crclLabel = "CG BSA 校正（mL/min/1.73 m²，Mosteller，不 IDMS 校正）";
-          clPop = 4.58 * (crclUsed / 100); vdPop = 1.53 * weightKg;
-        } else if (modelKey === "Adane") {
-          crclUsed = crclOverride !== null ? crclOverride : crclTotalBW;
-          crclLabel = "CG TotalBW（實際體重，2010 年後不 IDMS 校正）";
-          clPop = 6.54 * (crclUsed / 125); vdPop = 0.51 * weightKg;
-        } else {
-          crclUsed = crclOverride !== null ? crclOverride : crclBuelga;
-          crclLabel = crclOverride !== null ? "手動指定 CrCl (mL/min)" : "CG 絕對值（選用體重 + 2010 年前 IDMS 校正）";
-          clPop = crclUsed * (60 / 1000) * 1.08; vdPop = 0.98 * weightKg;
+        if (key === "Adane")   return { vd: 0.51 * weightKg, factor: 0.51, label: "Vd = 0.51 × Wt", override: false };
+        if (key === "Roberts") return { vd: 1.53 * weightKg, factor: 1.53, label: "Vd = 1.53 × Wt", override: false };
+        if (key === "Masich")  return { vd: 0.78 * weightKg, factor: 0.78, label: "Vd = 0.78 × Wt", override: false };
+        if (key === "Bauer")   return { vd: 0.70 * weightKg, factor: 0.70, label: "Vd = 0.70 × Wt", override: false };
+        if (key === "Matzke") {
+          const f = matzkeCrcl > 60 ? 0.72 : 0.89;
+          return { vd: f * weightKg, factor: f, label: `Vd = ${f.toFixed(2)} × Wt (CrCl ${matzkeCrcl > 60 ? ">60" : "≤60"})`, override: false };
         }
+        return { vd: 0.98 * weightKg, factor: 0.98, label: "Vd = 0.98 × Wt", override: false };
+      }
 
-        let vdOverride = false;
-        if (customVdPerKg !== null && customVdPerKg > 0) { vdPop = customVdPerKg * weightKg; vdOverride = true; }
-        const kelPop = clPop / vdPop;
-        return { modelKey, modelName: PRIOR_VAR[modelKey].name, reason, boundaryNote, crclUsed, crclLabel, clPop, vdPop, kelPop, halfLifePop: 0.693 / kelPop, vdOverride, variability: PRIOR_VAR[modelKey] };
+      function selectPrior(p, anthro, forcedCLModel = "auto", forcedVdModel = null) {
+        const autoRec = recommendAutoModel(p, anthro);
+        const clKey = forcedCLModel === "auto" ? autoRec.key : forcedCLModel;
+        const vdKey = (forcedVdModel === null || forcedVdModel === "auto") ? clKey : forcedVdModel;
+
+        const clInfo = computeCLForKey(clKey, p.crclOverride ?? null, anthro, p.weightKg);
+        const matzkeCrcl = (p.crclOverride !== null && p.crclOverride !== undefined) ? p.crclOverride : anthro.crclStd;
+        const vdInfo = computeVdForKey(vdKey, p.weightKg, matzkeCrcl, p.customVdPerKg ?? null);
+        const kelPop = clInfo.cl / vdInfo.vd;
+
+        const reason = forcedCLModel === "auto"
+          ? autoRec.reason
+          : `選定 CL: ${PRIOR_VAR[clKey].name}` + (vdKey !== clKey ? ` / Vd: ${vdKey === "custom" ? "自訂" : PRIOR_VAR[vdKey].name}` : "");
+
+        return {
+          modelKey: clKey,
+          vdKey,
+          modelName: PRIOR_VAR[clKey].name + (vdKey !== clKey ? ` (Vd:${vdKey === "custom" ? "自訂" : vdKey})` : ""),
+          autoRec,
+          reason,
+          boundaryNote: forcedCLModel === "auto" ? autoRec.boundaryNote : null,
+          crclUsed: clInfo.crclUsed,
+          crclLabel: clInfo.crclLabel,
+          clPop: clInfo.cl,
+          vdPop: vdInfo.vd,
+          vdLabel: vdInfo.label,
+          kelPop,
+          halfLifePop: 0.693 / kelPop,
+          vdOverride: vdInfo.override,
+          variability: PRIOR_VAR[clKey]
+        };
       }
 
       function suggestTinf(doseMg) { return doseMg <= 1000 ? 1.0 : 1.0 + Math.ceil((doseMg - 1000) / 500) * 0.5; }
@@ -1948,25 +2583,38 @@
 
       function runMAP(prior, obs) {
         const { clPop, vdPop, variability: { omegaCL, omegaVd, sigmaProp, sigmaAdd, minVar } } = prior;
+        const sigmaScale = Number.isFinite(obs.sigmaScale) && obs.sigmaScale > 0 ? obs.sigmaScale : 1.0;
+        const effSigProp = sigmaProp * sigmaScale;
+        const effSigAdd = sigmaAdd * sigmaScale;
+        const effMinVar = minVar > 0 ? Math.max(0.01, minVar * sigmaScale * sigmaScale) : (sigmaScale < 1 ? 0.01 : 0);
+
+        const evalPred = (cl, vd) => {
+          if (Array.isArray(obs.events) && obs.events.length > 0 && Number.isFinite(obs.tAbsHr)) {
+            return sumC(obs.tAbsHr, obs.events, cl / vd, vd);
+          }
+          return predictConc(cl, vd, obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS, obs.doseNum);
+        };
+
         const obj = (eCL, eVd) => {
           let pen = 0;
           if (eCL < -2) pen += 1e5 * Math.pow(-2 - eCL, 2); if (eCL > 2) pen += 1e5 * Math.pow(eCL - 2, 2);
           if (eVd < -1.5) pen += 1e5 * Math.pow(-1.5 - eVd, 2); if (eVd > 1.5) pen += 1e5 * Math.pow(eVd - 1.5, 2);
           const cCL = Math.max(-2, Math.min(2, eCL)), cVd = Math.max(-1.5, Math.min(1.5, eVd));
-          const cp = predictConc(clPop * Math.exp(cCL), vdPop * Math.exp(cVd), obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS, obs.doseNum);
-          let v = Math.pow(sigmaProp * cp, 2) + Math.pow(sigmaAdd, 2);
-          if (minVar > 0) v = Math.max(v, minVar);
+          const cp = evalPred(clPop * Math.exp(cCL), vdPop * Math.exp(cVd));
+          let v = Math.pow(effSigProp * cp, 2) + Math.pow(effSigAdd, 2);
+          if (effMinVar > 0) v = Math.max(v, effMinVar);
           return (cCL * cCL) / (omegaCL * omegaCL) + (cVd * cVd) / (omegaVd * omegaVd) + Math.pow(obs.cObs - cp, 2) / v + Math.log(v) + pen;
         };
+
         const grid = [];
         for (let i = 0; i < 13; i++) for (let j = 0; j < 9; j++) { const e1 = -2 + (i / 12) * 4, e2 = -1.5 + (j / 8) * 3; grid.push({ x: [e1, e2], f: obj(e1, e2) }); }
         grid.sort((a, b) => a.f - b.f);
         let best = null;
         for (const st of [grid[0].x, grid[1].x, grid[2].x, [0, 0]]) { const sol = nelderMead(obj, st); if (!best || sol.f < best.f) best = sol; }
         const [etaCL, etaVd] = best.x, clPost = clPop * Math.exp(etaCL), vdPost = vdPop * Math.exp(etaVd);
-        const cPred = predictConc(clPost, vdPost, obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS, obs.doseNum);
-        let vp = Math.pow(sigmaProp * cPred, 2) + Math.pow(sigmaAdd, 2);
-        if (minVar > 0) vp = Math.max(vp, minVar);
+        const cPred = evalPred(clPost, vdPost);
+        let vp = Math.pow(effSigProp * cPred, 2) + Math.pow(effSigAdd, 2);
+        if (effMinVar > 0) vp = Math.max(vp, effMinVar);
         const zCL = Math.abs(etaCL) / omegaCL, zVd = Math.abs(etaVd) / omegaVd, stdRes = Math.abs(obs.cObs - cPred) / Math.sqrt(vp), relErr = (Math.abs(obs.cObs - cPred) / obs.cObs) * 100;
         const pf = [];
         if (zCL > 2.5) pf.push(`|eta_CL|/ωCL=${zCL.toFixed(2)}`);
@@ -1974,7 +2622,11 @@
         if (stdRes > 2.5) pf.push(`標準化殘差=${stdRes.toFixed(2)}`);
         if (relErr > 25) pf.push(`相對誤差=${relErr.toFixed(1)}%`);
         if (Math.abs(etaCL) >= 1.95 || Math.abs(etaVd) >= 1.45) pf.push("eta 貼近邊界");
-        return { etaCL, etaVd, zCL, zVd, clPost, vdPost, cObs: obs.cObs, cPred, objFinal: best.f, stdRes, relErr, poorFit: pf.length > 0, poorFitReasons: pf };
+        return {
+          etaCL, etaVd, zCL, zVd, clPost, vdPost, cObs: obs.cObs, cPred, objFinal: best.f, stdRes, relErr,
+          sigmaScale, effSigProp, effSigAdd, effMinVar,
+          poorFit: pf.length > 0, poorFitReasons: pf
+        };
       }
 
       function runSZ({ doseMg, tauHr, tinfHr, c1, t1Hr, c2, t2Hr, isSS }) {
@@ -2158,7 +2810,7 @@
         return { bestStd, byTime, hasGap, bridgeCand, oldDose, oldTau, newTau, lastTimeStr };
       }
 
-      return { calcAnthro, selectPrior, suggestTinf, calcSS, predictConc, sumC, doseC, runMAP, runSZ, calcBauerMatzke, calcLD, classifyHD, recommendRegimens, calcCI, lookupDosingTable, simulateTransition };
+      return { BAYES_WEIGHT_MAP, CL_FORMULA_TXT, PRIOR_VAR, calcAnthro, recommendAutoModel, selectPrior, suggestTinf, calcSS, predictConc, sumC, doseC, runMAP, runSZ, calcBauerMatzke, calcLD, classifyHD, recommendRegimens, calcCI, lookupDosingTable, simulateTransition };
     })();
 
     // ========================================================================
@@ -2196,7 +2848,10 @@
     // ========================================================================
     const State = {
       activeTab: "initial",
-      sampleMode: 1, // 0, 1, 2
+      sampleMode: 1, // 1 = single (auto 0 if trough blank), 2 = dual
+      initLdMgKg: 25,
+      sampleT2BeforeMD1: false,
+      sampleT2CustomAbsDT: null,
       isSteadyState: false,
       ssManualOverride: false,
       tdmDoseNum: 3,
@@ -2235,11 +2890,296 @@
     }
 
     function setSampleMode(m) {
-      State.sampleMode = m;
-      [0, 1, 2].forEach((i) => document.getElementById(`seg-${i}`).classList.toggle("active", i === m));
-      document.getElementById("pkPoint1Wrap").classList.toggle("hidden", m === 0);
-      document.getElementById("pkPoint2Wrap").classList.toggle("hidden", m !== 2);
+      const mode = m === 2 ? 2 : 1;
+      State.sampleMode = mode;
+      document.getElementById("seg-single").classList.toggle("active", mode === 1);
+      document.getElementById("seg-dual").classList.toggle("active", mode === 2);
+      document.getElementById("pkPeakWrap").classList.toggle("hidden", mode !== 2);
       recalcPK();
+    }
+
+    function syncDemoFromPK() {
+      document.getElementById("ptSex").value = document.getElementById("pkSex").value;
+      document.getElementById("ptAge").value = document.getElementById("pkAge").value;
+      document.getElementById("ptHeight").value = document.getElementById("pkHeight").value;
+      document.getElementById("ptWeight").value = document.getElementById("pkWeight").value;
+      document.getElementById("ptScr").value = document.getElementById("pkScr").value;
+      document.getElementById("ptICU").value = document.getElementById("pkICU").checked ? "true" : "false";
+      syncAndRecalc();
+    }
+
+    function pushDemoToPK() {
+      document.getElementById("pkSex").value = document.getElementById("ptSex").value;
+      document.getElementById("pkAge").value = document.getElementById("ptAge").value;
+      document.getElementById("pkHeight").value = document.getElementById("ptHeight").value;
+      document.getElementById("pkWeight").value = document.getElementById("ptWeight").value;
+      document.getElementById("pkScr").value = document.getElementById("ptScr").value;
+      document.getElementById("pkICU").checked = document.getElementById("ptICU").value === "true";
+      document.getElementById("pkIndication").value = document.getElementById("initIndication").value;
+      const micVal = String(parseFloat(document.getElementById("ptMic").value) || 1);
+      const micSel = document.getElementById("pkMicSelect");
+      if ([...micSel.options].some((o) => o.value === micVal)) micSel.value = micVal;
+    }
+
+    function syncIndicationFromPK() {
+      document.getElementById("initIndication").value = document.getElementById("pkIndication").value;
+      syncAndRecalc();
+    }
+
+    function syncMicFromPK() {
+      document.getElementById("ptMic").value = document.getElementById("pkMicSelect").value;
+      syncAndRecalc();
+    }
+
+    function adoptRecommendedModel() {
+      const p = getPatient();
+      if (!p.age || !p.heightCm || !p.weightKg || !p.scr) return;
+      const anthro = Core.calcAnthro(p);
+      const rec = Core.recommendAutoModel(p, anthro);
+      document.getElementById("pkCLModel").value = rec.key;
+      document.getElementById("pkVdModel").value = rec.key;
+      document.getElementById("pkCustomVdInline").classList.add("hidden");
+      document.getElementById("pkCustomVd").value = "";
+      recalcPK();
+      showToast(`已採用建議模型：${rec.key} Model`);
+    }
+
+    function onVdModelChange() {
+      const isCustom = document.getElementById("pkVdModel").value === "custom";
+      document.getElementById("pkCustomVdInline").classList.toggle("hidden", !isCustom);
+      recalcPK();
+    }
+
+    // 實際日期時間解析與格式化（純本地時間，無 UTC 偏移問題）
+    function parseDTLocal(str) {
+      if (!str || typeof str !== "string") return null;
+      const m = str.trim().match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+      if (!m) return null;
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4]), Number(m[5]), 0, 0);
+    }
+    function addHoursDT(dt, hrs) {
+      return new Date(dt.getTime() + hrs * 3600000);
+    }
+    function diffHoursDT(startDT, endDT) {
+      return (endDT.getTime() - startDT.getTime()) / 3600000;
+    }
+    function fmtDTShort(dt) {
+      if (!dt || isNaN(dt.getTime())) return "--";
+      return `${dt.getMonth() + 1}/${dt.getDate()} ${String(dt.getHours()).padStart(2, "0")}:${String(dt.getMinutes()).padStart(2, "0")}`;
+    }
+    function fmtDTFull(dt) {
+      if (!dt || isNaN(dt.getTime())) return "--";
+      const p2 = (n) => String(n).padStart(2, "0");
+      return `${dt.getFullYear()}/${p2(dt.getMonth() + 1)}/${p2(dt.getDate())} ${p2(dt.getHours())}:${p2(dt.getMinutes())}`;
+    }
+    function fmtDTInput(dt) {
+      if (!dt || isNaN(dt.getTime())) return "";
+      const p2 = (n) => String(n).padStart(2, "0");
+      return `${dt.getFullYear()}-${p2(dt.getMonth() + 1)}-${p2(dt.getDate())}T${p2(dt.getHours())}:${p2(dt.getMinutes())}`;
+    }
+
+    function onPkLDDateTimeChange() {
+      State.sampleT2BeforeMD1 = false;
+      State.sampleT2CustomAbsDT = null;
+      State.ssManualOverride = false;
+      recalcPK();
+    }
+
+    function applyLDStatExample() {
+      document.getElementById("pkLDDateTime").value = "2027-01-02T03:00";
+      document.getElementById("pkMD1DateTime").value = "2027-01-02T09:00";
+      State.sampleT2BeforeMD1 = false;
+      State.sampleT2CustomAbsDT = null;
+      State.ssManualOverride = false;
+      recalcPK();
+      showToast("已帶入 1/2 03:00 stat → 1/2 09:00 MD₁（間隔 6.0 hr）");
+    }
+
+    function alignMD1ToTau() {
+      const ldDT = parseDTLocal(document.getElementById("pkLDDateTime").value);
+      const tau = Math.max(4, getNum("pkTau") || 12);
+      if (!ldDT) return;
+      document.getElementById("pkMD1DateTime").value = fmtDTInput(addHoursDT(ldDT, tau));
+      State.sampleT2BeforeMD1 = false;
+      State.sampleT2CustomAbsDT = null;
+      State.ssManualOverride = false;
+      recalcPK();
+      showToast(`已依 Tau=${tau} hr 對齊 MD₁ 時間`);
+    }
+
+    function onSampleDTChange(which) {
+      const hasLD = document.getElementById("pkHadLD").checked;
+      if (!hasLD) return;
+      const ldDT = parseDTLocal(document.getElementById("pkLDDateTime").value);
+      const md1DT = parseDTLocal(document.getElementById("pkMD1DateTime").value);
+      const tau = Math.max(4, getNum("pkTau") || 12);
+      if (!ldDT || !md1DT) return;
+
+      const sDT = parseDTLocal(document.getElementById(which === "peak" ? "pkSampleT1DT" : "pkSampleT2DT").value);
+      if (!sDT) return;
+
+      const hrsFromMD1 = diffHoursDT(md1DT, sDT);
+      if (which === "trough" && hrsFromMD1 < 0) {
+        // Sampling occurred between LD and MD1!
+        State.sampleT2BeforeMD1 = true;
+        State.sampleT2CustomAbsDT = sDT;
+        State.ssManualOverride = false;
+        recalcPK();
+        showToast("已識別採血位於 LD 與 MD₁ 之間（僅以 LD 疊加計算）");
+        return;
+      }
+
+      if (hrsFromMD1 >= 0) {
+        const mdIdx = Math.floor(hrsFromMD1 / tau); // 0 => MD#1
+        const tRel = Number((hrsFromMD1 - mdIdx * tau).toFixed(2));
+        if (which === "trough") {
+          State.sampleT2BeforeMD1 = false;
+          State.sampleT2CustomAbsDT = null;
+          document.getElementById("pkTdmDoseNum").value = Math.max(1, Math.min(30, mdIdx + 1));
+          document.getElementById("pkT2").value = tRel;
+          State.ssManualOverride = false;
+        } else {
+          document.getElementById("pkTdmDoseNum").value = Math.max(1, Math.min(30, mdIdx + 1));
+          document.getElementById("pkT1").value = tRel;
+        }
+        recalcPK();
+      }
+    }
+
+    function onPkTauChange() {
+      recalcPK();
+    }
+
+    function onTogglePkLD() {
+      const checked = document.getElementById("pkHadLD").checked;
+      document.getElementById("pkLDDetails").classList.toggle("hidden", !checked);
+      if (checked) {
+        const wt = getNum("pkWeight") || 65;
+        const ld = Core.calcLD(wt, 25);
+        document.getElementById("pkLDDose").value = ld.rec;
+        document.getElementById("pkLDTinf").value = ld.tinf;
+        if (!document.getElementById("pkLDDateTime").value) {
+          document.getElementById("pkLDDateTime").value = "2027-01-02T03:00";
+        }
+        if (!document.getElementById("pkMD1DateTime").value) {
+          document.getElementById("pkMD1DateTime").value = "2027-01-02T09:00";
+        }
+        State.sampleT2BeforeMD1 = false;
+        State.sampleT2CustomAbsDT = null;
+        State.ssManualOverride = false;
+      } else {
+        State.sampleT2BeforeMD1 = false;
+        State.sampleT2CustomAbsDT = null;
+      }
+      recalcPK();
+    }
+
+    function applySuggestedPkLD(mgKg) {
+      const wt = getNum("pkWeight") || 65;
+      const ld = Core.calcLD(wt, mgKg);
+      document.getElementById("pkLDDose").value = ld.rec;
+      document.getElementById("pkLDTinf").value = ld.tinf;
+      recalcPK();
+      showToast(`已帶入 ${mgKg} mg/kg LD：${ld.rec} mg（輸注 ${ld.tinf} hr）`);
+    }
+
+    function setInitLdMgKg(mgKg) {
+      State.initLdMgKg = mgKg;
+      document.getElementById("initLd25Btn").className = mgKg === 25 ? "btn btn-indigo" : "btn btn-outline";
+      document.getElementById("initLd30Btn").className = mgKg === 30 ? "btn btn-indigo" : "btn btn-outline";
+      document.getElementById("initLd25Btn").style.cssText = "padding:3px 9px;font-size:0.74rem;";
+      document.getElementById("initLd30Btn").style.cssText = "padding:3px 9px;font-size:0.74rem;";
+      syncAndRecalc();
+    }
+
+    function sendInitLDToPK() {
+      const p = getPatient();
+      const anthro = Core.calcAnthro(p);
+      const prior = Core.selectPrior(p, anthro, "auto");
+      const top = Core.recommendRegimens(prior.clPop, prior.vdPop, p.weightKg, p.mic)[0];
+      const ld = Core.calcLD(p.weightKg, State.initLdMgKg || 25);
+
+      pushDemoToPK();
+      document.getElementById("pkCLModel").value = prior.modelKey;
+      document.getElementById("pkVdModel").value = prior.modelKey;
+      document.getElementById("pkDose").value = top.doseMg;
+      document.getElementById("pkTau").value = top.tauHr;
+      document.getElementById("pkTinf").value = top.tinfHr;
+      document.getElementById("pkHadLD").checked = true;
+      document.getElementById("pkLDDetails").classList.remove("hidden");
+      document.getElementById("pkLDDose").value = ld.rec;
+      document.getElementById("pkLDTinf").value = ld.tinf;
+      document.getElementById("pkLDDateTime").value = "2027-01-02T03:00";
+      document.getElementById("pkMD1DateTime").value = fmtDTInput(addHoursDT(parseDTLocal("2027-01-02T03:00"), top.tauHr));
+      State.sampleT2BeforeMD1 = false;
+      State.sampleT2CustomAbsDT = null;
+      State.ssManualOverride = false;
+      document.getElementById("pkTrough").value = "";
+      document.getElementById("pkT2").value = Math.max(1, top.tauHr - 0.5);
+      State.sampleMode = 1;
+      document.getElementById("seg-single").classList.add("active");
+      document.getElementById("seg-dual").classList.remove("active");
+      document.getElementById("pkPeakWrap").classList.add("hidden");
+      switchTab("pk");
+      showToast(`已帶入 LD ${ld.rec} mg + MD ${top.doseMg} mg Q${top.tauHr}H`);
+    }
+
+    function renderInitLDPreview(cl, vd, ld, topRec) {
+      const kel = cl / vd;
+      const evsWithLD = [{ tStart: 0, doseMg: ld.rec, tinfHr: ld.tinf }];
+      const evsNoLD = [];
+      for (let k = 0; k < 4; k++) {
+        evsWithLD.push({ tStart: topRec.tauHr + k * topRec.tauHr, doseMg: topRec.doseMg, tinfHr: topRec.tinfHr });
+        evsNoLD.push({ tStart: k * topRec.tauHr, doseMg: topRec.doseMg, tinfHr: topRec.tinfHr });
+      }
+      const xMax = Math.max(48, topRec.tauHr * 4 + 12);
+      const step = 0.25;
+      const ptsLD = [], ptsNo = [];
+      let yMax = 35;
+      for (let t = 0; t <= xMax + 1e-6; t += step) {
+        const c1 = Core.sumC(t, evsWithLD, kel, vd);
+        const c0 = Core.sumC(t, evsNoLD, kel, vd);
+        ptsLD.push({ t, c: c1 }); ptsNo.push({ t, c: c0 });
+        if (c1 > yMax) yMax = c1; if (c0 > yMax) yMax = c0;
+      }
+      yMax = Math.ceil(yMax / 10) * 10;
+
+      const auc24Of = (evs) => {
+        let sum = 0, prev = Core.sumC(0, evs, kel, vd);
+        for (let t = 0.1; t <= 24.0001; t += 0.1) { const cur = Core.sumC(t, evs, kel, vd); sum += 0.5 * (prev + cur) * 0.1; prev = cur; }
+        return sum;
+      };
+      const peak1LD = Core.sumC(ld.tinf, evsWithLD, kel, vd);
+      const peak1No = Core.sumC(topRec.tinfHr, evsNoLD, kel, vd);
+      const preMD1 = Core.sumC(topRec.tauHr, evsWithLD, kel, vd);
+      const auc1LD = auc24Of(evsWithLD), auc1No = auc24Of(evsNoLD);
+
+      document.getElementById("initLDPreviewMetrics").innerHTML =
+        `首劑峰值 Peak₁：<strong class="mono text-indigo">${peak1LD.toFixed(1)}</strong>（無 LD <span class="mono">${peak1No.toFixed(1)}</span> mg/L）｜給第 1 劑 MD 前濃度：<strong class="mono">${preMD1.toFixed(1)}</strong> mg/L｜首日 AUC₀₋₂₄：<strong class="mono text-indigo">${auc1LD.toFixed(0)}</strong> vs 無 LD <span class="mono">${auc1No.toFixed(0)}</span> mg·h/L`;
+
+      const W = 720, H = 185, padL = 44, padR = 16, padT = 14, padB = 28;
+      const pw = W - padL - padR, ph = H - padT - padB;
+      const sx = (t) => padL + (t / xMax) * pw;
+      const sy = (c) => padT + ph - (c / yMax) * ph;
+      const pStr = (arr) => arr.map((z) => `${sx(z.t).toFixed(1)},${sy(z.c).toFixed(1)}`).join(" ");
+      let xTicks = "";
+      for (let t = 0; t <= xMax; t += Math.max(12, topRec.tauHr)) {
+        xTicks += `<text x="${sx(t).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="10.5" fill="#64748b">${t}h</text>`;
+      }
+      document.getElementById("initLDPreviewSvg").innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;max-width:720px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:6px;">
+          <rect x="${padL}" y="${sy(20).toFixed(1)}" width="${pw}" height="${(sy(10)-sy(20)).toFixed(1)}" fill="rgba(16,185,129,0.12)" />
+          <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#334155" stroke-width="1.2" />
+          <line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#334155" stroke-width="1.2" />
+          <polyline points="${pStr(ptsNo)}" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" />
+          <polyline points="${pStr(ptsLD)}" fill="none" stroke="#4f46e5" stroke-width="2.4" />
+          <text x="${padL-6}" y="${sy(yMax)+4}" text-anchor="end" font-size="10" fill="#64748b">${yMax}</text>
+          <text x="${padL-6}" y="${sy(20)+3}" text-anchor="end" font-size="10" fill="#047857">20</text>
+          <text x="${padL-6}" y="${sy(10)+3}" text-anchor="end" font-size="10" fill="#047857">10</text>
+          <text x="${padL-6}" y="${H-padB+3}" text-anchor="end" font-size="10" fill="#64748b">0</text>
+          ${xTicks}
+          <text x="${W-padR-4}" y="${padT+12}" text-anchor="end" font-size="10.5" font-weight="700" fill="#4f46e5">— 含 LD (${ld.rec}mg)　--- 無 LD 對照</text>
+        </svg>`;
     }
 
     function setSteadyState(val, manual = false) {
@@ -2255,6 +3195,8 @@
     function onTdmDoseNumChange() {
       const v = parseInt(document.getElementById("pkTdmDoseNum").value, 10);
       if (Number.isFinite(v) && v >= 1) State.tdmDoseNum = Math.min(30, v);
+      State.sampleT2BeforeMD1 = false;
+      State.sampleT2CustomAbsDT = null;
       State.ssManualOverride = false;
       recalcPK();
     }
@@ -2409,7 +3351,7 @@
       outEl.classList.remove("hidden");
 
       // 初次給藥 LD / MD 與查表對照
-      const ld = Core.calcLD(p.weightKg, 25);
+      const ld = Core.calcLD(p.weightKg, State.initLdMgKg || 25);
       const cands = Core.recommendRegimens(prior.clPop, prior.vdPop, p.weightKg, p.mic);
       const top = cands[0];
       const lookup = Core.lookupDosingTable(anthro.crclStd, p.weightKg, ind[2]);
@@ -2428,7 +3370,7 @@
 
       // LD / MD 雙卡
       document.getElementById("initLDCard").innerHTML = `
-        <div class="hero-label">負荷劑量 Loading Dose (25 mg/kg ABW)</div>
+        <div class="hero-label">負荷劑量 Loading Dose (${State.initLdMgKg || 25} mg/kg ABW)</div>
         <div class="hero-big text-indigo mono">${ld.rec} mg</div>
         <div style="font-size:0.82rem;color:var(--slate-600);">靜脈輸注 <strong>${ld.tinf} 小時</strong>（≤10–15 mg/min）</div>
         <div style="font-size:0.76rem;color:var(--slate-500);margin-top:4px;">${ld.capped ? `原算 ${ld.raw.toFixed(0)} mg，依指引單次封頂 3,000 mg` : `實際體重 ${p.weightKg} kg × 25 mg/kg`}</div>`;
@@ -2520,6 +3462,8 @@
       }
       document.getElementById("soapInitPre").textContent = soapLines.join("\n");
 
+      renderInitLDPreview(prior.clPop, prior.vdPop, ld, top);
+      pushDemoToPK();
       // 同步更新非洗腎 PK 分頁
       recalcPK();
     }
@@ -2531,12 +3475,56 @@
       const p = getPatient();
       if (!p.age || !p.heightCm || !p.weightKg || !p.scr) return;
       const anthro = Core.calcAnthro(p);
-      const forcedModel = document.getElementById("pkModelSelect").value;
-      const prior = Core.selectPrior(p, anthro, forcedModel);
+      const autoRec = Core.recommendAutoModel(p, anthro);
 
-      document.getElementById("pkPatientSummary").innerHTML = `
-        <strong>同步病患資料：</strong>${p.age} 歲 ${p.sex === "M" ? "男" : "女"}｜${p.heightCm} cm｜${p.weightKg} kg（BMI ${anthro.bmi.toFixed(1)}）｜SCr ${p.scr} mg/dL｜${p.isICU ? "ICU" : "一般病房"}｜MIC ${p.mic} mg/L｜CrCl（${prior.modelName}）= <strong>${prior.crclUsed.toFixed(1)} mL/min</strong>`;
+      // Update Demographics Card KPIs & Smart Suggestion Box
+      document.getElementById("pkBmiVal").textContent = anthro.bmi.toFixed(1);
+      document.getElementById("pkCrclKpiVal").textContent = (p.crclOverride !== null ? p.crclOverride : anthro.crclStd).toFixed(1);
+      document.getElementById("pkCrclReadonly").value = (p.crclOverride !== null ? p.crclOverride : anthro.crclStd).toFixed(1);
 
+      const obBadge = document.getElementById("pkObesityBadge");
+      let obLabel = "Normal (正常)", obCls = "b-emerald";
+      if (anthro.bmi < 18.5) { obLabel = "Underweight (過輕)"; obCls = "b-blue"; }
+      else if (anthro.bmi >= 40) { obLabel = "Obese Class III (極重度肥胖)"; obCls = "b-rose"; }
+      else if (anthro.bmi >= 35) { obLabel = "Obese Class II (中度肥胖)"; obCls = "b-orange"; }
+      else if (anthro.bmi >= 30) { obLabel = "Obese Class I (輕度肥胖)"; obCls = "b-orange"; }
+      else if (anthro.bmi >= 25) { obLabel = "Overweight (過重)"; obCls = "b-amber"; }
+      obBadge.className = `badge ${obCls}`;
+      obBadge.textContent = obLabel;
+
+      document.getElementById("pkIcuBox").classList.toggle("active", p.isICU);
+      document.getElementById("pkSmartModelText").textContent = autoRec.display;
+      document.getElementById("pkSmartModelReason").textContent = autoRec.reason;
+
+      const clModelKey = document.getElementById("pkCLModel").value || "Buelga";
+      const vdModelKey = document.getElementById("pkVdModel").value || clModelKey;
+      const prior = Core.selectPrior(p, anthro, clModelKey, vdModelKey);
+
+      document.getElementById("pkCrclNoteLine").textContent =
+        `選用體重 ${anthro.wtType} (${anthro.wtKg.toFixed(1)} kg)｜代入 ${prior.modelName.split(" ")[0]} CrCl = ${prior.crclUsed.toFixed(1)} mL/min${p.scr < 0.4 ? "（已套用 SCr 下限 0.4）" : ""}`;
+
+      // Indication & MIC hint boxes
+      const ind = INF_CATS[p.indIdx];
+      document.getElementById("pkTargetHintBox").textContent = ind[2] === "severe"
+        ? "目標 Ctrough = 15 - 20 μg/mL（侵入性/嚴重感染；主目標 AUC24/MIC 400–600）"
+        : "目標 Ctrough = 10 - 15 μg/mL（非侵入性/表淺感染；主目標 AUC24/MIC 400–600）";
+
+      const legacyNote = (clModelKey === "Bauer" || clModelKey === "Matzke")
+        ? `<div style="color:#b45309;font-weight:700;margin-top:2px;">舊公式對照（PRD 建議優先採四先驗族群模型）</div>` : "";
+      document.getElementById("pkCLFormulaBox").innerHTML = `${Core.CL_FORMULA_TXT[clModelKey]}　<strong>(${prior.clPop.toFixed(2)} L/h)</strong>${legacyNote}`;
+      document.getElementById("pkVdFormulaBox").innerHTML = `${prior.vdLabel}　<strong>(${prior.vdPop.toFixed(1)} L)</strong>`;
+
+      const bwKey = document.getElementById("pkBayesWeight").value || "standard";
+      const bwMeta = Core.BAYES_WEIGHT_MAP[bwKey] || Core.BAYES_WEIGHT_MAP.standard;
+      const pv = prior.variability;
+      const effSigTxt = pv.sigmaProp > 0 && pv.sigmaAdd > 0
+        ? `σprop ${(pv.sigmaProp * 100 * bwMeta.sigmaScale).toFixed(1)}%＋σadd ${(pv.sigmaAdd * bwMeta.sigmaScale).toFixed(2)}`
+        : pv.sigmaProp > 0
+          ? `σprop ${(pv.sigmaProp * 100 * bwMeta.sigmaScale).toFixed(1)}%`
+          : `σadd ${(pv.sigmaAdd * bwMeta.sigmaScale).toFixed(2)} mg/L`;
+      document.getElementById("pkBayesHintBox").innerHTML = `${bwMeta.hint}<br /><span class="mono" style="font-size:0.71rem;color:var(--slate-600);">作用於 MAP：σ × ${bwMeta.sigmaScale.toFixed(1)}（${effSigTxt}）</span>`;
+
+      // Block check (age<18, pregnant, AKI, HD, CRRT)
       const blocks = getBlockReasons(p);
       if (blocks.length) {
         document.getElementById("pkBlockAlert").classList.remove("hidden");
@@ -2548,9 +3536,44 @@
       document.getElementById("pkMainWrap").classList.remove("hidden");
 
       const dose = getNum("pkDose") || 1000;
-      const tau = parseFloat(document.getElementById("pkTau").value) || 12;
-      const tinf = getNum("pkTinf") || 1;
-      // 穩定與採樣狀態智慧判定 (Steady State Analysis)
+      const tau = Math.max(4, getNum("pkTau") || 12);
+      const tinf = Math.max(0.5, getNum("pkTinf") || 1);
+      const sugTinf = Core.suggestTinf(dose);
+
+      // Loading Dose parameters with ACTUAL datetime-local anchoring
+      const hasLD = document.getElementById("pkHadLD").checked;
+      document.getElementById("pkLDDetails").classList.toggle("hidden", !hasLD);
+      document.getElementById("pkSampleT2DTWrap").classList.toggle("hidden", !hasLD);
+      document.getElementById("pkSampleT1DTWrap").classList.toggle("hidden", !(hasLD && State.sampleMode === 2));
+
+      const ldDose = Math.max(250, getNum("pkLDDose") || Core.calcLD(p.weightKg, 25).rec);
+      const ldTinf = Math.max(0.5, getNum("pkLDTinf") || Core.suggestTinf(ldDose));
+      const ldDT = parseDTLocal(document.getElementById("pkLDDateTime").value) || new Date(2027, 0, 2, 3, 0);
+      const md1DT = parseDTLocal(document.getElementById("pkMD1DateTime").value) || addHoursDT(ldDT, 6);
+      const rawLdInterval = diffHoursDT(ldDT, md1DT); // Actual start-to-start interval (can be <0 if erroneous!)
+      const ldInterval = rawLdInterval;
+      const ldPostInfGap = rawLdInterval - ldTinf;
+      const anchorDT = hasLD ? (rawLdInterval < 0 ? md1DT : ldDT) : null;
+      const ldStartRel = hasLD ? Math.max(0, diffHoursDT(anchorDT, ldDT)) : 0;
+      const md1StartRel = hasLD ? Math.max(0, diffHoursDT(anchorDT, md1DT)) : 0;
+      const ldEndDT = addHoursDT(ldDT, ldTinf);
+
+      document.getElementById("pkLDInterval").value = hasLD ? rawLdInterval.toFixed(1) : "";
+      document.getElementById("pkLDIntervalDisplay").textContent = `${rawLdInterval.toFixed(1)} hr`;
+      document.getElementById("pkLDPostInfDisplay").textContent = rawLdInterval < ldTinf
+        ? (rawLdInterval < 0 ? "順序倒置" : `重疊 ${(ldTinf - rawLdInterval).toFixed(1)} hr`)
+        : `${ldPostInfGap.toFixed(1)} hr`;
+
+      // T1 / T2 hints
+      document.getElementById("pkT1Hint").textContent = `建議輸注結束後 ≥1 小時 (Tinf + 1 = ${(tinf + 1).toFixed(1).replace(/\.0$/, "")} hr)`;
+      document.getElementById("pkT2Hint").textContent = `通常為給藥前 30 分鐘 (即 Tau - 0.5 = ${(tau - 0.5).toFixed(1).replace(/\.0$/, "")} hr)`;
+
+      const peakVal = getNum("pkPeak");
+      const t1Val = getNum("pkT1");
+      const troughVal = getNum("pkTrough");
+      const t2Val = getNum("pkT2");
+
+      // Steady State & TDM Sampling Status
       const tdmDoseNum = Math.max(1, parseInt(document.getElementById("pkTdmDoseNum").value, 10) || 3);
       State.tdmDoseNum = tdmDoseNum;
       const nDoses = Math.max(3, Math.min(20, parseInt(document.getElementById("pkNDoses").value, 10) || 5));
@@ -2560,7 +3583,10 @@
       const estTHalfPrior = prior.halfLifePop;
       const ssMinHr = 4.0 * estTHalfPrior;
       const ssMaxHr = 5.0 * estTHalfPrior;
-      const elapsedBeforeDose = (tdmDoseNum - 1) * tau;
+      const tObsBeforeMD1 = hasLD && State.sampleT2BeforeMD1 && State.sampleT2CustomAbsDT && State.sampleT2CustomAbsDT < md1DT;
+      const elapsedBeforeDose = hasLD
+        ? (tObsBeforeMD1 ? Math.max(0, diffHoursDT(ldDT, State.sampleT2CustomAbsDT)) : (Math.max(0, rawLdInterval) + (tdmDoseNum - 1) * tau))
+        : ((tdmDoseNum - 1) * tau);
       const autoIsSS = elapsedBeforeDose >= ssMinHr;
       if (!State.ssManualOverride) {
         State.isSteadyState = autoIsSS;
@@ -2569,66 +3595,261 @@
         const hEl = document.getElementById("ssSourceHint");
         if (hEl) hEl.textContent = autoIsSS ? "智慧判定：已達穩態（≥4×t½），可手動切換" : "智慧判定：尚未達穩態（<4×t½），可手動切換";
       }
+      document.getElementById("pkTdmDoseHint").textContent = hasLD
+        ? (tObsBeforeMD1
+            ? "目前採血時間位於 LD 與 MD₁ 之間（自動以單劑 LD 計算）"
+            : `已勾選 LD：指第幾劑維持劑量 (MD #)，抽血位於 MD #${tdmDoseNum} 後（MD #${tdmDoseNum + 1} 前）`)
+        : "請輸入欲錨定非穩態公式的劑次 (例如: 1, 3)";
       document.getElementById("ssAnalysisBox").innerHTML = `
         <div class="ss-analysis-title">ⓘ 系統智慧穩態判定 (Steady State Analysis)</div>
         <div>CrCl：<strong class="mono">${prior.crclUsed.toFixed(1)}</strong> mL/min　預估達穩態所需時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">${ssMinHr.toFixed(1)} ~ ${ssMaxHr.toFixed(1)} hr (${(ssMinHr / 24).toFixed(2)} ~ ${(ssMaxHr / 24).toFixed(2)} 天)</span></div>
-        <div>目前抽血點為第 <span style="color:var(--blue-700);font-weight:700;" class="mono">${tdmDoseNum}</span> 劑給藥前，已歷經時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">${elapsedBeforeDose.toFixed(1).replace(/\.0$/, "")}</span> hr。${autoIsSS ? `<span class="badge b-emerald" style="margin-left:4px;">估計已達穩態</span>` : `<span class="badge b-amber" style="margin-left:4px;">估計非穩態</span>`}</div>`;
+        <div>目前抽血點為第 <span style="color:var(--blue-700);font-weight:700;" class="mono">${tdmDoseNum}</span> 劑${hasLD ? "維持劑量 (前有 LD)" : ""}給藥前，已歷經時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">${elapsedBeforeDose.toFixed(1).replace(/\.0$/, "")}</span> hr。${autoIsSS ? `<span class="badge b-emerald" style="margin-left:4px;">估計已達穩態</span>` : `<span class="badge b-amber" style="margin-left:4px;">估計非穩態</span>`}</div>`;
 
       const isSS = State.isSteadyState;
-      const c1 = getNum("pkC1"), t1 = getNum("pkT1"), type1 = document.getElementById("pkType1").value;
-      const c2 = getNum("pkC2"), t2 = getNum("pkT2"), type2 = document.getElementById("pkType2").value;
 
+      // Alerts & infusion rate checks
       const alerts = [];
       anthro.notes.forEach((n) => alerts.push({ cls: "alert-amber", txt: n }));
       if (prior.boundaryNote) alerts.push({ cls: "alert-amber", txt: prior.boundaryNote });
 
-      // 輸注速率檢核
       const rateMin = dose / (tinf * 60);
       const infWarnEl = document.getElementById("pkInfWarn");
       if (rateMin > 10 || (dose > 1000 && tinf <= 1)) {
         infWarnEl.className = "input-warning";
-        infWarnEl.textContent = `速率 ${rateMin.toFixed(1)} mg/min 偏快（建議 ≤10–15 mg/min 且 >1000 mg 延長輸注）`;
-        alerts.push({ cls: "alert-orange", txt: `輸注速率警示：vancomycin ${dose} mg 輸注 ${tinf} 小時（${rateMin.toFixed(1)} mg/min），建議延長輸注時間。` });
+        infWarnEl.textContent = `⚠️ 速率 ${rateMin.toFixed(1)} mg/min 偏快，建議輸注 ${sugTinf} hr`;
+        alerts.push({ cls: "alert-orange", txt: `輸注速率警示：vancomycin ${dose} mg 輸注 ${tinf} 小時（${rateMin.toFixed(1)} mg/min），建議至少 ${sugTinf} 小時。` });
       } else {
         infWarnEl.className = "input-hint";
-        infWarnEl.textContent = `目前輸注速率 ${rateMin.toFixed(1)} mg/min（符合規範）`;
+        infWarnEl.textContent = `💡 當前劑量建議輸注時間為 ${sugTinf} hr`;
       }
 
-      // 採血時間檢核
-      const chkSample = (c, t, typ, idx) => {
-        if (c === null || t === null) return;
-        if (typ === "peak" && t < tinf + 1) alerts.push({ cls: "alert-orange", txt: `採血時間警示（點 ${idx}）：標記 Peak 但於輸注中或結束後 <1 小時採血（${t} h）。` });
-        if (typ === "trough" && (t < tau - 1 || t > tau + 0.5)) alerts.push({ cls: "alert-amber", txt: `採血時間警示（點 ${idx}）：標記 Trough 但採血時間（${t} h）不在下一劑前 1 小時內。` });
-      };
-      if (State.sampleMode >= 1) chkSample(c1, t1, type1, 1);
-      if (State.sampleMode === 2) chkSample(c2, t2, type2, 2);
+      if (hasLD) {
+        const ldRate = ldDose / (ldTinf * 60);
+        if (ldDose > 3000) alerts.push({ cls: "alert-amber", txt: `單次負荷劑量檢核：輸入 LD ${ldDose} mg 超過指引建議上限 3,000 mg，請覆核腎毒性與輸注反應風險。` });
+        if (ldRate > 15) alerts.push({ cls: "alert-orange", txt: `LD 輸注速率警示：${ldDose} mg / ${ldTinf} hr = ${ldRate.toFixed(1)} mg/min（>15 mg/min），請延長輸注時間。` });
+      }
 
-      let pathLabel = "0 點：族群先驗估計", activeCL = prior.clPop, activeVd = prior.vdPop, mapRes = null, szRes = null;
-      if (State.sampleMode === 2 && c1 !== null && t1 !== null && c2 !== null && t2 !== null) {
+      if (State.sampleMode === 2 && peakVal !== null && t1Val !== null && t1Val < tinf + 1) {
+        alerts.push({ cls: "alert-orange", txt: `採血時間警示（Peak）：T1 = ${t1Val} hr 位於輸注中或結束後 <1 小時，可能處於分佈相尚未平衡。` });
+      }
+      if (troughVal !== null && t2Val !== null && (t2Val < tau - 1 || t2Val > tau + 0.5)) {
+        alerts.push({ cls: "alert-amber", txt: `採血時間警示（Trough）：T2 = ${t2Val} hr 不在下一劑前 1 小時內（Tau = ${tau} hr）。` });
+      }
+
+      // Superposition events for MAP anchored at actual DateTimes (sorted cleanly)
+      const mapEvents = [];
+      if (hasLD) {
+        mapEvents.push({ tStart: ldStartRel, doseMg: ldDose, tinfHr: ldTinf, isLD: true });
+        if (!tObsBeforeMD1) {
+          for (let k = 0; k < tdmDoseNum; k++) {
+            mapEvents.push({ tStart: md1StartRel + k * tau, doseMg: dose, tinfHr: tinf, isLD: false });
+          }
+        }
+        mapEvents.sort((a, b) => a.tStart - b.tStart);
+      } else {
+        for (let k = 0; k < tdmDoseNum; k++) {
+          mapEvents.push({ tStart: k * tau, doseMg: dose, tinfHr: tinf, isLD: false });
+        }
+      }
+      const sampleT2AbsDT = hasLD
+        ? (tObsBeforeMD1 ? State.sampleT2CustomAbsDT : addHoursDT(md1DT, (tdmDoseNum - 1) * tau + (t2Val !== null ? t2Val : tau - 0.5)))
+        : null;
+      const sampleT1AbsDT = (hasLD && State.sampleMode === 2 && t1Val !== null)
+        ? addHoursDT(md1DT, (tdmDoseNum - 1) * tau + t1Val)
+        : null;
+      const tObsAbsForMAP = hasLD
+        ? (sampleT2AbsDT ? diffHoursDT(anchorDT, sampleT2AbsDT) : null)
+        : (t2Val !== null ? ((tdmDoseNum - 1) * tau + t2Val) : null);
+
+      // Keep actual datetime inputs synced cleanly (skip overwriting focused input)
+      if (hasLD) {
+        const s2El = document.getElementById("pkSampleT2DT");
+        if (s2El && sampleT2AbsDT && document.activeElement !== s2El) {
+          s2El.value = fmtDTInput(sampleT2AbsDT);
+        }
+        const s1El = document.getElementById("pkSampleT1DT");
+        if (s1El && sampleT1AbsDT && document.activeElement !== s1El) {
+          s1El.value = fmtDTInput(sampleT1AbsDT);
+        }
+      }
+
+      let pathLabel = "0 點：族群先驗估計";
+      let modeHeaderTxt = State.sampleMode === 2 ? "雙採血點評估（缺值暫用先驗）" : "單採血點評估（0 點族群先驗）";
+      let activeCL = prior.clPop, activeVd = prior.vdPop, mapRes = null, szRes = null;
+
+      if (State.sampleMode === 2 && peakVal !== null && t1Val !== null && troughVal !== null && t2Val !== null) {
         try {
-          szRes = Core.runSZ({ doseMg: dose, tauHr: tau, tinfHr: tinf, c1, t1Hr: t1, c2, t2Hr: t2, isSS });
-          pathLabel = "2 點：Sawchuk-Zaske"; activeCL = szRes.cl; activeVd = szRes.vd;
-        } catch (err) { alerts.push({ cls: "alert-rose", txt: `雙點計算錯誤：${err.message}` }); }
-      } else if (State.sampleMode === 1 && c1 !== null && t1 !== null) {
-        mapRes = Core.runMAP(prior, { cObs: c1, doseMg: dose, tauHr: tau, tinfHr: tinf, tHr: t1, isSS, doseNum: tdmDoseNum });
-        pathLabel = "1 點：Bayesian MAP"; activeCL = mapRes.clPost; activeVd = mapRes.vdPost;
-        if (mapRes.poorFit) alerts.push({ cls: "alert-orange", txt: `Bayesian Poor Fit 警示（${mapRes.poorFitReasons.join("；")}）：請核對採血時間、是否漏打或腎功能近期變化。` });
+          szRes = Core.runSZ({ doseMg: dose, tauHr: tau, tinfHr: tinf, c1: peakVal, t1Hr: t1Val, c2: troughVal, t2Hr: t2Val, isSS });
+          pathLabel = "2 點：Sawchuk-Zaske";
+          modeHeaderTxt = "雙採血點評估（Sawchuk-Zaske 代數法）";
+          activeCL = szRes.cl; activeVd = szRes.vd;
+        } catch (err) {
+          alerts.push({ cls: "alert-rose", txt: `雙點計算錯誤：${err.message}` });
+        }
+      } else if (State.sampleMode === 1 && troughVal !== null && tObsAbsForMAP !== null && tObsAbsForMAP >= 0) {
+        mapRes = Core.runMAP(prior, {
+          cObs: troughVal,
+          doseMg: dose,
+          tauHr: tau,
+          tinfHr: tinf,
+          tHr: t2Val,
+          isSS: isSS && !hasLD,
+          doseNum: tdmDoseNum,
+          sigmaScale: bwMeta.sigmaScale,
+          events: (!isSS || hasLD) ? mapEvents : null,
+          tAbsHr: (!isSS || hasLD) ? tObsAbsForMAP : null
+        });
+        pathLabel = `1 點：Bayesian MAP（${bwMeta.label.split(" ")[0]}）`;
+        modeHeaderTxt = "單採血點評估（Bayesian MAP）";
+        activeCL = mapRes.clPost; activeVd = mapRes.vdPost;
+        if (mapRes.poorFit) alerts.push({ cls: "alert-orange", txt: `Bayesian Poor Fit 警示（${mapRes.poorFitReasons.join("；")}）：請核對採血時間、漏打或腎功能變化。` });
       }
       State.lastActivePK = { cl: activeCL, vd: activeVd };
 
-      document.getElementById("pkModeBadge").textContent = pathLabel;
+      document.getElementById("pkModeBadge").textContent = modeHeaderTxt;
       document.getElementById("pkResultModelTag").textContent = `${pathLabel}｜先驗 ${prior.modelName}`;
 
       const curSS = Core.calcSS(activeCL, activeVd, dose, tau, tinf);
       const curAucMic = curSS.auc1 / p.mic;
-      if (curAucMic > 600) alerts.push({ cls: "alert-orange", txt: `現行處方（vancomycin ${dose} mg Q${tau}H 輸注 ${tinf}h）預估 AUC/MIC = ${curAucMic.toFixed(0)} (>600)，具腎毒性暴露風險。` });
+      if (curAucMic > 600) alerts.push({ cls: "alert-orange", txt: `現行處方（vancomycin ${dose} mg Q${tau}H 輸注 ${tinf}h）預估穩態 AUC/MIC = ${curAucMic.toFixed(0)} (>600)，具腎毒性暴露風險。` });
       if (p.nephro === "unknown") alerts.push({ cls: "alert-slate", txt: "併用腎毒性藥物：資料不足，無法評估（未填寫不得視為安全）。" });
+
+      // Multi-dose past events anchored at actual DateTime (aligned no-LD reference!)
+      const pastEvents = [], pastEventsNoLD = [];
+      if (hasLD) {
+        pastEvents.push({ tStart: ldStartRel, doseMg: ldDose, tinfHr: ldTinf, isLD: true });
+        for (let k = 0; k < nDoses; k++) {
+          const ts = md1StartRel + k * tau;
+          pastEvents.push({ tStart: ts, doseMg: dose, tinfHr: tinf, isLD: false });
+          pastEventsNoLD.push({ tStart: ts, doseMg: dose, tinfHr: tinf, isLD: false });
+        }
+        pastEvents.sort((a, b) => a.tStart - b.tStart);
+      } else {
+        for (let k = 0; k < nDoses; k++) {
+          pastEvents.push({ tStart: k * tau, doseMg: dose, tinfHr: tinf, isLD: false });
+        }
+      }
+      const lastEv = pastEvents.reduce((a, b) => (b.tStart >= a.tStart ? b : a), pastEvents[0]);
+
+      // Actual LD -> MD1 residual concentration & abnormal interval classification
+      let day1WithLDTotal = null, cResAtMD1 = 0, ldIntervalAlertMsg = "", ldIntervalSeverity = "ok";
+      if (hasLD) {
+        const ldOnlyEv = [{ tStart: ldStartRel, doseMg: ldDose, tinfHr: ldTinf, isLD: true }];
+        cResAtMD1 = rawLdInterval >= 0 ? Core.sumC(md1StartRel, ldOnlyEv, curSS.kel, curSS.vd) : 0;
+        const cEndLD = Core.sumC(ldStartRel + ldTinf, ldOnlyEv, curSS.kel, curSS.vd);
+        const pkMD1WithLD = Core.sumC(md1StartRel + tinf, pastEvents, curSS.kel, curSS.vd);
+        const pkMD1NoLD = Core.sumC(md1StartRel + tinf, pastEventsNoLD, curSS.kel, curSS.vd);
+
+        day1WithLDTotal = pastEvents.filter((e) => e.tStart >= 0 && e.tStart < 24 - 1e-6).reduce((s, e) => s + e.doseMg, 0);
+        const ldMgKg = ldDose / p.weightKg;
+        const aucDay1 = (evs) => {
+          let tot = 0, prev = Core.sumC(0, evs, curSS.kel, curSS.vd);
+          for (let t = 0.1; t <= 24.0001; t += 0.1) { const cur = Core.sumC(t, evs, curSS.kel, curSS.vd); tot += 0.5 * (prev + cur) * 0.1; prev = cur; }
+          return tot;
+        };
+        const aLD = aucDay1(pastEvents), aNo = aucDay1(pastEventsNoLD);
+        const d1HD = Core.classifyHD(day1WithLDTotal, p.weightKg);
+
+        // Abnormal interval checks (negative, infusion overlap, <4h stacking, <0.5*Tau or Cres>20, >1.5*Tau gap)
+        const intBar = document.getElementById("pkLDIntervalBar");
+        const intBadge = document.getElementById("pkLDIntervalBadge");
+        const intAlertEl = document.getElementById("pkLDIntervalAlert");
+        document.getElementById("pkLDResConcDisplay").textContent = rawLdInterval >= 0 ? `${cResAtMD1.toFixed(1)} μg/mL` : "--";
+
+        if (rawLdInterval < 0) {
+          ldIntervalSeverity = "danger";
+          ldIntervalAlertMsg = `日期時間順序異常：維持劑量第一劑（${fmtDTShort(md1DT)}）早於負荷劑量（${fmtDTShort(ldDT)}），實際間隔 ${rawLdInterval.toFixed(1)} hr，請更正日期時間。`;
+          intBar.className = "pk-ld-interval-bar is-danger";
+          intBadge.className = "badge b-rose"; intBadge.textContent = "時間倒置異常";
+          intAlertEl.className = "pk-ld-alert-inline alert-rose";
+          alerts.push({ cls: "alert-rose", txt: `⛔ ${ldIntervalAlertMsg}` });
+        } else if (rawLdInterval < ldTinf) {
+          ldIntervalSeverity = "danger";
+          ldIntervalAlertMsg = `輸注時間重疊異常：LD（${fmtDTShort(ldDT)} 開始，輸注 ${ldTinf} hr，預計 ${fmtDTShort(ldEndDT)} 結束）尚未結束即開始 MD₁（${fmtDTShort(md1DT)}），重疊 ${(ldTinf - rawLdInterval).toFixed(1)} hr，嚴禁同時輸注疊加！`;
+          intBar.className = "pk-ld-interval-bar is-danger";
+          intBadge.className = "badge b-rose"; intBadge.textContent = "輸注重疊禁止";
+          intAlertEl.className = "pk-ld-alert-inline alert-rose";
+          alerts.push({ cls: "alert-rose", txt: `⛔ ${ldIntervalAlertMsg}` });
+        } else if (rawLdInterval < 4) {
+          ldIntervalSeverity = "danger";
+          ldIntervalAlertMsg = `間隔過短堆疊警示：LD → MD₁ 僅 ${rawLdInterval.toFixed(1)} hr（< 4 hr，LD 輸注結束後僅 ${ldPostInfGap.toFixed(1)} hr），MD₁ 前殘餘濃度達 ${cResAtMD1.toFixed(1)} μg/mL，具嚴重堆疊風險！`;
+          intBar.className = "pk-ld-interval-bar is-danger";
+          intBadge.className = "badge b-rose"; intBadge.textContent = "間隔過短 (<4h)";
+          intAlertEl.className = "pk-ld-alert-inline alert-rose";
+          alerts.push({ cls: "alert-rose", txt: `⛔ ${ldIntervalAlertMsg}` });
+        } else if (rawLdInterval < 0.5 * tau || cResAtMD1 > 20) {
+          ldIntervalSeverity = "warn";
+          const why = [];
+          if (rawLdInterval < 0.5 * tau) why.push(`間隔 ${rawLdInterval.toFixed(1)} hr < 0.5 × Tau (${(0.5 * tau).toFixed(1)} hr)`);
+          if (cResAtMD1 > 20) why.push(`MD₁ 前預估殘餘濃度 ${cResAtMD1.toFixed(1)} μg/mL > 20`);
+          ldIntervalAlertMsg = `間隔偏短／殘餘偏高提醒：${why.join(" 且 ")}，接續 MD₁ 後峰值將抬升至 ${pkMD1WithLD.toFixed(1)} μg/mL，請藥師確認是否延後 MD₁ 或調整劑量。`;
+          intBar.className = "pk-ld-interval-bar is-warn";
+          intBadge.className = "badge b-orange"; intBadge.textContent = cResAtMD1 > 20 ? "殘餘 > 20 注意" : "偏短 (<0.5×Tau)";
+          intAlertEl.className = "pk-ld-alert-inline alert-orange";
+          alerts.push({ cls: "alert-orange", txt: `⚠️ ${ldIntervalAlertMsg}` });
+        } else if (rawLdInterval > 1.5 * tau && cResAtMD1 < 10) {
+          ldIntervalSeverity = "warn";
+          ldIntervalAlertMsg = `負荷後空窗過長警示：LD → MD₁ 達 ${rawLdInterval.toFixed(1)} hr（> 1.5 × Tau = ${(1.5 * tau).toFixed(1)} hr）且 MD₁ 前殘餘濃度降至 ${cResAtMD1.toFixed(1)} μg/mL（< 10），建議評估提早銜接或重新給予負荷劑量。`;
+          intBar.className = "pk-ld-interval-bar is-warn";
+          intBadge.className = "badge b-orange"; intBadge.textContent = "空窗過長";
+          intAlertEl.className = "pk-ld-alert-inline alert-orange";
+          alerts.push({ cls: "alert-orange", txt: `⚠️ ${ldIntervalAlertMsg}` });
+        } else if (rawLdInterval > 1.5 * tau) {
+          ldIntervalSeverity = "warn";
+          ldIntervalAlertMsg = `間隔偏長提醒：LD → MD₁ 為 ${rawLdInterval.toFixed(1)} hr（> 1.5 × Tau = ${(1.5 * tau).toFixed(1)} hr），MD₁ 前預估殘餘濃度為 ${cResAtMD1.toFixed(1)} μg/mL。`;
+          intBar.className = "pk-ld-interval-bar is-warn";
+          intBadge.className = "badge b-amber"; intBadge.textContent = "間隔偏長";
+          intAlertEl.className = "pk-ld-alert-inline alert-amber";
+          alerts.push({ cls: "alert-amber", txt: `⚠️ ${ldIntervalAlertMsg}` });
+        } else {
+          intBar.className = "pk-ld-interval-bar is-ok";
+          intBadge.className = "badge b-emerald";
+          intBadge.textContent = Math.abs(rawLdInterval - tau) < 0.05 ? "同 Tau 銜接" : (rawLdInterval < tau ? `提前 ${(tau - rawLdInterval).toFixed(1)}h 銜接` : `延後 ${(rawLdInterval - tau).toFixed(1)}h 銜接`);
+          intAlertEl.className = "hidden";
+          intAlertEl.textContent = "";
+        }
+        if (ldIntervalAlertMsg) {
+          intAlertEl.textContent = ldIntervalAlertMsg;
+        }
+
+        // Actual sampling datetime cross-reference text
+        const s2MetaEl = document.getElementById("pkSampleT2Meta");
+        if (s2MetaEl && sampleT2AbsDT) {
+          const hrsSinceLD = diffHoursDT(ldDT, sampleT2AbsDT);
+          if (tObsBeforeMD1) {
+            const hrsBeforeMD1 = diffHoursDT(sampleT2AbsDT, md1DT);
+            s2MetaEl.innerHTML = `實測採血時間：<strong>${fmtDTShort(sampleT2AbsDT)}</strong>｜位於 <strong>MD₁ (${fmtDTShort(md1DT)}) 前 ${hrsBeforeMD1.toFixed(1)} hr</strong>｜距 LD (${fmtDTShort(ldDT)}) 經過 <strong>${hrsSinceLD.toFixed(1)} hr</strong>（僅以 LD 疊加估計）。`;
+          } else {
+            const prevMDStart = addHoursDT(md1DT, (tdmDoseNum - 1) * tau);
+            const nextMDStart = addHoursDT(md1DT, tdmDoseNum * tau);
+            const hrsSincePrev = diffHoursDT(prevMDStart, sampleT2AbsDT);
+            const hrsToNext = diffHoursDT(sampleT2AbsDT, nextMDStart);
+            s2MetaEl.innerHTML = `實測採血時間：<strong>${fmtDTShort(sampleT2AbsDT)}</strong>｜<strong>第 ${tdmDoseNum + 1} 劑 MD (${fmtDTShort(nextMDStart)}) 前 ${hrsToNext.toFixed(1)} hr</strong>｜距上一劑 MD #${tdmDoseNum} (${fmtDTShort(prevMDStart)}) 經過 <strong>${hrsSincePrev.toFixed(1)} hr</strong>｜距 LD 已歷經 <strong>${hrsSinceLD.toFixed(1)} hr</strong>。`;
+          }
+        }
+        const s1MetaEl = document.getElementById("pkSampleT1Meta");
+        if (s1MetaEl && sampleT1AbsDT) {
+          const prevMDStart = addHoursDT(md1DT, (tdmDoseNum - 1) * tau);
+          const hrsSincePrev = diffHoursDT(prevMDStart, sampleT1AbsDT);
+          s1MetaEl.innerHTML = `Peak 實際採血時間：<strong>${fmtDTShort(sampleT1AbsDT)}</strong>｜距上一劑 MD #${tdmDoseNum} (${fmtDTShort(prevMDStart)}) 經過 <strong>${hrsSincePrev.toFixed(1)} hr</strong>（雙點採 Sawchuk-Zaske 代數法）。`;
+        }
+
+        document.getElementById("pkLDSummaryLine").innerHTML =
+          `LD <strong>${ldDose} mg</strong>（${ldMgKg.toFixed(1)} mg/kg ABW，${fmtDTShort(ldDT)}–${fmtDTShort(ldEndDT)}，結束峰值 <span class="mono">${cEndLD.toFixed(1)}</span> μg/mL）→ ` +
+          `MD₁ <strong>${dose} mg</strong>（${fmtDTShort(md1DT)}，殘餘 Cres <strong class="mono">${cResAtMD1.toFixed(1)}</strong> μg/mL）｜` +
+          `MD₁ Peak：<strong class="mono">${pkMD1WithLD.toFixed(1)}</strong> vs 無 LD <span class="mono">${pkMD1NoLD.toFixed(1)}</span> μg/mL｜` +
+          `首 24h [0–24h] AUC：<strong class="mono">${aLD.toFixed(0)}</strong> vs 無 LD <span class="mono">${aNo.toFixed(0)}</span> mg·h/L` +
+          (d1HD.overall !== "normal" ? ` <span class="badge ${d1HD.overall === "orange" ? "b-orange" : "b-amber"}">首 24h 含 Loading：${day1WithLDTotal} mg</span>` : "");
+
+        if (d1HD.overall !== "normal") {
+          alerts.push({ cls: d1HD.overall === "orange" ? "alert-orange" : "alert-amber", txt: `首日含 Loading 提醒：前 24 小時（${fmtDTShort(anchorDT)}–${fmtDTShort(addHoursDT(anchorDT, 24))}）實際給藥總量達 ${day1WithLDTotal} mg（${d1HD.mgKg.toFixed(1)} mg/kg/day ABW），屬軟性提醒，後續維持量 ${curSS.dailyDose} mg/day。` });
+        }
+      }
 
       const cands = Core.recommendRegimens(activeCL, activeVd, p.weightKg, p.mic);
       const manualNewTau = document.getElementById("pkTargetNewTau").value;
       const topRec = manualNewTau === "auto" ? cands[0] : (cands.find((c) => c.tauHr === parseInt(manualNewTau, 10)) || cands[0]);
 
-      // 頻次轉換模擬
       const lastTimeStr = document.getElementById("pkLastTime").value;
       const showTrans = Boolean(lastTimeStr && (topRec.tauHr !== tau || document.getElementById("pkForceTrans").checked));
       let transRes = null, activeHD = topRec.hd;
@@ -2640,7 +3861,7 @@
           oldDose: dose, oldTau: tau, oldTinf: tinf, lastTimeStr, isOldSS: isSS,
           newTau: topRec.tauHr, baseNewDose: topRec.doseMg,
           stdTimesList: stdMap[topRec.tauHr] || ["09:00"],
-          isSevere: p.isICU || INF_CATS[p.indIdx][1] === "inv"
+          isSevere: p.isICU || ind[1] === "inv"
         });
         if (transRes) {
           const slot = (State.useBridge && transRes.bridgeCand) ? transRes.bridgeCand : transRes.bestStd;
@@ -2654,7 +3875,6 @@
       const pkRC = document.getElementById("pkReviewCard");
       if (rcHTML) { pkRC.classList.remove("hidden"); pkRC.innerHTML = rcHTML; } else pkRC.classList.add("hidden");
 
-      // AUC 結果卡與參數盒
       const aucColor = (curAucMic >= 400 && curAucMic <= 600) ? "text-emerald" : curAucMic > 600 ? "text-rose" : "text-orange";
       document.getElementById("pkAucHero").innerHTML = `
         <div class="hero-label">現行療程穩態 AUC24 / MIC（主目標 400–600）</div>
@@ -2671,20 +3891,9 @@
         <div class="mini-stat"><div class="k">排除速率 Kel</div><div class="v mono">${curSS.kel.toFixed(4)}</div><div style="font-size:0.72rem;">1/h</div></div>
         <div class="mini-stat"><div class="k">半衰期 t½</div><div class="v mono">${curSS.halfLife.toFixed(1)}</div><div style="font-size:0.72rem;">hours</div></div>`;
 
-      // 建構多劑過去給藥事件（支援首劑 Loading Dose 選項）
-      const hadLD = document.getElementById("pkHadLD").checked;
-      const ldInfo = Core.calcLD(p.weightKg, 25);
-      const pastEvents = [];
-      for (let k = 0; k < nDoses; k++) {
-        const dMg = (hadLD && k === 0) ? ldInfo.rec : dose;
-        const dTinf = (hadLD && k === 0) ? ldInfo.tinf : tinf;
-        pastEvents.push({ tStart: k * tau, doseMg: dMg, tinfHr: dTinf });
-      }
-      const lastEv = pastEvents[pastEvents.length - 1];
+      // Washout Prediction
       const tEndLastInf = lastEv.tStart + lastEv.tinfHr;
       const cEndLastInf = Core.sumC(tEndLastInf, pastEvents, curSS.kel, curSS.vd);
-
-      // 停藥與廓清時間預估 (Washout Prediction) 紫色卡計算
       const enableWashout = document.getElementById("chkEnableWashout").checked;
       const safeTarget = Math.max(0.5, getNum("woTargetConc") || 10);
       const exactFromEOI = cEndLastInf > safeTarget ? Math.log(cEndLastInf / safeTarget) / curSS.kel : 0;
@@ -2699,35 +3908,48 @@
         woResEl.innerHTML = `
           <div class="washout-result-label">系統判斷達標所需停藥時間：</div>
           <div class="washout-result-main">
-            於第 <span style="color:#7e22ce;" class="mono">${nDoses}</span> 劑給藥後，建議常規停藥
+            於第 <span style="color:#7e22ce;" class="mono">${nDoses}</span> 劑${hasLD ? " MD " : ""}給藥後，建議常規停藥
             <span class="washout-big-num mono">${autoRoundedHold}</span> 小時
           </div>
-          <div class="washout-exact">(精算達標時間點：<span class="mono">${exactHoldFromLastStart.toFixed(1)}</span> hr 後降至 ${safeTarget} μg/mL${cEndLastInf <= safeTarget ? "，輸注結束即低於目標" : ""})</div>`;
+          <div class="washout-exact">(精算達標時間點：<span class="mono">${exactHoldFromLastStart.toFixed(1)}</span> hr 後降至 ${safeTarget} μg/mL${anchorDT ? `｜<strong>${fmtDTShort(addHoursDT(anchorDT, lastEv.tStart + exactHoldFromLastStart))}</strong>` : ""}${cEndLastInf <= safeTarget ? "，輸注結束即低於目標" : ""})</div>`;
       } else {
         woResEl.innerHTML = `
           <div class="washout-result-label">手動自訂停藥時間預估：</div>
           <div class="washout-result-main">
-            於第 <span style="color:#7e22ce;" class="mono">${nDoses}</span> 劑給藥後，手動停藥
+            於第 <span style="color:#7e22ce;" class="mono">${nDoses}</span> 劑${hasLD ? " MD " : ""}給藥後，手動停藥
             <span class="washout-big-num mono">${manualHold}</span> 小時
           </div>
           <div class="washout-exact">(停藥結束當下預估濃度：<span class="mono">${concAtManualHold.toFixed(1)}</span> μg/mL｜達標 ${safeTarget} μg/mL 精算約 <span class="mono">${exactHoldFromLastStart.toFixed(1)}</span> hr)</div>`;
       }
 
-      // 動態多劑累積曲線模擬（藍＝個體預估 Posterior，綠＝新處方 New Regimen）
-      const bandRange = INF_CATS[p.indIdx][2] === "severe" ? [15, 20] : [10, 15];
+      const bandRange = ind[2] === "severe" ? [15, 20] : [10, 15];
       const obsPts = [];
       const calcObsAbsT = (tRel) => {
         if (tRel === null) return null;
+        if (hasLD) {
+          const mdIdx = Math.max(0, Math.min(nDoses - 1, tdmDoseNum - 1));
+          return md1StartRel + mdIdx * tau + tRel;
+        }
         if (isSS) return (Math.max(1, nDoses - 1) - 1) * tau + tRel;
-        return (Math.max(0, Math.min(nDoses - 1, tdmDoseNum - 1))) * tau + tRel;
+        return Math.max(0, Math.min(nDoses - 1, tdmDoseNum - 1)) * tau + tRel;
       };
-      if (State.sampleMode >= 1 && c1 !== null && t1 !== null) obsPts.push({ t: calcObsAbsT(t1), c: c1, lbl: `實測: ${c1}` });
-      if (State.sampleMode === 2 && c2 !== null && t2 !== null) obsPts.push({ t: calcObsAbsT(t2), c: c2, lbl: `實測2: ${c2}` });
+      if (State.sampleMode === 2 && peakVal !== null && t1Val !== null) {
+        const pt1Abs = hasLD && sampleT1AbsDT ? diffHoursDT(anchorDT, sampleT1AbsDT) : calcObsAbsT(t1Val);
+        obsPts.push({ t: pt1Abs, c: peakVal, lbl: hasLD && sampleT1AbsDT ? `實測Peak: ${peakVal} (${fmtDTShort(sampleT1AbsDT)})` : `實測Peak: ${peakVal}` });
+      }
+      if (troughVal !== null && tObsAbsForMAP !== null) {
+        const pt2Abs = hasLD && sampleT2AbsDT ? diffHoursDT(anchorDT, sampleT2AbsDT) : calcObsAbsT(t2Val);
+        obsPts.push({ t: pt2Abs, c: troughVal, lbl: hasLD && sampleT2AbsDT ? `實測: ${troughVal} (${fmtDTShort(sampleT2AbsDT)})` : `實測: ${troughVal}` });
+      }
 
+      const nextSwitchHr = lastEv.tStart + (enableWashout ? activeHoldHr : tau);
       renderMultiDoseChart({
         curDose: dose, curTau: tau, curTinf: tinf,
+        hasLD, ldDose, ldTinf, ldInterval: rawLdInterval,
+        anchorDT, ldDT, md1DT, ldStartRel, md1StartRel,
         kel: curSS.kel, vd: curSS.vd,
         pastEvents,
+        compareNoLDEvents: hasLD ? pastEventsNoLD : null,
         newRec: topRec,
         bandRange,
         obsPts,
@@ -2736,11 +3958,10 @@
           mode: State.washoutMode,
           targetConc: State.washoutMode === "auto" ? safeTarget : concAtManualHold,
           exactHoldHr: State.washoutMode === "auto" ? exactHoldFromLastStart : manualHold,
-          switchStartHr: enableWashout ? (lastEv.tStart + activeHoldHr) : (nDoses * tau)
+          switchStartHr: nextSwitchHr
         }
       });
 
-      // 計算步驟摺疊 (StepCard + Bauer/Matzke)
       const comp = Core.calcBauerMatzke(p.weightKg, anthro.crclStd, 500 * p.mic);
       let stepsHTML = `
         <div class="step-card">
@@ -2749,23 +3970,22 @@
           <div class="step-result">選用體重：${anthro.wtType} (${anthro.wtKg.toFixed(1)} kg)｜標準 CrCl：${anthro.crclStd.toFixed(1)} mL/min｜代入模型 CrCl：${prior.crclUsed.toFixed(1)} mL/min（${prior.crclLabel}）</div>
         </div>
         <div class="step-card">
-          <div class="step-title">步驟 2：族群先驗模型（${prior.modelName}）</div>
-          <div class="step-formula">${prior.modelKey === "Buelga" ? "CL = CrCl × 0.06 × 1.08；Vd = 0.98 × ABW" : prior.modelKey === "Roberts" ? "CL = 4.58 × CrCl(1.73m²)/100；Vd = 1.53 × ABW" : prior.modelKey === "Adane" ? "CL = 6.54 × CrCl(TBW)/125；Vd = 0.51 × ABW" : "CL = 3.23 × (CrCl/40)^0.69；Vd = 0.78 × ABW"}</div>
-          <div class="step-result">CLpop = ${prior.clPop.toFixed(2)} L/h｜Vdpop = ${prior.vdPop.toFixed(1)} L${prior.vdOverride ? "（已套用自訂 Vd 覆寫）" : ""}</div>
+          <div class="step-title">步驟 2：先驗模型（CL: ${clModelKey} / Vd: ${vdModelKey}）</div>
+          <div class="step-formula">${Core.CL_FORMULA_TXT[clModelKey]}；${prior.vdLabel}</div>
+          <div class="step-result">CLpop = ${prior.clPop.toFixed(2)} L/h｜Vdpop = ${prior.vdPop.toFixed(1)} L${hasLD ? `｜含 LD ${ldDose} mg (${ldTinf}h, ${fmtDTFull(ldDT)}) → MD₁ (${fmtDTFull(md1DT)}), 實際間隔 ${rawLdInterval.toFixed(1)}h, MD₁ 前殘餘 ${cResAtMD1.toFixed(1)} μg/mL` : ""}</div>
         </div>`;
 
       if (mapRes) {
-        const v = prior.variability;
         stepsHTML += `
           <div class="step-card highlight">
-            <div class="step-title">步驟 3：單點 Bayesian MAP（Burton 1985 文獻標準式）</div>
+            <div class="step-title">步驟 3：單點 Bayesian MAP（Burton 1985 文獻標準式｜信任度：${bwMeta.label}）</div>
             <div class="step-formula">OBJ = η_CL²/ω_CL² + η_Vd²/ω_Vd² + (Cobs − Cpred)²/Var + ln(Var)</div>
-            <div class="step-result">ω/σ（${v.tier}）：ωCL=${v.omegaCL.toFixed(4)} (${v.omegaCL_CV}%)、ωVd=${v.omegaVd.toFixed(4)} (${v.omegaVd_CV}%)、σprop=${(v.sigmaProp * 100).toFixed(2)}%、σadd=${v.sigmaAdd} mg/L<br />η_CL=${mapRes.etaCL.toFixed(4)} (|η|/ω=${mapRes.zCL.toFixed(2)})｜η_Vd=${mapRes.etaVd.toFixed(4)} (|η|/ω=${mapRes.zVd.toFixed(2)})｜OBJ=${mapRes.objFinal.toFixed(4)}｜Cobs ${mapRes.cObs} vs Cpred ${mapRes.cPred.toFixed(1)} mg/L</div>
+            <div class="step-result">原論文 ω/σ（${pv.tier}）：ωCL=${pv.omegaCL.toFixed(4)} (${pv.omegaCL_CV}%)、ωVd=${pv.omegaVd.toFixed(4)} (${pv.omegaVd_CV}%)、σprop=${(pv.sigmaProp * 100).toFixed(2)}%、σadd=${pv.sigmaAdd} mg/L<br />信任度縮放倍率：σ × <strong>${mapRes.sigmaScale.toFixed(1)}</strong> → 代入 σprop=${(mapRes.effSigProp * 100).toFixed(2)}%、σadd=${mapRes.effSigAdd.toFixed(2)} mg/L、minVar=${mapRes.effMinVar.toFixed(3)}<br />η_CL=${mapRes.etaCL.toFixed(4)} (|η|/ω=${mapRes.zCL.toFixed(2)})｜η_Vd=${mapRes.etaVd.toFixed(4)} (|η|/ω=${mapRes.zVd.toFixed(2)})｜OBJ=${mapRes.objFinal.toFixed(4)}｜Cobs ${mapRes.cObs} vs Cpred ${mapRes.cPred.toFixed(2)} mg/L</div>
           </div>`;
       } else if (szRes) {
         stepsHTML += `
           <div class="step-card highlight">
-            <div class="step-title">步驟 3：雙點 Sawchuk-Zaske 一室反算</div>
+            <div class="step-title">步驟 3：雙點 Sawchuk-Zaske 一室反算（不套用貝氏信任度縮放）</div>
             <div class="step-formula">Kel = ln(C1 / C2) / (t2 − t1)；Vd = [(Dose/Tinf)(1−e^(−Kel·Tinf))] / [Kel·(Cmax − Cmin·e^(−Kel·Tinf))]</div>
             <div class="step-result">Kel = ${szRes.kel.toFixed(4)} /h (t½ = ${szRes.halfLife.toFixed(2)} h)｜外推 Cmax = ${szRes.cMax.toFixed(1)}、Cmin = ${szRes.cMin.toFixed(1)} mg/L｜Vd = ${szRes.vd.toFixed(1)} L｜CL = ${szRes.cl.toFixed(2)} L/h</div>
           </div>`;
@@ -2778,9 +3998,9 @@
           <div class="step-result">法一：${curSS.auc1.toFixed(1)} vs 法二：${curSS.auc2.toFixed(1)} mg·h/L（差異 ${curSS.aucDiffPct.toFixed(2)}% ${curSS.aucDiffAlert ? "⚠️ >5% 請確認非穩態" : "✓ 正常"}）</div>
           <div class="tbl-wrap">
             <table>
-              <thead><tr><th>對照模型（僅供查核，不取代偏好法）</th><th>CL (L/h)</th><th>Vd (L)</th><th>目標 AUC 建議每日量</th></tr></thead>
+              <thead><tr><th>對照模型（僅供查核，不取代四先驗偏好法）</th><th>CL (L/h)</th><th>Vd (L)</th><th>目標 AUC 建議每日量</th></tr></thead>
               <tbody>
-                <tr><td>偏好先驗（${prior.modelName}）</td><td class="mono">${prior.clPop.toFixed(2)}</td><td class="mono">${prior.vdPop.toFixed(1)}</td><td class="mono">${Math.round((prior.clPop * 500 * p.mic) / 250) * 250} mg</td></tr>
+                <tr><td>目前選定（${prior.modelName}）</td><td class="mono">${prior.clPop.toFixed(2)}</td><td class="mono">${prior.vdPop.toFixed(1)}</td><td class="mono">${Math.round((prior.clPop * 500 * p.mic) / 250) * 250} mg</td></tr>
                 <tr><td>Bauer 2008</td><td class="mono">${comp.bauer.cl.toFixed(2)}</td><td class="mono">${comp.bauer.vd.toFixed(1)}</td><td class="mono">${comp.bauer.dailyDose} mg</td></tr>
                 <tr><td>Matzke 1984（係數 0.689）</td><td class="mono">${comp.matzke.cl.toFixed(2)}</td><td class="mono">${comp.matzke.vd.toFixed(1)}</td><td class="mono">${comp.matzke.dailyDose} mg</td></tr>
               </tbody>
@@ -2790,7 +4010,6 @@
         </div>`;
       document.getElementById("pkAuditSteps").innerHTML = stepsHTML;
 
-      // 頻次轉換主推薦與收折比較表
       const tCard = document.getElementById("pkTransitionCard");
       if (transRes) {
         const b = transRes.bestStd;
@@ -2833,7 +4052,6 @@
           </details>`;
       } else tCard.className = "hidden";
 
-      // 推薦方案比對表（依 Q 分組，雙標達成紅框）
       const grouped = [6, 8, 12, 24].map((q) => ({ q, rows: cands.filter((c) => c.tauHr === q).sort((a, b) => a.doseMg - b.doseMg) }));
       document.getElementById("pkRecommendTable").innerHTML = `
         <table>
@@ -2855,46 +4073,51 @@
           </tbody>
         </table>`;
 
-      // 連動自訂方案
       recalcCustom();
 
-      // 非洗腎 PK SOAP（純文字格式）
       const soapPK = [
         "【Vancomycin 非洗腎病人 PK 評估】",
         "",
         "S:",
-        `- 臨床適應症：${INF_CATS[p.indIdx][0]}（${p.isICU ? "ICU" : "一般病房"}）`,
+        `- 臨床適應症：${ind[0]}（${p.isICU ? "ICU" : "一般病房"}）`,
         "",
         "O:",
         `- 病患特徵：${p.age} 歲 ${p.sex === "M" ? "男" : "女"}，${p.heightCm} cm，ABW ${p.weightKg} kg（BMI ${anthro.bmi.toFixed(1)}），SCr ${p.scr} mg/dL，代入 CrCl ${prior.crclUsed.toFixed(1)} mL/min`,
-        `- 現行處方：vancomycin ${dose} mg IV Q${tau}H，輸注 ${tinf} 小時（每日 ${curSS.dailyDose} mg）`,
-        ...(State.sampleMode >= 1 && c1 !== null ? [`- 實測濃度 1（${type1}）：${c1} mg/L（給藥開始後 ${t1} 小時）`] : []),
-        ...(State.sampleMode === 2 && c2 !== null ? [`- 實測濃度 2（${type2}）：${c2} mg/L（給藥開始後 ${t2} 小時）`] : []),
+        ...(hasLD ? [
+          `- 負荷劑量 (Loading Dose, stat)：vancomycin ${ldDose} mg IV x 1（輸注 ${ldTinf} 小時），實際給予時間：${fmtDTFull(ldDT)}（輸注結束：${fmtDTFull(ldEndDT)}）`,
+          `- 維持劑量第一劑 (MD₁)：vancomycin ${dose} mg IV Q${tau}H（輸注 ${tinf} 小時），實際開始時間：${fmtDTFull(md1DT)}（穩態每日 ${curSS.dailyDose} mg）`,
+          ` * 實際 LD → MD₁ 間隔：${rawLdInterval.toFixed(1)} 小時（LD 輸注結束後經過 ${rawLdInterval >= ldTinf ? ldPostInfGap.toFixed(1) : "重疊 " + (ldTinf - rawLdInterval).toFixed(1)} 小時；MD₁ 前預估殘餘濃度 ${cResAtMD1.toFixed(1)} μg/mL；首 24h 總量 ${day1WithLDTotal} mg）`,
+          ...(ldIntervalAlertMsg ? [` * [間隔提示] ${ldIntervalAlertMsg}`] : [])
+        ] : [
+          `- 現行處方：vancomycin ${dose} mg IV Q${tau}H，輸注 ${tinf} 小時（穩態每日 ${curSS.dailyDose} mg）`
+        ]),
+        ...(State.sampleMode === 2 && peakVal !== null ? [`- 實測波峰 (Peak)：${peakVal} μg/mL（${hasLD && sampleT1AbsDT ? `實際採血 ${fmtDTFull(sampleT1AbsDT)}；` : ""}輸注開始後 ${t1Val} 小時）`] : []),
+        ...(troughVal !== null ? [`- 實測波谷 (Trough)：${troughVal} μg/mL（${hasLD && sampleT2AbsDT ? (tObsBeforeMD1 ? `實際採血 ${fmtDTFull(sampleT2AbsDT)}；位於 LD 後 ${diffHoursDT(ldDT, sampleT2AbsDT).toFixed(1)} hr、MD₁ 前 ${diffHoursDT(sampleT2AbsDT, md1DT).toFixed(1)} hr` : `實際採血 ${fmtDTFull(sampleT2AbsDT)}；第 ${tdmDoseNum + 1} 劑 MD 前 ${diffHoursDT(sampleT2AbsDT, addHoursDT(md1DT, tdmDoseNum * tau)).toFixed(1)} hr、距上一劑 MD #${tdmDoseNum} ${diffHoursDT(addHoursDT(md1DT, (tdmDoseNum - 1) * tau), sampleT2AbsDT).toFixed(1)} hr、距 LD ${diffHoursDT(ldDT, sampleT2AbsDT).toFixed(1)} hr`) : `輸注開始後 ${t2Val} 小時`}；${isSS ? "穩態" : `非穩態`}）`] : []),
         `- 併用腎毒性藥物：${p.nephro === "unknown" ? "資料不足，無法評估" : p.nephro === "yes" ? "有併用" : "已確認無併用"}`,
         "",
         "A:",
-        `- 計算路徑：${pathLabel}（先驗模型：${prior.modelName}）`,
+        `- 計算路徑：${pathLabel}（先驗 CL: ${clModelKey} / Vd: ${vdModelKey}${mapRes ? `；σ × ${mapRes.sigmaScale.toFixed(1)}` : ""}）`,
         ` * 個人化 PK 參數：CL ${activeCL.toFixed(2)} L/h、Vd ${activeVd.toFixed(1)} L、Kel ${curSS.kel.toFixed(4)} /h、t1/2 ${curSS.halfLife.toFixed(1)} h`,
-        ` * 現行穩態預估：AUC24/MIC = ${curAucMic.toFixed(0)}、Peak = ${curSS.cPeak.toFixed(1)} mg/L、Trough = ${curSS.cTrough.toFixed(1)} mg/L`,
+        ` * 現行穩態預估：AUC24/MIC = ${curAucMic.toFixed(0)}、Peak = ${curSS.cPeak.toFixed(1)} μg/mL、Trough = ${curSS.cTrough.toFixed(1)} μg/mL`,
         "",
         "P:",
         `- 建議調整處方：vancomycin ${topRec.doseMg} mg IV Q${topRec.tauHr}H，輸注時間 ${topRec.tinfHr} 小時`,
         ` * 穩態每日總量：${topRec.dailyDose} mg/day（${topRec.hd.mgKg.toFixed(1)} mg/kg/day ABW）`,
-        ` * 預估穩態暴露：AUC24/MIC = ${topRec.aucMic.toFixed(0)}（目標 400–600）、Peak = ${topRec.cPeak.toFixed(1)} mg/L、Trough = ${topRec.cTrough.toFixed(1)} mg/L`
+        ` * 預估穩態暴露：AUC24/MIC = ${topRec.aucMic.toFixed(0)}（目標 400–600）、Peak = ${topRec.cPeak.toFixed(1)} μg/mL、Trough = ${topRec.cTrough.toFixed(1)} μg/mL`
       ];
       if (transRes) {
         if (State.useBridge && transRes.bridgeCand) {
           const br = transRes.bridgeCand, bi = br.bInfo;
-          soapPK.push(`- 排程銜接（一次性橋接）：上一劑 ${transRes.lastTimeStr} → 於非標準時間 ${bi.bClock} 給予一次性橋接 vancomycin ${bi.bd} mg（輸注 ${bi.bTinf} 小時，Δt ${bi.tb}h，Cres ${br.cRes.toFixed(1)} mg/L），並於 ${bi.retClock} 接回標準 Q${transRes.newTau}H 排程`);
+          soapPK.push(`- 排程銜接（一次性橋接）：上一劑 ${transRes.lastTimeStr} → 於非標準時間 ${bi.bClock} 給予一次性橋接 vancomycin ${bi.bd} mg（輸注 ${bi.bTinf} 小時，Δt ${bi.tb}h，Cres ${br.cRes.toFixed(1)} μg/mL），並於 ${bi.retClock} 接回標準 Q${transRes.newTau}H 排程`);
           soapPK.push(` * 過渡首 24h AUC/MIC = ${br.aucTransMic.toFixed(0)}；穩態 AUC/MIC = ${br.aucSSMic.toFixed(0)}；滾動 24h 總量 = ${br.rolling24hMg} mg`);
         } else {
           const b = transRes.bestStd;
-          soapPK.push(`- 排程銜接：上一劑 ${transRes.lastTimeStr}（Q${transRes.oldTau}H）→ 建議下一劑 ${b.clockLabel} 給予 vancomycin ${b.newDose} mg Q${b.newTau}H（輸注 ${b.newTinf} 小時，Δt ${b.deltaHr.toFixed(1)}h，Cres ${b.cRes.toFixed(1)} mg/L）`);
+          soapPK.push(`- 排程銜接：上一劑 ${transRes.lastTimeStr}（Q${transRes.oldTau}H）→ 建議下一劑 ${b.clockLabel} 給予 vancomycin ${b.newDose} mg Q${b.newTau}H（輸注 ${b.newTinf} 小時，Δt ${b.deltaHr.toFixed(1)}h，Cres ${b.cRes.toFixed(1)} μg/mL）`);
           soapPK.push(` * 過渡首 24h AUC/MIC = ${b.aucTransMic.toFixed(0)}；穩態 AUC/MIC = ${b.aucSSMic.toFixed(0)}${b.rollHD.overall !== "normal" ? `；滾動 24h 總量 = ${b.rolling24hMg} mg` : ""}`);
         }
       }
       if (enableWashout) {
-        soapPK.push(`- 停藥與廓清預估：於第 ${nDoses} 劑給藥後${State.washoutMode === "auto" ? `建議停藥 ${autoRoundedHold} 小時（精算 ${exactHoldFromLastStart.toFixed(1)} hr 後降至 ${safeTarget} mcg/mL）` : `手動停藥 ${manualHold} 小時（結束時預估濃度 ${concAtManualHold.toFixed(1)} mcg/mL）`}，再接續新處方`);
+        soapPK.push(`- 停藥與廓清預估：於第 ${nDoses} 劑${hasLD ? " MD " : ""}給藥後${State.washoutMode === "auto" ? `建議停藥 ${autoRoundedHold} 小時（精算 ${exactHoldFromLastStart.toFixed(1)} hr 後降至 ${safeTarget} μg/mL）` : `手動停藥 ${manualHold} 小時（結束時預估濃度 ${concAtManualHold.toFixed(1)} μg/mL）`}，${anchorDT ? `（預計達標：${fmtDTFull(addHoursDT(anchorDT, lastEv.tStart + exactHoldFromLastStart))}）` : ""}，再接續新處方`);
       }
       soapPK.push("- 監測計畫：建議於調整後第 4 劑給藥前 30 分鐘追蹤血中濃度，並定期追蹤 SCr 與尿量");
       if (activeHD.overall !== "normal") {
@@ -2910,7 +4133,7 @@
     }
 
     function renderMultiDoseChart(cfg) {
-      const { curDose, curTau, curTinf, kel, vd, pastEvents, newRec, bandRange, obsPts, enableWashout, washoutInfo } = cfg;
+      const { curDose, curTau, curTinf, hasLD, ldDose, ldTinf, ldInterval, anchorDT, ldDT, md1DT, ldStartRel, md1StartRel, kel, vd, pastEvents, compareNoLDEvents, newRec, bandRange, obsPts, enableWashout, washoutInfo } = cfg;
       const tSwitch = washoutInfo.switchStartHr;
       const newEvents = [];
       for (let m = 0; m < 4; m++) {
@@ -2919,11 +4142,12 @@
       const xMax = Math.max(tSwitch + 4 * newRec.tauHr + 6, tSwitch + 48);
       const step = Math.max(0.25, xMax / 320);
 
-      const postSeries = [], newSeries = [];
+      const postSeries = [], newSeries = [], noLDSeries = [];
       let peakMax = Math.max(40, bandRange[1] + 5);
       for (let t = 0; t <= xMax + 1e-6; t += step) {
         const cPost = Core.sumC(t, pastEvents, kel, vd);
         postSeries.push({ t, c: cPost });
+        if (compareNoLDEvents) noLDSeries.push({ t, c: Core.sumC(t, compareNoLDEvents, kel, vd) });
         if (cPost > peakMax) peakMax = cPost;
         if (t >= tSwitch - 1e-6) {
           const cNew = cPost + Core.sumC(t, newEvents, kel, vd);
@@ -2934,21 +4158,43 @@
       obsPts.forEach((o) => { if (o.c > peakMax) peakMax = o.c; });
       const yMax = Math.ceil(peakMax / 10) * 10;
 
-      document.getElementById("pkChartTitle").textContent = `Vancomycin ${curDose} mg IVPB Q${curTau}hrs`;
-      document.getElementById("pkChartXMeta").textContent = `X-Axis: 0 ~ ${Math.round(xMax)} hr`;
+      document.getElementById("pkChartTitle").textContent = hasLD
+        ? `Vancomycin LD ${ldDose} mg (${fmtDTShort(ldDT)}) → ${curDose} mg IVPB Q${curTau}hrs (MD₁ ${fmtDTShort(md1DT)}, Δt ${ldInterval.toFixed(1)}h)`
+        : `Vancomycin ${curDose} mg IVPB Q${curTau}hrs`;
+      document.getElementById("pkChartXMeta").textContent = hasLD && anchorDT
+        ? `起點: ${fmtDTShort(anchorDT)} (${ldInterval < 0 ? "MD₁" : "LD stat"})｜範圍: 0 ~ ${Math.round(xMax)} hr (至 ${fmtDTShort(addHoursDT(anchorDT, xMax))})`
+        : `X-Axis: 0 ~ ${Math.round(xMax)} hr`;
       document.getElementById("pkLegendBand").textContent = `目標谷濃度參考帶 ${bandRange[0]}–${bandRange[1]} mcg/mL（AUC/MIC 為主目標）`;
       document.getElementById("pkLegendWashout").style.display = enableWashout ? "inline-flex" : "none";
+      document.getElementById("pkLegendLD").style.display = hasLD ? "inline-flex" : "none";
+      document.getElementById("pkLegendNoLD").style.display = hasLD ? "inline-flex" : "none";
 
-      const W = 780, H = 310, padL = 56, padR = 24, padT = 20, padB = 42;
+      const W = 780, H = hasLD && anchorDT ? 332 : 310;
+      const padL = 56, padR = 24, padT = 22, padB = hasLD && anchorDT ? 56 : 42;
       const plotW = W - padL - padR, plotH = H - padT - padB;
       const sx = (t) => padL + (t / xMax) * plotW;
       const sy = (c) => padT + plotH - (Math.max(0, c) / yMax) * plotH;
 
-      State.lastChartData = { W, H, padL, padR, padT, padB, plotW, plotH, xMax, yMax, pastEvents, newEvents, tSwitch, kel, vd };
+      State.lastChartData = { W, H, padL, padR, padT, padB, plotW, plotH, xMax, yMax, pastEvents, newEvents, tSwitch, kel, vd, anchorDT };
 
-      const pastInfRects = pastEvents.map((ev) =>
-        `<rect x="${sx(ev.tStart).toFixed(1)}" y="${padT}" width="${Math.max(2, sx(ev.tStart + ev.tinfHr) - sx(ev.tStart)).toFixed(1)}" height="${plotH}" fill="rgba(59,130,246,0.10)" />`
-      ).join("");
+      const pastInfRects = pastEvents.map((ev) => {
+        const w = Math.max(2, sx(ev.tStart + ev.tinfHr) - sx(ev.tStart));
+        const fill = ev.isLD ? "rgba(217,119,6,0.20)" : "rgba(59,130,246,0.10)";
+        const tag = ev.isLD
+          ? `<text x="${(sx(ev.tStart) + w / 2).toFixed(1)}" y="${padT + 11}" text-anchor="middle" font-size="9.5" font-weight="800" fill="#b45309">LD</text>`
+          : (hasLD && Math.abs(ev.tStart - md1StartRel) < 0.01
+              ? `<text x="${(sx(ev.tStart) + w / 2).toFixed(1)}" y="${padT + 11}" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1d4ed8">MD₁</text>`
+              : "");
+        return `<rect x="${sx(ev.tStart).toFixed(1)}" y="${padT}" width="${w.toFixed(1)}" height="${plotH}" fill="${fill}" />${tag}`;
+      }).join("");
+
+      // Overlap rose highlight if 0 <= ldInterval < ldTinf
+      let overlapRect = "";
+      if (hasLD && ldInterval >= 0 && ldInterval < ldTinf) {
+        const ox1 = sx(md1StartRel), ox2 = sx(ldStartRel + ldTinf);
+        overlapRect = `<rect x="${ox1.toFixed(1)}" y="${padT}" width="${Math.max(2, ox2 - ox1).toFixed(1)}" height="${plotH}" fill="rgba(225,29,72,0.25)" stroke="#e11d48" stroke-dasharray="3 2" />`;
+      }
+
       const newInfRects = newEvents.filter((ev) => ev.tStart < xMax).map((ev) => {
         const w = Math.max(2, sx(Math.min(xMax, ev.tStart + ev.tinfHr)) - sx(ev.tStart));
         return `<rect x="${sx(ev.tStart).toFixed(1)}" y="${padT}" width="${w.toFixed(1)}" height="${plotH}" fill="rgba(16,185,129,0.12)" />`;
@@ -2962,10 +4208,19 @@
       ).join("");
 
       let xStep = curTau;
-      while (xMax / xStep > 12) xStep *= 2;
+      while (xMax / xStep > (hasLD && anchorDT ? 8 : 12)) xStep *= 2;
       const xTicks = [];
       for (let tv = 0; tv <= xMax + 0.01; tv += xStep) {
-        xTicks.push(`<text x="${sx(tv).toFixed(1)}" y="${H - padB + 16}" text-anchor="middle" font-size="11" fill="#475569">${Math.round(tv)}h</text>`);
+        if (hasLD && anchorDT) {
+          const tickDT = addHoursDT(anchorDT, tv);
+          xTicks.push(
+            `<line x1="${sx(tv).toFixed(1)}" y1="${H - padB}" x2="${sx(tv).toFixed(1)}" y2="${H - padB + 4}" stroke="#64748b" stroke-width="1" />
+             <text x="${sx(tv).toFixed(1)}" y="${H - padB + 17}" text-anchor="middle" font-size="10.2" font-weight="700" fill="#334155">${fmtDTShort(tickDT)}</text>
+             <text x="${sx(tv).toFixed(1)}" y="${H - padB + 30}" text-anchor="middle" font-size="9.5" fill="#64748b">+${Math.round(tv)}h</text>`
+          );
+        } else {
+          xTicks.push(`<text x="${sx(tv).toFixed(1)}" y="${H - padB + 16}" text-anchor="middle" font-size="11" fill="#475569">${Math.round(tv)}h</text>`);
+        }
       }
 
       const bandTop = sy(bandRange[1]), bandBot = sy(bandRange[0]);
@@ -2976,6 +4231,7 @@
 
       const postPath = postSeries.map((pt) => `${sx(pt.t).toFixed(1)},${sy(pt.c).toFixed(1)}`).join(" ");
       const newPath = newSeries.map((pt) => `${sx(pt.t).toFixed(1)},${sy(pt.c).toFixed(1)}`).join(" ");
+      const noLDPath = noLDSeries.length ? noLDSeries.map((pt) => `${sx(pt.t).toFixed(1)},${sy(pt.c).toFixed(1)}`).join(" ") : "";
 
       let washoutSVG = "";
       if (enableWashout) {
@@ -2984,12 +4240,13 @@
         if (tWo >= 0 && tWo <= xMax) {
           const cWo = Core.sumC(tWo, pastEvents, kel, vd);
           const xW = sx(tWo), yW = sy(cWo);
-          const lblX = xW > W - 150 ? xW - 10 : xW + 8;
-          const anchor = xW > W - 150 ? "end" : "start";
+          const lblX = xW > W - 195 ? xW - 10 : xW + 8;
+          const anchor = xW > W - 195 ? "end" : "start";
+          const dtTag = hasLD && anchorDT ? `｜${fmtDTShort(addHoursDT(anchorDT, tWo))}` : "";
           washoutSVG = `
             <line x1="${xW.toFixed(1)}" y1="${padT}" x2="${xW.toFixed(1)}" y2="${H - padB}" stroke="#9333ea" stroke-width="1.8" stroke-dasharray="5 4" />
             <circle cx="${xW.toFixed(1)}" cy="${yW.toFixed(1)}" r="4.5" fill="#9333ea" stroke="#fff" stroke-width="1.6" />
-            <text x="${lblX.toFixed(1)}" y="${(yW - 6).toFixed(1)}" text-anchor="${anchor}" font-size="11.5" font-weight="800" fill="#7e22ce">${washoutInfo.targetConc.toFixed(1).replace(/\.0$/, "")} (精算 ${washoutInfo.exactHoldHr.toFixed(1)}h)</text>`;
+            <text x="${lblX.toFixed(1)}" y="${(yW - 6).toFixed(1)}" text-anchor="${anchor}" font-size="11" font-weight="800" fill="#7e22ce">${washoutInfo.targetConc.toFixed(1).replace(/\.0$/, "")} (精算 ${washoutInfo.exactHoldHr.toFixed(1)}h${dtTag})</text>`;
         }
       }
 
@@ -2997,29 +4254,35 @@
         const ox = sx(o.t), oy = sy(o.c);
         const d = 6.5;
         const pts = `${ox},${oy - d} ${ox + d},${oy} ${ox},${oy + d} ${ox - d},${oy}`;
-        const lx = ox > W - 110 ? ox - 10 : ox + 10;
-        const anc = ox > W - 110 ? "end" : "start";
+        const lx = ox > W - 190 ? ox - 10 : ox + 10;
+        const anc = ox > W - 190 ? "end" : "start";
         return `
           <polygon points="${pts}" fill="#f97316" stroke="#fff" stroke-width="1.8" />
-          <text x="${lx.toFixed(1)}" y="${(oy + 4).toFixed(1)}" text-anchor="${anc}" font-size="11.5" font-weight="800" fill="#ea580c">${o.lbl}</text>`;
+          <text x="${lx.toFixed(1)}" y="${(oy + 4).toFixed(1)}" text-anchor="${anc}" font-size="10.8" font-weight="800" fill="#ea580c">${o.lbl}</text>`;
       }).join("");
+
+      const xAxisCaption = hasLD && anchorDT
+        ? `實際日期時間 / 相對小時（起點 0h = ${fmtDTShort(anchorDT)}）`
+        : "時間軸 (Time, hr)";
 
       document.getElementById("pkSvgWrap").innerHTML = `
         <svg id="multiDoseSVG" viewBox="0 0 ${W} ${H}" width="100%" style="display:block;max-width:780px;margin:0 auto;touch-action:pan-y;cursor:crosshair;"
              onmousemove="onChartHover(event)" onmouseleave="clearChartHover()" onclick="onChartHover(event)">
           ${pastInfRects}
+          ${overlapRect}
           ${newInfRects}
           ${targetBandSVG}
           ${yGrid}
           <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H - padB}" stroke="#334155" stroke-width="1.4" />
           ${xTicks.join("")}
+          ${noLDPath ? `<polyline points="${noLDPath}" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 4" />` : ""}
           <polyline points="${postPath}" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round" />
           <polyline points="${newPath}" fill="none" stroke="#059669" stroke-width="2.6" stroke-linejoin="round" />
           ${washoutSVG}
           ${obsSVG}
           <line id="chartCrosshair" x1="0" y1="${padT}" x2="0" y2="${H - padB}" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3" style="display:none;" />
           <text x="16" y="${(padT + plotH / 2).toFixed(1)}" transform="rotate(-90 16 ${(padT + plotH / 2).toFixed(1)})" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Concentration (mcg/mL)</text>
-          <text x="${W - padR - 4}" y="${H - padB - 6}" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">時間軸 (Time, hr)</text>
+          <text x="${(padL + plotW / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="10.8" font-weight="700" fill="#475569">${xAxisCaption}</text>
         </svg>`;
       clearChartHover();
     }
@@ -3037,7 +4300,9 @@
 
       const ch = document.getElementById("chartCrosshair");
       if (ch) { ch.setAttribute("x1", clampedX.toFixed(1)); ch.setAttribute("x2", clampedX.toFixed(1)); ch.style.display = "block"; }
-      document.getElementById("roTime").textContent = `${t.toFixed(1)} hr`;
+      document.getElementById("roTime").textContent = d.anchorDT
+        ? `${fmtDTShort(addHoursDT(d.anchorDT, t))} (+${t.toFixed(1)}h)`
+        : `${t.toFixed(1)} hr`;
       document.getElementById("roPost").textContent = `${cPost.toFixed(1)} mcg/mL`;
       document.getElementById("roNew").textContent = cNew !== null ? `${cNew.toFixed(1)} mcg/mL` : "--";
     }
@@ -3428,24 +4693,79 @@
       const set = (id, v) => { document.getElementById(id).value = v; };
       ["chkPregnant", "chkAKI", "chkHD", "chkCRRT", "pkForceTrans", "chkEnableWashout", "pkHadLD"].forEach((id) => { document.getElementById(id).checked = false; });
       State.ssManualOverride = false;
+      State.sampleT2BeforeMD1 = false;
+      State.sampleT2CustomAbsDT = null;
       setWashoutMode("auto", false);
+      set("pkLDDateTime", "2027-01-02T03:00");
+      set("pkMD1DateTime", "2027-01-02T09:00");
       set("pkTdmDoseNum", 3); set("pkNDoses", 5); set("woTargetConc", 10); set("woManualHours", 18);
       document.getElementById("pkNDosesLabel").textContent = "5 劑";
-      set("pkCrclOverride", ""); set("pkCustomVd", ""); set("pkModelSelect", "auto"); set("pkLastTime", ""); set("pkTargetNewTau", "auto");
-      set("ptMic", 1); set("ptNephro", "unknown");
+      set("pkCrclOverride", ""); set("pkCustomVd", ""); document.getElementById("pkCustomVdInline").classList.add("hidden");
+      set("pkLastTime", ""); set("pkTargetNewTau", "auto");
+      set("ptMic", 1); set("pkMicSelect", 1); set("ptNephro", "unknown");
+      set("pkBayesWeight", "standard");
+      set("pkCLModel", "Buelga"); set("pkVdModel", "Buelga");
       State.hdAck = false; State.useBridge = false; State.hdReasons.clear(); State.hdCustomReason = "";
 
-      if (key === "case1") { set("ptAge", 50); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 75); set("ptScr", 1.0); set("ptICU", "false"); set("initIndication", 0); }
-      else if (key === "case2") { set("ptAge", 45); set("ptSex", "F"); set("ptHeight", 160); set("ptWeight", 130); set("ptScr", 0.9); set("ptICU", "false"); set("initIndication", 6); }
-      else if (key === "case3") { set("ptAge", 68); set("ptSex", "M"); set("ptHeight", 170); set("ptWeight", 70); set("ptScr", 1.4); set("ptICU", "true"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkC1", 22.5); set("pkT1", 11.5); set("pkType1", "trough"); set("pkTdmDoseNum", 4); setSampleMode(1); }
-      else if (key === "case4") { set("ptAge", 60); set("ptSex", "M"); set("ptHeight", 172); set("ptWeight", 72); set("ptScr", 1.0); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkC1", 32); set("pkT1", 2); set("pkType1", "peak"); set("pkC2", 11); set("pkT2", 11.5); set("pkType2", "trough"); setSampleMode(2); }
-      else if (key === "case6") { set("ptAge", 55); set("ptSex", "M"); set("ptHeight", 172); set("ptWeight", 75); set("ptScr", 1.1); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 8); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "12"); setSampleMode(0); }
-      else if (key === "case7") { set("ptAge", 48); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 80); set("ptScr", 0.8); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "8"); setSampleMode(0); }
-      else if (key === "case8") { set("ptAge", 35); set("ptSex", "M"); set("ptHeight", 176); set("ptWeight", 80); set("ptScr", 0.7); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 8); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "6"); setSampleMode(0); }
-      else if (key === "case12") { set("ptAge", 78); set("ptSex", "F"); set("ptHeight", 152); set("ptWeight", 45); set("ptScr", 0.5); set("ptICU", "false"); set("ptNephro", "yes"); }
-      else if (key === "case13") { set("ptAge", 55); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 105); set("ptScr", 1.0); set("ptICU", "false"); set("pkCrclOverride", 70); set("pkDose", 1250); set("pkTau", 12); set("pkTinf", 1.5); setSampleMode(0); }
+      if (key === "default") {
+        set("ptAge", 65); set("ptSex", "F"); set("ptHeight", 160); set("ptWeight", 65); set("ptScr", 1.0); set("ptICU", "false");
+        set("initIndication", 0); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1);
+        set("pkTrough", 14); set("pkT2", 11.5); set("pkTdmDoseNum", 3);
+        State.sampleMode = 1;
+      } else if (key === "ld_stat") {
+        set("ptAge", 65); set("ptSex", "F"); set("ptHeight", 160); set("ptWeight", 65); set("ptScr", 1.0); set("ptICU", "false");
+        set("initIndication", 0); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1);
+        document.getElementById("pkHadLD").checked = true;
+        set("pkLDDose", 1750); set("pkLDTinf", 2);
+        set("pkLDDateTime", "2027-01-02T03:00"); set("pkMD1DateTime", "2027-01-02T09:00");
+        set("pkTrough", 14); set("pkT2", 11.5); set("pkTdmDoseNum", 3);
+        State.sampleMode = 1;
+      } else if (key === "case1") {
+        set("ptAge", 50); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 75); set("ptScr", 1.0); set("ptICU", "false");
+        set("initIndication", 0); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkTrough", "");
+        State.sampleMode = 1;
+      } else if (key === "case2") {
+        set("ptAge", 45); set("ptSex", "F"); set("ptHeight", 160); set("ptWeight", 130); set("ptScr", 0.9); set("ptICU", "false");
+        set("initIndication", 6); set("pkCLModel", "Adane"); set("pkVdModel", "Adane"); set("pkTrough", "");
+        State.sampleMode = 1;
+      } else if (key === "case3") {
+        set("ptAge", 68); set("ptSex", "M"); set("ptHeight", 170); set("ptWeight", 70); set("ptScr", 1.4); set("ptICU", "true");
+        set("pkCLModel", "Roberts"); set("pkVdModel", "Roberts");
+        set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1);
+        set("pkTrough", 22.5); set("pkT2", 11.5); set("pkTdmDoseNum", 4);
+        State.sampleMode = 1;
+      } else if (key === "case4") {
+        set("ptAge", 60); set("ptSex", "M"); set("ptHeight", 172); set("ptWeight", 72); set("ptScr", 1.0); set("ptICU", "false");
+        set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1);
+        set("pkPeak", 32); set("pkT1", 2); set("pkTrough", 11); set("pkT2", 11.5);
+        State.sampleMode = 2;
+      } else if (key === "case6") {
+        set("ptAge", 55); set("ptSex", "M"); set("ptHeight", 172); set("ptWeight", 75); set("ptScr", 1.1); set("ptICU", "false");
+        set("pkDose", 1000); set("pkTau", 8); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "12"); set("pkTrough", "");
+        State.sampleMode = 1;
+      } else if (key === "case7") {
+        set("ptAge", 48); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 80); set("ptScr", 0.8); set("ptICU", "false");
+        set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "8"); set("pkTrough", "");
+        State.sampleMode = 1;
+      } else if (key === "case8") {
+        set("ptAge", 35); set("ptSex", "M"); set("ptHeight", 176); set("ptWeight", 80); set("ptScr", 0.7); set("ptICU", "false");
+        set("pkDose", 1000); set("pkTau", 8); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "6"); set("pkTrough", "");
+        State.sampleMode = 1;
+      } else if (key === "case12") {
+        set("ptAge", 78); set("ptSex", "F"); set("ptHeight", 152); set("ptWeight", 45); set("ptScr", 0.5); set("ptICU", "false");
+        set("ptNephro", "yes"); set("pkTrough", "");
+        State.sampleMode = 1;
+      } else if (key === "case13") {
+        set("ptAge", 55); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 105); set("ptScr", 1.0); set("ptICU", "false");
+        set("pkCrclOverride", 70); set("pkDose", 1250); set("pkTau", 12); set("pkTinf", 1.5); set("pkTrough", "");
+        State.sampleMode = 1;
+      }
+      document.getElementById("seg-single").classList.toggle("active", State.sampleMode === 1);
+      document.getElementById("seg-dual").classList.toggle("active", State.sampleMode === 2);
+      document.getElementById("pkPeakWrap").classList.toggle("hidden", State.sampleMode !== 2);
+      pushDemoToPK();
       syncAndRecalc();
-      showToast(`已帶入範例：${key.toUpperCase()}`);
+      showToast(`已帶入範例：${key === "default" ? "截圖預設" : key === "ld_stat" ? "LD 1/2 03:00 stat → 09:00 MD₁" : key.toUpperCase()}`);
     }
 
     // Tooltip 互動（桌機 hover / 手機點按）
@@ -3461,7 +4781,9 @@
     document.addEventListener("click", (e) => { const t = e.target.closest(".abbr-tip"); if (t) openTip(t); else tipEl.style.display = "none"; });
 
     // 初始化下拉、晶片、資料庫表格與教學區
-    document.getElementById("initIndication").innerHTML = INF_CATS.map((c, i) => `<option value="${i}">${c[0]}</option>`).join("");
+    const indOptsHTML = INF_CATS.map((c, i) => `<option value="${i}">${c[0]}</option>`).join("");
+    document.getElementById("initIndication").innerHTML = indOptsHTML;
+    document.getElementById("pkIndication").innerHTML = indOptsHTML;
     const infEx = ["MRSA bacteremia", "導管相關菌血症", "細菌性腦膜炎", "肝膿瘍", "MRSA 肺炎", "MSSA 菌血症", "蜂窩性組織炎", "敗血症"];
     document.getElementById("infChips").innerHTML = infEx.map((e) => `<span class="chip" onclick="document.getElementById('infQuery').value='${e}';runInfectionHelper()">${e}</span>`).join("");
 
