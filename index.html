@@ -387,6 +387,296 @@
     @media (max-width: 680px) { .edu-grid { grid-template-columns: 1fr; } }
     .edu-cell { background: var(--slate-50); border: 1px solid var(--slate-200); border-radius: 0.45rem; padding: 0.55rem 0.75rem; }
     .edu-cell b { display: block; color: var(--slate-800); font-size: 0.77rem; margin-bottom: 2px; }
+
+    /* Batch 6: Steady State Card, Multi-Dose Chart, Washout Purple Card */
+    .ss-subcard {
+      border: 1px solid var(--slate-200);
+      border-radius: 0.65rem;
+      padding: 1rem 1.15rem;
+      background: #fff;
+      margin-top: 0.65rem;
+    }
+    .ss-subcard-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--slate-700);
+      padding-bottom: 0.6rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .ss-analysis-box {
+      background: #f0f5ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 0.6rem;
+      padding: 0.85rem 1rem;
+      font-size: 0.84rem;
+      color: var(--slate-700);
+      line-height: 1.7;
+    }
+    .ss-analysis-title {
+      color: var(--blue-700);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-bottom: 0.25rem;
+      font-size: 0.86rem;
+    }
+    .ss-seg-group {
+      display: inline-flex;
+      border: 1px solid var(--slate-300);
+      border-radius: 0.45rem;
+      overflow: hidden;
+      background: #fff;
+    }
+    .ss-seg-group button {
+      border: none;
+      background: #fff;
+      color: var(--slate-600);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.45rem 0.95rem;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .ss-seg-group button + button { border-left: 1px solid var(--slate-300); }
+    .ss-seg-group button.active {
+      background: var(--blue-600);
+      color: #fff;
+    }
+    .ndose-slider-wrap { margin-top: 0.9rem; }
+    .ndose-slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--slate-700);
+      margin-bottom: 0.45rem;
+    }
+    .ndose-range {
+      width: 100%;
+      accent-color: var(--blue-600);
+      cursor: pointer;
+    }
+    .ndose-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--slate-400);
+      margin-top: 0.15rem;
+    }
+
+    /* Washout Prediction Purple Card */
+    .washout-card {
+      background: #fff;
+      border: 1.5px solid #d8b4fe;
+      border-radius: 0.75rem;
+      box-shadow: 0 1px 3px rgba(126,34,206,0.06);
+      overflow: hidden;
+    }
+    .washout-hd {
+      background: #faf5ff;
+      color: #7e22ce;
+      border-bottom: 1px solid #e9d5ff;
+      padding: 0.9rem 1.5rem;
+      font-weight: 800;
+      font-size: 0.96rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .washout-bd { padding: 1.15rem 1.5rem; }
+    @media (max-width: 640px) {
+      .washout-hd { padding: 0.8rem 1rem; }
+      .washout-bd { padding: 1rem; }
+    }
+    .washout-mode-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.65rem;
+      margin: 0.75rem 0 1rem;
+    }
+    @media (max-width: 600px) { .washout-mode-row { grid-template-columns: 1fr; } }
+    .wo-mode-btn {
+      padding: 0.6rem 0.9rem;
+      border-radius: 0.5rem;
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+      border: 1px solid var(--slate-300);
+      background: #fff;
+      color: var(--slate-600);
+      transition: all 0.15s ease;
+    }
+    .wo-mode-btn.active {
+      background: #9333ea;
+      border-color: #9333ea;
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(147,51,234,0.28);
+    }
+    .washout-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+      align-items: center;
+    }
+    @media (max-width: 700px) { .washout-grid { grid-template-columns: 1fr; } }
+    .washout-result-box {
+      background: #faf5ff;
+      border: 1px solid #d8b4fe;
+      border-radius: 0.65rem;
+      padding: 0.95rem 1.15rem;
+    }
+    .washout-result-label {
+      font-size: 0.78rem;
+      color: #7e22ce;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .washout-result-main {
+      font-size: 0.94rem;
+      color: var(--slate-800);
+      font-weight: 700;
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+    .washout-big-num {
+      color: #e11d48;
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 0 0.15rem;
+    }
+    .washout-exact {
+      font-size: 0.8rem;
+      color: var(--slate-500);
+      margin-top: 0.3rem;
+    }
+
+    /* Multi-Dose Dynamic Curve Card */
+    .chart-card-hd {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 1.25rem 0.25rem;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .chart-card-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--slate-800);
+    }
+    .chart-xaxis-meta {
+      font-size: 0.76rem;
+      color: var(--slate-400);
+    }
+    .chart-regimen-heading {
+      text-align: center;
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--slate-900);
+      margin: 0.2rem 0 0.35rem;
+    }
+    .chart-legend-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      font-size: 0.75rem;
+      color: var(--slate-600);
+      margin-bottom: 0.4rem;
+    }
+    .chart-legend-item { display: inline-flex; align-items: center; gap: 0.32rem; }
+    .legend-swatch { display: inline-block; width: 12px; height: 3px; border-radius: 2px; }
+    .chart-readout-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.55rem;
+      padding: 0.65rem 0.5rem;
+      text-align: center;
+      margin-top: 0.65rem;
+      gap: 0.5rem;
+    }
+    .chart-readout-col .lbl { font-size: 0.76rem; font-weight: 700; margin-bottom: 0.15rem; }
+    .chart-readout-col .val { font-size: 0.92rem; font-weight: 800; color: var(--slate-800); }
+
+    /* Batch 7: Clickable Teaching Discussion Point with Collapsible Answer */
+    .edu-discuss-toggle {
+      grid-column: 1 / -1;
+      background: var(--blue-50);
+      border: 1px solid var(--blue-200);
+      border-radius: 0.45rem;
+      padding: 0.6rem 0.85rem;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+      user-select: none;
+    }
+    .edu-discuss-toggle:hover {
+      background: var(--blue-100);
+      border-color: var(--blue-500);
+    }
+    .edu-discuss-toggle:focus-visible {
+      outline: 2px solid var(--blue-600);
+      outline-offset: 2px;
+    }
+    .edu-discuss-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .edu-discuss-label {
+      color: var(--blue-800);
+      font-weight: 800;
+      font-size: 0.79rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .edu-discuss-arrow {
+      display: inline-block;
+      transition: transform 0.18s ease;
+      color: var(--blue-700);
+      font-size: 0.85rem;
+    }
+    .edu-discuss-toggle[aria-expanded="true"] .edu-discuss-arrow {
+      transform: rotate(90deg);
+    }
+    .edu-discuss-hint {
+      font-size: 0.72rem;
+      color: var(--blue-600);
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .edu-discuss-q {
+      margin-top: 0.28rem;
+      color: var(--slate-800);
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+    .edu-answer-body {
+      margin-top: 0.55rem;
+      padding: 0.65rem 0.8rem;
+      background: #fff;
+      border-left: 3px solid var(--emerald-600);
+      border-radius: 0.35rem;
+      color: var(--slate-700);
+      font-size: 0.83rem;
+      line-height: 1.65;
+      cursor: text;
+    }
   </style>
 </head>
 <body>
@@ -762,11 +1052,10 @@
             </div>
 
             <div class="input-row">
-              <div class="input-label-col"><div class="input-label">穩態與前序劑量狀態</div></div>
+              <div class="input-label-col"><div class="input-label">前序劑量狀態</div><div class="input-hint">穩態與抽血劑次請於下方「穩定與採樣狀態」區塊設定</div></div>
               <div class="input-ctrl-col" style="width:auto;flex:1;">
                 <div class="check-row">
-                  <label class="check-item"><input type="checkbox" id="pkSteadyState" checked onchange="recalcPK()" /> 原排程已達穩態（Steady State）</label>
-                  <label class="check-item"><input type="checkbox" id="pkHadLD" onchange="recalcPK()" /> 首劑曾給予 Loading Dose</label>
+                  <label class="check-item"><input type="checkbox" id="pkHadLD" onchange="recalcPK()" /> 首劑曾給予 Loading Dose（動態圖表第 1 劑套用 LD）</label>
                 </div>
               </div>
             </div>
@@ -880,8 +1169,57 @@
               </div>
             </details>
 
+            <!-- 穩定與採樣狀態 (Steady State & TDM Sampling Status) -->
+            <div class="ss-subcard" id="pkSteadyStateCard">
+              <div class="ss-subcard-title">穩定與採樣狀態 (Steady State &amp; TDM Sampling Status)</div>
+
+              <div class="ss-analysis-box" id="ssAnalysisBox">
+                <div class="ss-analysis-title">ⓘ 系統智慧穩態判定 (Steady State Analysis)</div>
+                <div>CrCl：<strong class="mono">--</strong> mL/min　預估達穩態所需時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">--</span></div>
+                <div>目前抽血點為第 <span style="color:var(--blue-700);font-weight:700;" class="mono">--</span> 劑給藥前，已歷經時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">--</span> hr。</div>
+              </div>
+
+              <div class="input-row" style="margin-top:0.55rem;">
+                <div class="input-label-col">
+                  <div class="input-label">是否已達穩態？ (Is Steady State?)</div>
+                  <div class="input-hint" id="ssSourceHint">系統依半衰期自動判定，可手動切換</div>
+                </div>
+                <div class="input-ctrl-col" style="width:auto;">
+                  <div class="ss-seg-group" role="group" aria-label="是否已達穩態">
+                    <button type="button" id="ssBtnSteady" onclick="setSteadyState(true, true)">穩態 (Steady)</button>
+                    <button type="button" id="ssBtnNonSteady" class="active" onclick="setSteadyState(false, true)">非穩態 (Non-steady)</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="input-row" id="tdmDoseNumRow">
+                <div class="input-label-col">
+                  <div class="input-label">本次抽血發生於第幾劑？ (TDM Dose #):</div>
+                </div>
+                <div class="input-ctrl-col" style="width:260px;">
+                  <div class="input-group">
+                    <input type="number" id="pkTdmDoseNum" value="3" min="1" max="30" step="1" style="text-align:right;" oninput="onTdmDoseNumChange()" />
+                    <span class="unit-badge">劑</span>
+                  </div>
+                  <div class="input-hint" style="text-align:right;">請輸入欲錨定非穩態公式的劑次 (例如: 1, 3)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 圖表展示給藥次數滑桿 (nDoses in Chart: 3 - 20 劑) -->
+            <div class="ndose-slider-wrap">
+              <div class="ndose-slider-head">
+                <label for="pkNDoses">圖表展示給藥次數 (nDoses in Chart)：</label>
+                <span style="color:var(--blue-600);font-weight:800;" class="mono" id="pkNDosesLabel">5 劑</span>
+              </div>
+              <input type="range" id="pkNDoses" class="ndose-range" min="3" max="20" step="1" value="5" oninput="onNDosesChange()" />
+              <div class="ndose-ticks">
+                <span>3 劑</span><span>7 劑</span><span>12 劑</span><span>16 劑</span><span>20 劑</span>
+              </div>
+            </div>
+
             <!-- 全寬藍計算鈕 -->
-            <button class="btn btn-blue btn-full" onclick="recalcPK(true)">執行動態 PK / Bayesian 計算與方案預測</button>
+            <button class="btn btn-blue btn-full" onclick="recalcPK(true)">🧮 評估非洗腎目前處方 (Calculate Non-HD)</button>
           </div>
         </div>
 
@@ -904,18 +1242,90 @@
           </div>
         </div>
 
-        <!-- 2.4 停藥廓清卡（紫 purple） -->
-        <div class="card">
-          <div class="card-hd" style="background:var(--purple-700);"><span>停藥廓清時間估算（Drug Washout / Hold Estimator）</span></div>
-          <div class="card-bd">
-            <div class="result-hero hero-purple" id="pkWashoutBox"></div>
+        <!-- 2.4 停藥與廓清時間預估 (Washout Prediction) 紫色卡 -->
+        <div class="washout-card" id="pkWashoutCard">
+          <div class="washout-hd">
+            <span>停藥與廓清時間預估 (Washout Prediction)</span>
+          </div>
+          <div class="washout-bd">
+            <label class="check-item" style="font-weight:700;color:var(--slate-800);">
+              <input type="checkbox" id="chkEnableWashout" onchange="recalcPK()" />
+              啟用停藥模擬 (顯示於下方動態圖表並精算所需時間)
+            </label>
+
+            <div class="washout-mode-row">
+              <button type="button" id="woModeAuto" class="wo-mode-btn active" onclick="setWashoutMode('auto')">依目標濃度自動預估</button>
+              <button type="button" id="woModeManual" class="wo-mode-btn" onclick="setWashoutMode('manual')">手動自訂停藥時間</button>
+            </div>
+
+            <div class="washout-grid">
+              <div>
+                <div id="woAutoInputWrap">
+                  <div class="input-row" style="border-bottom:none;padding:0;">
+                    <div class="input-label-col"><div class="input-label">安全目標濃度 (Safe Target Conc.):</div></div>
+                    <div class="input-ctrl-col" style="width:165px;">
+                      <div class="input-group">
+                        <input type="number" id="woTargetConc" value="10" min="1" max="30" step="0.5" style="text-align:right;" oninput="recalcPK()" />
+                        <span class="unit-badge">μg/mL</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="input-hint" style="text-align:right;margin-top:4px;">輸入預期降至的安全濃度值 (如 &lt; 10 或 &lt; 15 μg/mL)</div>
+                </div>
+
+                <div id="woManualInputWrap" class="hidden">
+                  <div class="input-row" style="border-bottom:none;padding:0;">
+                    <div class="input-label-col"><div class="input-label">手動自訂停藥時間 (Hold Time):</div></div>
+                    <div class="input-ctrl-col" style="width:165px;">
+                      <div class="input-group">
+                        <input type="number" id="woManualHours" value="18" min="0" max="120" step="1" style="text-align:right;" oninput="recalcPK()" />
+                        <span class="unit-badge">hr</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="input-hint" style="text-align:right;margin-top:4px;">自最後一劑給藥開始算起之停藥總小時數</div>
+                </div>
+              </div>
+
+              <div class="washout-result-box" id="pkWashoutResultBox"></div>
+            </div>
           </div>
         </div>
 
-        <!-- 2.5 PK 曲線圖（動態 SVG） -->
+        <!-- 2.5 非洗腎多劑動態累積曲線模擬圖卡 -->
         <div class="card">
-          <div class="card-hd"><span>現行處方穩態濃度–時間模擬曲線（PK Concentration-Time Profile）</span></div>
-          <div class="card-bd" id="pkSvgWrap"></div>
+          <div class="chart-card-hd">
+            <span class="chart-card-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="2 12 6 12 9 3 15 21 18 12 22 12"/></svg>
+              非洗腎多劑動態累積曲線模擬
+            </span>
+            <span class="chart-xaxis-meta mono" id="pkChartXMeta">X-Axis: 0 ~ 114 hr</span>
+          </div>
+          <div class="card-bd" style="padding-top:0.25rem;">
+            <div class="chart-regimen-heading" id="pkChartTitle">Vancomycin 1000 mg IVPB Q12hrs</div>
+            <div class="chart-legend-row">
+              <span class="chart-legend-item"><span class="legend-swatch" style="background:#1d4ed8;"></span>個體預估 (Posterior)</span>
+              <span class="chart-legend-item"><span class="legend-swatch" style="background:#059669;"></span>新處方 (New Regimen)</span>
+              <span class="chart-legend-item"><span class="legend-swatch" style="background:rgba(16,185,129,0.28);height:9px;border:1px dashed #10b981;"></span><span id="pkLegendBand">目標谷濃度參考帶 10–15 mcg/mL（AUC/MIC 為主目標）</span></span>
+              <span class="chart-legend-item"><span style="display:inline-block;width:8px;height:8px;background:#f97316;transform:rotate(45deg);"></span>實測 TDM</span>
+              <span class="chart-legend-item" id="pkLegendWashout" style="display:none;"><span class="legend-swatch" style="border-top:2px dashed #9333ea;background:transparent;"></span>停藥達標時間點</span>
+            </div>
+            <div id="pkSvgWrap"></div>
+            <div class="chart-readout-bar">
+              <div class="chart-readout-col">
+                <div class="lbl" style="color:var(--slate-500);">觀測時間</div>
+                <div class="val mono" id="roTime">--</div>
+              </div>
+              <div class="chart-readout-col">
+                <div class="lbl" style="color:var(--blue-600);">個體預估 (Posterior)</div>
+                <div class="val mono" id="roPost" style="color:var(--blue-700);">--</div>
+              </div>
+              <div class="chart-readout-col">
+                <div class="lbl" style="color:var(--emerald-600);">新處方 (New Regimen)</div>
+                <div class="val mono" id="roNew" style="color:var(--emerald-700);">--</div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- 2.6 計算步驟摺疊（StepCard + 查核區 + Bauer/Matzke 對照） -->
@@ -1043,15 +1453,15 @@
          分頁 4：資料庫維護（保留原格式，第一版唯讀查表、不寫 localStorage）
          ==================================================================== -->
     <section id="tab-db" class="space-y-6 hidden">
-      <div class="alert-box alert-blue">
-        <strong>🔒 第一版唯讀模式（Read-Only Reference Mode）</strong><br />
-        依 PRD 純本機不寫入資料原則，本分頁保留原資料庫維護格式並完整呈現最終定版 <code>Vancomycin_Dosing_Database.csv</code>（共 2 表 × 11 列 × 6 欄 ＝ <strong>132 格</strong>），供臨床查表與「初次給藥建議」MD 索引使用；<strong>第一版不寫入 <code>localStorage</code>，編輯與匯入功能鎖定唯讀</strong>。
+      <div id="dbSourceBanner" class="alert-box alert-blue">
+        <strong>🔄 正在載入即時公開查表…</strong><br />
+        系統開啟時自動讀取公開 Google 試算表 CSV（只讀取查表、不傳送任何病人資料、不寫入 <code>localStorage</code>）；若連線失敗將自動回退至離線內嵌權威版 132 格。
       </div>
 
       <div class="card">
         <div class="card-hd">
           <span>維持劑量查表資料庫管理列</span>
-          <span class="badge b-slate">唯讀查表・132 格已核對</span>
+          <span class="badge b-slate" id="dbStatusBadge">載入中・132 格</span>
         </div>
         <div class="card-bd" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1059,7 +1469,10 @@
             <button class="btn btn-outline" disabled title="第一版唯讀模式不開放匯入">匯入 CSV（唯讀鎖定）</button>
             <button class="btn btn-outline" disabled title="第一版無本機覆寫資料">恢復預設（唯讀鎖定）</button>
           </div>
-          <button class="btn btn-blue" onclick="exportDosingCSV()">匯出目前 CSV（檢視備份）</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-emerald" id="btnReloadLiveCSV" onclick="loadLiveDosingTables(true)">重新同步公開查表</button>
+            <button class="btn btn-blue" onclick="exportDosingCSV()">匯出目前 CSV（檢視備份）</button>
+          </div>
         </div>
       </div>
 
@@ -1076,8 +1489,8 @@
       <div class="card">
         <div class="card-hd"><span>異動紀錄（Audit Log）</span></div>
         <div class="card-bd">
-          <div class="alert-box alert-slate">
-            目前為第一版唯讀查表模式（無 <code>localStorage</code> 讀寫），資料來源鎖定最終版 <code>Vancomycin_Dosing_Database.csv</code>，無本機異動紀錄。
+          <div id="dbAuditLogBox" class="alert-box alert-slate">
+            目前為第一版唯讀查表模式（無 <code>localStorage</code> 讀寫、不傳送任何病人資料），啟動時僅單向讀取公開 Google 試算表 CSV；連線失敗則自動使用內嵌權威版 132 格。
           </div>
         </div>
       </div>
@@ -1227,7 +1640,14 @@
     // ========================================================================
     // 0. 最終定版維持劑量查表（逐格自 Vancomycin_Dosing_Database.csv 注入，共 132 格，唯讀）
     // ========================================================================
-    const DOSING_TABLES = {"severe": {"title": "表一：嚴重或深部感染 (Target trough 15-20 mcg/mL)", "weights": ["50-59 kg (或以下)", "60-69 kg", "70-79 kg", "80-89 kg", "90-99 kg", "≥ 100 kg"], "rows": [{"crcl": "< 10 mL/min (未洗腎)", "cells": ["當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥"]}, {"crcl": "10-19 mL/min (未洗腎)", "cells": ["750 mg Q48H", "1000 mg Q48H", "1000 mg Q48H", "1250 mg Q48H", "1250 mg Q48H", "1500 mg Q48H"]}, {"crcl": "20-29 mL/min", "cells": ["500 mg Q24H", "750 mg Q24H", "1000 mg Q36H", "1250 mg Q36H", "1250 mg Q36H", "1250 mg Q36H"]}, {"crcl": "30-39 mL/min", "cells": ["750 mg Q24H", "750 mg Q24H", "1000 mg Q24H", "1250 mg Q24H", "1250 mg Q24H", "1250 mg Q24H"]}, {"crcl": "40-49 mL/min", "cells": ["750 mg Q18H", "750 mg Q18H", "1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1250 mg Q18H"]}, {"crcl": "50-59 mL/min", "cells": ["750 mg Q18H", "1000 mg Q18H", "1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q18H"]}, {"crcl": "60-69 mL/min", "cells": ["750 mg Q12H", "750 mg Q12H", "1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1250 mg Q12H"]}, {"crcl": "70-79 mL/min", "cells": ["750 mg Q12H", "1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1250 mg Q12H", "1500 mg Q12H"]}, {"crcl": "80-89 mL/min", "cells": ["750 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "90-99 mL/min", "cells": ["1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "≥ 100 mL/min", "cells": ["750 mg Q8H", "750 mg Q8H", "1000 mg Q8H", "1250 mg Q8H", "1250 mg Q8H", "1250 mg Q8H"]}]}, "general": {"title": "表二：一般感染 (Target trough 10-15 mcg/mL)", "weights": ["50-59 kg (或以下)", "60-69 kg", "70-79 kg", "80-89 kg", "90-99 kg", "≥ 100 kg"], "rows": [{"crcl": "< 10 mL/min (未洗腎)", "cells": ["當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥"]}, {"crcl": "10-19 mL/min (未洗腎)", "cells": ["1000 mg Q72H", "1250 mg Q72H", "1250 mg Q72H", "1500 mg Q72H", "1500 mg Q72H", "1750 mg Q72H"]}, {"crcl": "20-29 mL/min", "cells": ["1000 mg Q48H", "1000 mg Q48H", "1250 mg Q48H", "1500 mg Q48H", "1500 mg Q48H", "1750 mg Q48H"]}, {"crcl": "30-39 mL/min", "cells": ["1000 mg Q36H", "1000 mg Q36H", "1250 mg Q36H", "1500 mg Q36H", "1500 mg Q36H", "1750 mg Q36H"]}, {"crcl": "40-49 mL/min", "cells": ["1000 mg Q24H", "1000 mg Q24H", "1250 mg Q24H", "1250 mg Q24H", "1500 mg Q24H", "1500 mg Q24H"]}, {"crcl": "50-59 mL/min", "cells": ["1000 mg Q24H", "1250 mg Q24H", "1250 mg Q24H", "1500 mg Q24H", "1500 mg Q24H", "1750 mg Q24H"]}, {"crcl": "60-69 mL/min", "cells": ["1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q18H", "1500 mg Q18H", "1750 mg Q18H"]}, {"crcl": "70-79 mL/min", "cells": ["1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q18H", "1500 mg Q18H", "1750 mg Q18H"]}, {"crcl": "80-89 mL/min", "cells": ["1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "90-99 mL/min", "cells": ["1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "≥ 100 mL/min", "cells": ["1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}]}};
+    const LIVE_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT8uPNXFvLHcNkOI3p_a6d12XVdBD8Zp8KNMgCfOJZqyqtd9bVnwjzcGM6brQnPpL_OwmHy2-_PqrzN/pub?output=csv";
+    const EMBEDDED_DOSING_TABLES = {"severe": {"title": "表一：嚴重或深部感染 (Target trough 15-20 mcg/mL)", "weights": ["50-59 kg (或以下)", "60-69 kg", "70-79 kg", "80-89 kg", "90-99 kg", "≥ 100 kg"], "rows": [{"crcl": "< 10 mL/min (未洗腎)", "cells": ["當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 20 mcg/mL 時重複給藥"]}, {"crcl": "10-19 mL/min (未洗腎)", "cells": ["750 mg Q48H", "1000 mg Q48H", "1000 mg Q48H", "1250 mg Q48H", "1250 mg Q48H", "1500 mg Q48H"]}, {"crcl": "20-29 mL/min", "cells": ["500 mg Q24H", "750 mg Q24H", "1000 mg Q36H", "1250 mg Q36H", "1250 mg Q36H", "1250 mg Q36H"]}, {"crcl": "30-39 mL/min", "cells": ["750 mg Q24H", "750 mg Q24H", "1000 mg Q24H", "1250 mg Q24H", "1250 mg Q24H", "1250 mg Q24H"]}, {"crcl": "40-49 mL/min", "cells": ["750 mg Q18H", "750 mg Q18H", "1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1250 mg Q18H"]}, {"crcl": "50-59 mL/min", "cells": ["750 mg Q18H", "1000 mg Q18H", "1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q18H"]}, {"crcl": "60-69 mL/min", "cells": ["750 mg Q12H", "750 mg Q12H", "1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1250 mg Q12H"]}, {"crcl": "70-79 mL/min", "cells": ["750 mg Q12H", "1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1250 mg Q12H", "1500 mg Q12H"]}, {"crcl": "80-89 mL/min", "cells": ["750 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "90-99 mL/min", "cells": ["1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "≥ 100 mL/min", "cells": ["750 mg Q8H", "750 mg Q8H", "1000 mg Q8H", "1250 mg Q8H", "1250 mg Q8H", "1250 mg Q8H"]}]}, "general": {"title": "表二：一般感染 (Target trough 10-15 mcg/mL)", "weights": ["50-59 kg (或以下)", "60-69 kg", "70-79 kg", "80-89 kg", "90-99 kg", "≥ 100 kg"], "rows": [{"crcl": "< 10 mL/min (未洗腎)", "cells": ["當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥", "當隨機血清濃度 ≤ 15 mcg/mL 時重複給藥"]}, {"crcl": "10-19 mL/min (未洗腎)", "cells": ["1000 mg Q72H", "1250 mg Q72H", "1250 mg Q72H", "1500 mg Q72H", "1500 mg Q72H", "1750 mg Q72H"]}, {"crcl": "20-29 mL/min", "cells": ["1000 mg Q48H", "1000 mg Q48H", "1250 mg Q48H", "1500 mg Q48H", "1500 mg Q48H", "1750 mg Q48H"]}, {"crcl": "30-39 mL/min", "cells": ["1000 mg Q36H", "1000 mg Q36H", "1250 mg Q36H", "1500 mg Q36H", "1500 mg Q36H", "1750 mg Q36H"]}, {"crcl": "40-49 mL/min", "cells": ["1000 mg Q24H", "1000 mg Q24H", "1250 mg Q24H", "1250 mg Q24H", "1500 mg Q24H", "1500 mg Q24H"]}, {"crcl": "50-59 mL/min", "cells": ["1000 mg Q24H", "1250 mg Q24H", "1250 mg Q24H", "1500 mg Q24H", "1500 mg Q24H", "1750 mg Q24H"]}, {"crcl": "60-69 mL/min", "cells": ["1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q18H", "1500 mg Q18H", "1750 mg Q18H"]}, {"crcl": "70-79 mL/min", "cells": ["1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q18H", "1500 mg Q18H", "1750 mg Q18H"]}, {"crcl": "80-89 mL/min", "cells": ["1000 mg Q18H", "1250 mg Q18H", "1250 mg Q18H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "90-99 mL/min", "cells": ["1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}, {"crcl": "≥ 100 mL/min", "cells": ["1000 mg Q12H", "1000 mg Q12H", "1250 mg Q12H", "1500 mg Q12H", "1500 mg Q12H", "1500 mg Q12H"]}]}};
+    let DOSING_TABLES = JSON.parse(JSON.stringify(EMBEDDED_DOSING_TABLES));
+    const DosingSourceState = {
+      mode: "loading", // "loading" | "live" | "offline"
+      loadedAt: null,
+      errorReason: ""
+    };
 
     const INF_CATS = [
       ["一般感染 (非侵入性)", "non", "general", "Target trough 10–15 mcg/mL（輔助）；AUC/MIC 400–600（主目標）"],
@@ -1346,11 +1766,17 @@
         return { cl, vd, kel, halfLife, doseMg, tauHr, tinfHr, dailyDose, cPeak, cTrough, auc1, auc2, aucDiffPct, aucDiffAlert: aucDiffPct > 5 };
       }
 
-      function predictConc(cl, vd, doseMg, tauHr, tinfHr, tHr, isSS = true) {
+      function predictConc(cl, vd, doseMg, tauHr, tinfHr, tHr, isSS = true, doseNum = 1) {
         const kel = cl / vd, k0 = doseMg / tinfHr;
-        const accum = isSS ? 1 / (1 - Math.exp(-kel * tauHr)) : 1;
+        const n = Math.max(1, Math.round(doseNum || 1));
+        const denom = 1 - Math.exp(-kel * tauHr);
+        const accum = isSS ? 1 / denom : (1 - Math.exp(-n * kel * tauHr)) / denom;
         if (tHr <= tinfHr) {
-          const prevA = isSS ? Math.exp(-kel * (tauHr - tinfHr)) / (1 - Math.exp(-kel * tauHr)) : 0;
+          const prevA = isSS
+            ? Math.exp(-kel * (tauHr - tinfHr)) / denom
+            : n > 1
+              ? Math.exp(-kel * (tauHr - tinfHr)) * ((1 - Math.exp(-(n - 1) * kel * tauHr)) / denom)
+              : 0;
           return (k0 / (kel * vd)) * (1 - Math.exp(-kel * tinfHr)) * prevA * Math.exp(-kel * tHr) + (k0 / (kel * vd)) * (1 - Math.exp(-kel * tHr));
         }
         return (k0 / (kel * vd)) * (1 - Math.exp(-kel * tinfHr)) * accum * Math.exp(-kel * (tHr - tinfHr));
@@ -1381,7 +1807,7 @@
           if (eCL < -2) pen += 1e5 * Math.pow(-2 - eCL, 2); if (eCL > 2) pen += 1e5 * Math.pow(eCL - 2, 2);
           if (eVd < -1.5) pen += 1e5 * Math.pow(-1.5 - eVd, 2); if (eVd > 1.5) pen += 1e5 * Math.pow(eVd - 1.5, 2);
           const cCL = Math.max(-2, Math.min(2, eCL)), cVd = Math.max(-1.5, Math.min(1.5, eVd));
-          const cp = predictConc(clPop * Math.exp(cCL), vdPop * Math.exp(cVd), obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS);
+          const cp = predictConc(clPop * Math.exp(cCL), vdPop * Math.exp(cVd), obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS, obs.doseNum);
           let v = Math.pow(sigmaProp * cp, 2) + Math.pow(sigmaAdd, 2);
           if (minVar > 0) v = Math.max(v, minVar);
           return (cCL * cCL) / (omegaCL * omegaCL) + (cVd * cVd) / (omegaVd * omegaVd) + Math.pow(obs.cObs - cp, 2) / v + Math.log(v) + pen;
@@ -1392,7 +1818,7 @@
         let best = null;
         for (const st of [grid[0].x, grid[1].x, grid[2].x, [0, 0]]) { const sol = nelderMead(obj, st); if (!best || sol.f < best.f) best = sol; }
         const [etaCL, etaVd] = best.x, clPost = clPop * Math.exp(etaCL), vdPost = vdPop * Math.exp(etaVd);
-        const cPred = predictConc(clPost, vdPost, obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS);
+        const cPred = predictConc(clPost, vdPost, obs.doseMg, obs.tauHr, obs.tinfHr, obs.tHr, obs.isSS, obs.doseNum);
         let vp = Math.pow(sigmaProp * cPred, 2) + Math.pow(sigmaAdd, 2);
         if (minVar > 0) vp = Math.max(vp, minVar);
         const zCL = Math.abs(etaCL) / omegaCL, zVd = Math.abs(etaVd) / omegaVd, stdRes = Math.abs(obs.cObs - cPred) / Math.sqrt(vp), relErr = (Math.abs(obs.cObs - cPred) / obs.cObs) * 100;
@@ -1586,7 +2012,7 @@
         return { bestStd, byTime, hasGap, bridgeCand, oldDose, oldTau, newTau, lastTimeStr };
       }
 
-      return { calcAnthro, selectPrior, suggestTinf, calcSS, predictConc, runMAP, runSZ, calcBauerMatzke, calcLD, classifyHD, recommendRegimens, calcCI, lookupDosingTable, simulateTransition };
+      return { calcAnthro, selectPrior, suggestTinf, calcSS, predictConc, sumC, doseC, runMAP, runSZ, calcBauerMatzke, calcLD, classifyHD, recommendRegimens, calcCI, lookupDosingTable, simulateTransition };
     })();
 
     // ========================================================================
@@ -1625,12 +2051,18 @@
     const State = {
       activeTab: "initial",
       sampleMode: 1, // 0, 1, 2
+      isSteadyState: false,
+      ssManualOverride: false,
+      tdmDoseNum: 3,
+      nDosesInChart: 5,
+      washoutMode: "auto", // "auto" | "manual"
       hdAck: false,
       hdReasons: new Set(),
       hdCustomReason: "",
       hdChecklist: [false, false, false, false, false],
       useBridge: false,
-      lastActivePK: { cl: 4.5, vd: 70 }
+      lastActivePK: { cl: 4.5, vd: 70 },
+      lastChartData: null
     };
     const REASONS = ["高體重/肥胖", "ARC/高 CrCl", "嚴重感染", "MIC>1", "過渡期單日銜接"];
 
@@ -1662,6 +2094,39 @@
       document.getElementById("pkPoint1Wrap").classList.toggle("hidden", m === 0);
       document.getElementById("pkPoint2Wrap").classList.toggle("hidden", m !== 2);
       recalcPK();
+    }
+
+    function setSteadyState(val, manual = false) {
+      State.isSteadyState = Boolean(val);
+      if (manual) State.ssManualOverride = true;
+      document.getElementById("ssBtnSteady").classList.toggle("active", State.isSteadyState);
+      document.getElementById("ssBtnNonSteady").classList.toggle("active", !State.isSteadyState);
+      const hintEl = document.getElementById("ssSourceHint");
+      if (hintEl) hintEl.textContent = State.ssManualOverride ? "已由藥師手動切換（更改劑次將重新自動判定）" : "系統依半衰期自動判定，可手動切換";
+      if (manual) recalcPK();
+    }
+
+    function onTdmDoseNumChange() {
+      const v = parseInt(document.getElementById("pkTdmDoseNum").value, 10);
+      if (Number.isFinite(v) && v >= 1) State.tdmDoseNum = Math.min(30, v);
+      State.ssManualOverride = false;
+      recalcPK();
+    }
+
+    function onNDosesChange() {
+      const v = parseInt(document.getElementById("pkNDoses").value, 10) || 5;
+      State.nDosesInChart = Math.max(3, Math.min(20, v));
+      document.getElementById("pkNDosesLabel").textContent = `${State.nDosesInChart} 劑`;
+      recalcPK();
+    }
+
+    function setWashoutMode(mode, triggerRecalc = true) {
+      State.washoutMode = mode;
+      document.getElementById("woModeAuto").classList.toggle("active", mode === "auto");
+      document.getElementById("woModeManual").classList.toggle("active", mode === "manual");
+      document.getElementById("woAutoInputWrap").classList.toggle("hidden", mode !== "auto");
+      document.getElementById("woManualInputWrap").classList.toggle("hidden", mode !== "manual");
+      if (triggerRecalc) recalcPK();
     }
 
     function toggleStdTimesLock() {
@@ -1828,8 +2293,16 @@
         <div style="font-size:0.82rem;color:var(--slate-600);">輸注 <strong>${top.tinfHr} 小時</strong>｜每日總量 <strong>${top.dailyDose} mg</strong>（${top.hd.mgKg.toFixed(1)} mg/kg/d）</div>
         <div style="font-size:0.78rem;color:var(--slate-700);margin-top:4px;">預估 <strong>AUC24/MIC = ${top.aucMic.toFixed(0)}</strong>｜輔助 Trough = ${top.cTrough.toFixed(1)} / Peak = ${top.cPeak.toFixed(1)} mg/L</div>`;
 
+      const srcBadge = DosingSourceState.mode === "live"
+        ? `<span class="badge b-emerald">即時公開 CSV｜${DosingSourceState.loadedAt}</span>`
+        : DosingSourceState.mode === "offline"
+          ? `<span class="badge b-amber">離線內嵌版（132 格）</span>`
+          : `<span class="badge b-slate">同步公開查表中…</span>`;
       document.getElementById("initTableLookupBox").innerHTML = `
-        <strong>📋 維持劑量查表對照（<code>Vancomycin_Dosing_Database.csv</code> 唯讀索引）：</strong><br />
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+          <strong>📋 維持劑量查表對照（唯讀索引）：</strong>
+          ${srcBadge}
+        </div>
         對應表格：<strong>${lookup.tableTitle}</strong>｜CrCl 區間：<strong>${lookup.crclLabel}</strong>｜體重區間：<strong>${lookup.weightLabel}</strong><br />
         查表建議：<span class="mono" style="font-size:0.92rem;font-weight:800;color:var(--emerald-700);">${lookup.regimenText}</span>（註：臨床最終劑量仍以 AUC/MIC 400–600 為主要目標）`;
 
@@ -1931,7 +2404,31 @@
       const dose = getNum("pkDose") || 1000;
       const tau = parseFloat(document.getElementById("pkTau").value) || 12;
       const tinf = getNum("pkTinf") || 1;
-      const isSS = document.getElementById("pkSteadyState").checked;
+      // 穩定與採樣狀態智慧判定 (Steady State Analysis)
+      const tdmDoseNum = Math.max(1, parseInt(document.getElementById("pkTdmDoseNum").value, 10) || 3);
+      State.tdmDoseNum = tdmDoseNum;
+      const nDoses = Math.max(3, Math.min(20, parseInt(document.getElementById("pkNDoses").value, 10) || 5));
+      State.nDosesInChart = nDoses;
+      document.getElementById("pkNDosesLabel").textContent = `${nDoses} 劑`;
+
+      const estTHalfPrior = prior.halfLifePop;
+      const ssMinHr = 4.0 * estTHalfPrior;
+      const ssMaxHr = 5.0 * estTHalfPrior;
+      const elapsedBeforeDose = (tdmDoseNum - 1) * tau;
+      const autoIsSS = elapsedBeforeDose >= ssMinHr;
+      if (!State.ssManualOverride) {
+        State.isSteadyState = autoIsSS;
+        document.getElementById("ssBtnSteady").classList.toggle("active", autoIsSS);
+        document.getElementById("ssBtnNonSteady").classList.toggle("active", !autoIsSS);
+        const hEl = document.getElementById("ssSourceHint");
+        if (hEl) hEl.textContent = autoIsSS ? "智慧判定：已達穩態（≥4×t½），可手動切換" : "智慧判定：尚未達穩態（<4×t½），可手動切換";
+      }
+      document.getElementById("ssAnalysisBox").innerHTML = `
+        <div class="ss-analysis-title">ⓘ 系統智慧穩態判定 (Steady State Analysis)</div>
+        <div>CrCl：<strong class="mono">${prior.crclUsed.toFixed(1)}</strong> mL/min　預估達穩態所需時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">${ssMinHr.toFixed(1)} ~ ${ssMaxHr.toFixed(1)} hr (${(ssMinHr / 24).toFixed(2)} ~ ${(ssMaxHr / 24).toFixed(2)} 天)</span></div>
+        <div>目前抽血點為第 <span style="color:var(--blue-700);font-weight:700;" class="mono">${tdmDoseNum}</span> 劑給藥前，已歷經時間：<span style="color:var(--blue-700);font-weight:700;" class="mono">${elapsedBeforeDose.toFixed(1).replace(/\.0$/, "")}</span> hr。${autoIsSS ? `<span class="badge b-emerald" style="margin-left:4px;">估計已達穩態</span>` : `<span class="badge b-amber" style="margin-left:4px;">估計非穩態</span>`}</div>`;
+
+      const isSS = State.isSteadyState;
       const c1 = getNum("pkC1"), t1 = getNum("pkT1"), type1 = document.getElementById("pkType1").value;
       const c2 = getNum("pkC2"), t2 = getNum("pkT2"), type2 = document.getElementById("pkType2").value;
 
@@ -1967,7 +2464,7 @@
           pathLabel = "2 點：Sawchuk-Zaske"; activeCL = szRes.cl; activeVd = szRes.vd;
         } catch (err) { alerts.push({ cls: "alert-rose", txt: `雙點計算錯誤：${err.message}` }); }
       } else if (State.sampleMode === 1 && c1 !== null && t1 !== null) {
-        mapRes = Core.runMAP(prior, { cObs: c1, doseMg: dose, tauHr: tau, tinfHr: tinf, tHr: t1, isSS });
+        mapRes = Core.runMAP(prior, { cObs: c1, doseMg: dose, tauHr: tau, tinfHr: tinf, tHr: t1, isSS, doseNum: tdmDoseNum });
         pathLabel = "1 點：Bayesian MAP"; activeCL = mapRes.clPost; activeVd = mapRes.vdPost;
         if (mapRes.poorFit) alerts.push({ cls: "alert-orange", txt: `Bayesian Poor Fit 警示（${mapRes.poorFitReasons.join("；")}）：請核對採血時間、是否漏打或腎功能近期變化。` });
       }
@@ -2028,19 +2525,74 @@
         <div class="mini-stat"><div class="k">排除速率 Kel</div><div class="v mono">${curSS.kel.toFixed(4)}</div><div style="font-size:0.72rem;">1/h</div></div>
         <div class="mini-stat"><div class="k">半衰期 t½</div><div class="v mono">${curSS.halfLife.toFixed(1)}</div><div style="font-size:0.72rem;">hours</div></div>`;
 
-      // 停藥廓清卡（紫）
-      const refC = (State.sampleMode >= 1 && c1 !== null) ? (State.sampleMode === 2 && c2 !== null ? c2 : c1) : curSS.cTrough;
-      const hrsTo15 = refC > 15 ? Math.log(refC / 15) / curSS.kel : 0;
-      const hrsTo20 = refC > 20 ? Math.log(refC / 20) / curSS.kel : 0;
-      document.getElementById("pkWashoutBox").innerHTML = `
-        <div class="hero-label">以參考濃度 ${refC.toFixed(1)} mg/L 估算停藥降至目標閾值所需時間</div>
-        <div class="hero-big text-purple mono">${hrsTo15 > 0 ? `${hrsTo15.toFixed(1)} hr` : "已 ≤ 15 mg/L"}</div>
-        <div style="font-size:0.82rem;color:var(--slate-700);">
-          降至 20 mg/L 需 <strong>${hrsTo20.toFixed(1)} 小時</strong>｜降至 15 mg/L 需 <strong>${hrsTo15.toFixed(1)} 小時</strong>（依 t½ = ${curSS.halfLife.toFixed(1)} h 單指數推算）
-        </div>`;
+      // 建構多劑過去給藥事件（支援首劑 Loading Dose 選項）
+      const hadLD = document.getElementById("pkHadLD").checked;
+      const ldInfo = Core.calcLD(p.weightKg, 25);
+      const pastEvents = [];
+      for (let k = 0; k < nDoses; k++) {
+        const dMg = (hadLD && k === 0) ? ldInfo.rec : dose;
+        const dTinf = (hadLD && k === 0) ? ldInfo.tinf : tinf;
+        pastEvents.push({ tStart: k * tau, doseMg: dMg, tinfHr: dTinf });
+      }
+      const lastEv = pastEvents[pastEvents.length - 1];
+      const tEndLastInf = lastEv.tStart + lastEv.tinfHr;
+      const cEndLastInf = Core.sumC(tEndLastInf, pastEvents, curSS.kel, curSS.vd);
 
-      // 動態 PK 曲線 SVG
-      renderDynamicPKCurve(curSS, State.sampleMode >= 1 ? { c1, t1 } : null, State.sampleMode === 2 ? { c2, t2 } : null);
+      // 停藥與廓清時間預估 (Washout Prediction) 紫色卡計算
+      const enableWashout = document.getElementById("chkEnableWashout").checked;
+      const safeTarget = Math.max(0.5, getNum("woTargetConc") || 10);
+      const exactFromEOI = cEndLastInf > safeTarget ? Math.log(cEndLastInf / safeTarget) / curSS.kel : 0;
+      const exactHoldFromLastStart = lastEv.tinfHr + exactFromEOI;
+      const autoRoundedHold = Math.max(6, Math.ceil(exactHoldFromLastStart / 6) * 6);
+      const manualHold = Math.max(0, getNum("woManualHours") !== null ? getNum("woManualHours") : autoRoundedHold);
+      const activeHoldHr = State.washoutMode === "auto" ? autoRoundedHold : manualHold;
+      const concAtManualHold = Core.sumC(lastEv.tStart + manualHold, pastEvents, curSS.kel, curSS.vd);
+
+      const woResEl = document.getElementById("pkWashoutResultBox");
+      if (State.washoutMode === "auto") {
+        woResEl.innerHTML = `
+          <div class="washout-result-label">系統判斷達標所需停藥時間：</div>
+          <div class="washout-result-main">
+            於第 <span style="color:#7e22ce;" class="mono">${nDoses}</span> 劑給藥後，建議常規停藥
+            <span class="washout-big-num mono">${autoRoundedHold}</span> 小時
+          </div>
+          <div class="washout-exact">(精算達標時間點：<span class="mono">${exactHoldFromLastStart.toFixed(1)}</span> hr 後降至 ${safeTarget} μg/mL${cEndLastInf <= safeTarget ? "，輸注結束即低於目標" : ""})</div>`;
+      } else {
+        woResEl.innerHTML = `
+          <div class="washout-result-label">手動自訂停藥時間預估：</div>
+          <div class="washout-result-main">
+            於第 <span style="color:#7e22ce;" class="mono">${nDoses}</span> 劑給藥後，手動停藥
+            <span class="washout-big-num mono">${manualHold}</span> 小時
+          </div>
+          <div class="washout-exact">(停藥結束當下預估濃度：<span class="mono">${concAtManualHold.toFixed(1)}</span> μg/mL｜達標 ${safeTarget} μg/mL 精算約 <span class="mono">${exactHoldFromLastStart.toFixed(1)}</span> hr)</div>`;
+      }
+
+      // 動態多劑累積曲線模擬（藍＝個體預估 Posterior，綠＝新處方 New Regimen）
+      const bandRange = INF_CATS[p.indIdx][2] === "severe" ? [15, 20] : [10, 15];
+      const obsPts = [];
+      const calcObsAbsT = (tRel) => {
+        if (tRel === null) return null;
+        if (isSS) return (Math.max(1, nDoses - 1) - 1) * tau + tRel;
+        return (Math.max(0, Math.min(nDoses - 1, tdmDoseNum - 1))) * tau + tRel;
+      };
+      if (State.sampleMode >= 1 && c1 !== null && t1 !== null) obsPts.push({ t: calcObsAbsT(t1), c: c1, lbl: `實測: ${c1}` });
+      if (State.sampleMode === 2 && c2 !== null && t2 !== null) obsPts.push({ t: calcObsAbsT(t2), c: c2, lbl: `實測2: ${c2}` });
+
+      renderMultiDoseChart({
+        curDose: dose, curTau: tau, curTinf: tinf,
+        kel: curSS.kel, vd: curSS.vd,
+        pastEvents,
+        newRec: topRec,
+        bandRange,
+        obsPts,
+        enableWashout,
+        washoutInfo: {
+          mode: State.washoutMode,
+          targetConc: State.washoutMode === "auto" ? safeTarget : concAtManualHold,
+          exactHoldHr: State.washoutMode === "auto" ? exactHoldFromLastStart : manualHold,
+          switchStartHr: enableWashout ? (lastEv.tStart + activeHoldHr) : (nDoses * tau)
+        }
+      });
 
       // 計算步驟摺疊 (StepCard + Bauer/Matzke)
       const comp = Core.calcBauerMatzke(p.weightKg, anthro.crclStd, 500 * p.mic);
@@ -2195,6 +2747,9 @@
           soapPK.push(` * 過渡首 24h AUC/MIC = ${b.aucTransMic.toFixed(0)}；穩態 AUC/MIC = ${b.aucSSMic.toFixed(0)}${b.rollHD.overall !== "normal" ? `；滾動 24h 總量 = ${b.rolling24hMg} mg` : ""}`);
         }
       }
+      if (enableWashout) {
+        soapPK.push(`- 停藥與廓清預估：於第 ${nDoses} 劑給藥後${State.washoutMode === "auto" ? `建議停藥 ${autoRoundedHold} 小時（精算 ${exactHoldFromLastStart.toFixed(1)} hr 後降至 ${safeTarget} mcg/mL）` : `手動停藥 ${manualHold} 小時（結束時預估濃度 ${concAtManualHold.toFixed(1)} mcg/mL）`}，再接續新處方`);
+      }
       soapPK.push("- 監測計畫：建議於調整後第 4 劑給藥前 30 分鐘追蹤血中濃度，並定期追蹤 SCr 與尿量");
       if (activeHD.overall !== "normal") {
         if (State.hdAck) {
@@ -2208,40 +2763,145 @@
       if (fromBtn) showToast("已完成動態 PK / Bayesian 計算");
     }
 
-    function renderDynamicPKCurve(ss, pt1, pt2) {
-      const W = 760, H = 250, padL = 55, padR = 25, padT = 22, padB = 36;
-      const plotW = W - padL - padR, plotH = H - padT - padB;
-      const maxC = Math.max(45, Math.ceil((ss.cPeak * 1.18) / 10) * 10);
-      const sx = (t) => padL + (t / ss.tauHr) * plotW;
-      const sy = (c) => padT + plotH - (c / maxC) * plotH;
-
-      let pts = [];
-      for (let i = 0; i <= 80; i++) {
-        const t = (i / 80) * ss.tauHr;
-        const c = Core.predictConc(ss.cl, ss.vd, ss.doseMg, ss.tauHr, ss.tinfHr, t, true);
-        pts.push(`${sx(t).toFixed(1)},${sy(c).toFixed(1)}`);
+    function renderMultiDoseChart(cfg) {
+      const { curDose, curTau, curTinf, kel, vd, pastEvents, newRec, bandRange, obsPts, enableWashout, washoutInfo } = cfg;
+      const tSwitch = washoutInfo.switchStartHr;
+      const newEvents = [];
+      for (let m = 0; m < 4; m++) {
+        newEvents.push({ tStart: tSwitch + m * newRec.tauHr, doseMg: newRec.doseMg, tinfHr: newRec.tinfHr });
       }
-      const dots = [];
-      if (pt1 && pt1.c1 !== null && pt1.t1 !== null && pt1.t1 <= ss.tauHr) dots.push(`<circle cx="${sx(pt1.t1)}" cy="${sy(pt1.c1)}" r="5" fill="#e11d48" stroke="#fff" stroke-width="2" /><text x="${sx(pt1.t1) + 7}" y="${sy(pt1.c1) - 6}" font-size="11" font-weight="700" fill="#be123c">C1=${pt1.c1}</text>`);
-      if (pt2 && pt2.c2 !== null && pt2.t2 !== null && pt2.t2 <= ss.tauHr) dots.push(`<circle cx="${sx(pt2.t2)}" cy="${sy(pt2.c2)}" r="5" fill="#7e22ce" stroke="#fff" stroke-width="2" /><text x="${sx(pt2.t2) - 42}" y="${sy(pt2.c2) - 8}" font-size="11" font-weight="700" fill="#7e22ce">C2=${pt2.c2}</text>`);
+      const xMax = Math.max(tSwitch + 4 * newRec.tauHr + 6, tSwitch + 48);
+      const step = Math.max(0.25, xMax / 320);
+
+      const postSeries = [], newSeries = [];
+      let peakMax = Math.max(40, bandRange[1] + 5);
+      for (let t = 0; t <= xMax + 1e-6; t += step) {
+        const cPost = Core.sumC(t, pastEvents, kel, vd);
+        postSeries.push({ t, c: cPost });
+        if (cPost > peakMax) peakMax = cPost;
+        if (t >= tSwitch - 1e-6) {
+          const cNew = cPost + Core.sumC(t, newEvents, kel, vd);
+          newSeries.push({ t, c: cNew });
+          if (cNew > peakMax) peakMax = cNew;
+        }
+      }
+      obsPts.forEach((o) => { if (o.c > peakMax) peakMax = o.c; });
+      const yMax = Math.ceil(peakMax / 10) * 10;
+
+      document.getElementById("pkChartTitle").textContent = `Vancomycin ${curDose} mg IVPB Q${curTau}hrs`;
+      document.getElementById("pkChartXMeta").textContent = `X-Axis: 0 ~ ${Math.round(xMax)} hr`;
+      document.getElementById("pkLegendBand").textContent = `目標谷濃度參考帶 ${bandRange[0]}–${bandRange[1]} mcg/mL（AUC/MIC 為主目標）`;
+      document.getElementById("pkLegendWashout").style.display = enableWashout ? "inline-flex" : "none";
+
+      const W = 780, H = 310, padL = 56, padR = 24, padT = 20, padB = 42;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const sx = (t) => padL + (t / xMax) * plotW;
+      const sy = (c) => padT + plotH - (Math.max(0, c) / yMax) * plotH;
+
+      State.lastChartData = { W, H, padL, padR, padT, padB, plotW, plotH, xMax, yMax, pastEvents, newEvents, tSwitch, kel, vd };
+
+      const pastInfRects = pastEvents.map((ev) =>
+        `<rect x="${sx(ev.tStart).toFixed(1)}" y="${padT}" width="${Math.max(2, sx(ev.tStart + ev.tinfHr) - sx(ev.tStart)).toFixed(1)}" height="${plotH}" fill="rgba(59,130,246,0.10)" />`
+      ).join("");
+      const newInfRects = newEvents.filter((ev) => ev.tStart < xMax).map((ev) => {
+        const w = Math.max(2, sx(Math.min(xMax, ev.tStart + ev.tinfHr)) - sx(ev.tStart));
+        return `<rect x="${sx(ev.tStart).toFixed(1)}" y="${padT}" width="${w.toFixed(1)}" height="${plotH}" fill="rgba(16,185,129,0.12)" />`;
+      }).join("");
+
+      const yTicks = [];
+      for (let v = 0; v <= yMax; v += 10) yTicks.push(v);
+      const yGrid = yTicks.map((v) =>
+        `<line x1="${padL}" y1="${sy(v).toFixed(1)}" x2="${W - padR}" y2="${sy(v).toFixed(1)}" stroke="${v === 0 ? "#334155" : "#e2e8f0"}" stroke-width="${v === 0 ? "1.3" : "1"}" />
+         <text x="${padL - 8}" y="${(sy(v) + 4).toFixed(1)}" text-anchor="end" font-size="11" fill="#475569">${v}</text>`
+      ).join("");
+
+      let xStep = curTau;
+      while (xMax / xStep > 12) xStep *= 2;
+      const xTicks = [];
+      for (let tv = 0; tv <= xMax + 0.01; tv += xStep) {
+        xTicks.push(`<text x="${sx(tv).toFixed(1)}" y="${H - padB + 16}" text-anchor="middle" font-size="11" fill="#475569">${Math.round(tv)}h</text>`);
+      }
+
+      const bandTop = sy(bandRange[1]), bandBot = sy(bandRange[0]);
+      const targetBandSVG = `
+        <rect x="${padL}" y="${bandTop.toFixed(1)}" width="${plotW}" height="${(bandBot - bandTop).toFixed(1)}" fill="rgba(16,185,129,0.13)" />
+        <line x1="${padL}" y1="${bandTop.toFixed(1)}" x2="${W - padR}" y2="${bandTop.toFixed(1)}" stroke="#34d399" stroke-width="1.2" stroke-dasharray="5 4" />
+        <line x1="${padL}" y1="${bandBot.toFixed(1)}" x2="${W - padR}" y2="${bandBot.toFixed(1)}" stroke="#34d399" stroke-width="1.2" stroke-dasharray="5 4" />`;
+
+      const postPath = postSeries.map((pt) => `${sx(pt.t).toFixed(1)},${sy(pt.c).toFixed(1)}`).join(" ");
+      const newPath = newSeries.map((pt) => `${sx(pt.t).toFixed(1)},${sy(pt.c).toFixed(1)}`).join(" ");
+
+      let washoutSVG = "";
+      if (enableWashout) {
+        const lastEv = pastEvents[pastEvents.length - 1];
+        const tWo = lastEv.tStart + washoutInfo.exactHoldHr;
+        if (tWo >= 0 && tWo <= xMax) {
+          const cWo = Core.sumC(tWo, pastEvents, kel, vd);
+          const xW = sx(tWo), yW = sy(cWo);
+          const lblX = xW > W - 150 ? xW - 10 : xW + 8;
+          const anchor = xW > W - 150 ? "end" : "start";
+          washoutSVG = `
+            <line x1="${xW.toFixed(1)}" y1="${padT}" x2="${xW.toFixed(1)}" y2="${H - padB}" stroke="#9333ea" stroke-width="1.8" stroke-dasharray="5 4" />
+            <circle cx="${xW.toFixed(1)}" cy="${yW.toFixed(1)}" r="4.5" fill="#9333ea" stroke="#fff" stroke-width="1.6" />
+            <text x="${lblX.toFixed(1)}" y="${(yW - 6).toFixed(1)}" text-anchor="${anchor}" font-size="11.5" font-weight="800" fill="#7e22ce">${washoutInfo.targetConc.toFixed(1).replace(/\.0$/, "")} (精算 ${washoutInfo.exactHoldHr.toFixed(1)}h)</text>`;
+        }
+      }
+
+      const obsSVG = obsPts.filter((o) => o.t >= 0 && o.t <= xMax).map((o) => {
+        const ox = sx(o.t), oy = sy(o.c);
+        const d = 6.5;
+        const pts = `${ox},${oy - d} ${ox + d},${oy} ${ox},${oy + d} ${ox - d},${oy}`;
+        const lx = ox > W - 110 ? ox - 10 : ox + 10;
+        const anc = ox > W - 110 ? "end" : "start";
+        return `
+          <polygon points="${pts}" fill="#f97316" stroke="#fff" stroke-width="1.8" />
+          <text x="${lx.toFixed(1)}" y="${(oy + 4).toFixed(1)}" text-anchor="${anc}" font-size="11.5" font-weight="800" fill="#ea580c">${o.lbl}</text>`;
+      }).join("");
 
       document.getElementById("pkSvgWrap").innerHTML = `
-        <svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;max-width:760px;margin:0 auto;">
-          <rect x="${padL}" y="${sy(20)}" width="${plotW}" height="${sy(10) - sy(20)}" fill="#ecfdf5" />
-          <line x1="${padL}" y1="${sy(20)}" x2="${W - padR}" y2="${sy(20)}" stroke="#10b981" stroke-dasharray="4 3" />
-          <line x1="${padL}" y1="${sy(10)}" x2="${W - padR}" y2="${sy(10)}" stroke="#10b981" stroke-dasharray="4 3" />
-          <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H - padB}" stroke="#334155" stroke-width="1.5" />
-          <line x1="${padL}" y1="${H - padB}" x2="${W - padR}" y2="${H - padB}" stroke="#334155" stroke-width="1.5" />
-          <polyline points="${pts.join(" ")}" fill="none" stroke="#2563eb" stroke-width="2.6" />
-          ${dots.join("")}
-          <text x="${padL - 8}" y="${sy(maxC) + 4}" text-anchor="end" font-size="11" fill="#475569">${maxC}</text>
-          <text x="${padL - 8}" y="${sy(20) + 4}" text-anchor="end" font-size="11" fill="#047857">20</text>
-          <text x="${padL - 8}" y="${sy(10) + 4}" text-anchor="end" font-size="11" fill="#047857">10</text>
-          <text x="${padL - 8}" y="${H - padB + 4}" text-anchor="end" font-size="11" fill="#475569">0</text>
-          <text x="${padL}" y="${H - 12}" font-size="11" fill="#475569">0h</text>
-          <text x="${sx(ss.tauHr / 2)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#475569">${(ss.tauHr / 2).toFixed(1)}h（單一穩態間隔 Q${ss.tauHr}H）</text>
-          <text x="${W - padR}" y="${H - 12}" text-anchor="end" font-size="11" fill="#475569">${ss.tauHr}h</text>
+        <svg id="multiDoseSVG" viewBox="0 0 ${W} ${H}" width="100%" style="display:block;max-width:780px;margin:0 auto;touch-action:pan-y;cursor:crosshair;"
+             onmousemove="onChartHover(event)" onmouseleave="clearChartHover()" onclick="onChartHover(event)">
+          ${pastInfRects}
+          ${newInfRects}
+          ${targetBandSVG}
+          ${yGrid}
+          <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H - padB}" stroke="#334155" stroke-width="1.4" />
+          ${xTicks.join("")}
+          <polyline points="${postPath}" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round" />
+          <polyline points="${newPath}" fill="none" stroke="#059669" stroke-width="2.6" stroke-linejoin="round" />
+          ${washoutSVG}
+          ${obsSVG}
+          <line id="chartCrosshair" x1="0" y1="${padT}" x2="0" y2="${H - padB}" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3" style="display:none;" />
+          <text x="16" y="${(padT + plotH / 2).toFixed(1)}" transform="rotate(-90 16 ${(padT + plotH / 2).toFixed(1)})" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Concentration (mcg/mL)</text>
+          <text x="${W - padR - 4}" y="${H - padB - 6}" text-anchor="end" font-size="11.5" font-weight="700" fill="#334155">時間軸 (Time, hr)</text>
         </svg>`;
+      clearChartHover();
+    }
+
+    function onChartHover(evt) {
+      const d = State.lastChartData;
+      const svg = document.getElementById("multiDoseSVG");
+      if (!d || !svg) return;
+      const rect = svg.getBoundingClientRect();
+      const xSvg = ((evt.clientX - rect.left) / rect.width) * d.W;
+      const clampedX = Math.max(d.padL, Math.min(d.padL + d.plotW, xSvg));
+      const t = ((clampedX - d.padL) / d.plotW) * d.xMax;
+      const cPost = Core.sumC(t, d.pastEvents, d.kel, d.vd);
+      const cNew = t >= d.tSwitch ? (cPost + Core.sumC(t, d.newEvents, d.kel, d.vd)) : null;
+
+      const ch = document.getElementById("chartCrosshair");
+      if (ch) { ch.setAttribute("x1", clampedX.toFixed(1)); ch.setAttribute("x2", clampedX.toFixed(1)); ch.style.display = "block"; }
+      document.getElementById("roTime").textContent = `${t.toFixed(1)} hr`;
+      document.getElementById("roPost").textContent = `${cPost.toFixed(1)} mcg/mL`;
+      document.getElementById("roNew").textContent = cNew !== null ? `${cNew.toFixed(1)} mcg/mL` : "--";
+    }
+
+    function clearChartHover() {
+      const ch = document.getElementById("chartCrosshair");
+      if (ch) ch.style.display = "none";
+      document.getElementById("roTime").textContent = "--";
+      document.getElementById("roPost").textContent = "--";
+      document.getElementById("roNew").textContent = "--";
     }
 
     function recalcCustom(fromBtn = false) {
@@ -2320,14 +2980,162 @@
       const el = document.getElementById(`db-${lookup.severityKey}-${lookup.rowIdx}-${lookup.colIdx}`);
       if (el) el.classList.add("cell-active");
     }
+    function parseCSVText(csvText) {
+      const text = String(csvText || "").replace(/^\uFEFF/, "");
+      const rows = [];
+      let row = [], cell = "", inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        if (inQuotes) {
+          if (ch === '"') {
+            if (text[i + 1] === '"') { cell += '"'; i++; }
+            else { inQuotes = false; }
+          } else {
+            cell += ch;
+          }
+        } else {
+          if (ch === '"') { inQuotes = true; }
+          else if (ch === ",") { row.push(cell.trim()); cell = ""; }
+          else if (ch === "\r") {
+            if (text[i + 1] === "\n") i++;
+            row.push(cell.trim()); cell = "";
+            if (row.some((c) => c !== "")) rows.push(row);
+            row = [];
+          } else if (ch === "\n") {
+            row.push(cell.trim()); cell = "";
+            if (row.some((c) => c !== "")) rows.push(row);
+            row = [];
+          } else {
+            cell += ch;
+          }
+        }
+      }
+      if (cell.length > 0 || row.length > 0) {
+        row.push(cell.trim());
+        if (row.some((c) => c !== "")) rows.push(row);
+      }
+      if (rows.length < 23) throw new Error(`CSV 列數不足（僅 ${rows.length} 列，預期表頭＋22 資料列）`);
+
+      const header = rows[0];
+      if (header.length < 8) throw new Error(`CSV 欄數不足（僅 ${header.length} 欄，預期 8 欄）`);
+      const weights = header.slice(2, 8);
+      const sevRows = [], genRows = [];
+
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i];
+        if (r.length < 8) continue;
+        const ttype = r[0].trim().toLowerCase();
+        const crcl = r[1].trim();
+        const cells = r.slice(2, 8).map((c) => c.trim());
+        if (cells.some((c) => !c)) continue;
+        if (ttype === "severe") sevRows.push({ crcl, cells });
+        else if (ttype === "nonsevere") genRows.push({ crcl, cells });
+      }
+      if (sevRows.length !== 11 || genRows.length !== 11) {
+        throw new Error(`Severe/NonSevere 列數不符（Severe=${sevRows.length}, NonSevere=${genRows.length}，預期各 11 列）`);
+      }
+      return {
+        severe: { title: "表一：嚴重或深部感染 (Target trough 15-20 mcg/mL)", weights, rows: sevRows },
+        general: { title: "表二：一般感染 (Target trough 10-15 mcg/mL)", weights, rows: genRows }
+      };
+    }
+
+    function formatNowTimestamp() {
+      const d = new Date();
+      const pad = (n) => String(n).padStart(2, "0");
+      return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+    }
+
+    function updateDosingSourceUI() {
+      const banner = document.getElementById("dbSourceBanner");
+      const badge = document.getElementById("dbStatusBadge");
+      const auditBox = document.getElementById("dbAuditLogBox");
+      if (!banner || !badge) return;
+
+      if (DosingSourceState.mode === "live") {
+        banner.className = "alert-box alert-teal";
+        banner.innerHTML = `
+          <strong>✅ 即時公開查表同步成功（Google 試算表公開 CSV）</strong><br />
+          來源：<code>Google Sheets 公開發佈 CSV（Vancomycin_Dosing_Database）</code>｜載入時間：<strong class="mono">${DosingSourceState.loadedAt}</strong><br />
+          資料規模：Severe 11 列 × 6 欄 ＋ NonSevere 11 列 × 6 欄 ＝ <strong>132 格</strong>。試算表更新後重新開啟或點選「重新同步公開查表」即同步；<strong>只讀取查表、不傳送任何病人資料、不寫入 <code>localStorage</code></strong>。`;
+        badge.className = "badge b-emerald";
+        badge.textContent = `即時同步・132 格（${DosingSourceState.loadedAt.split(" ")[1]}）`;
+        if (auditBox) {
+          auditBox.className = "alert-box alert-teal";
+          auditBox.innerHTML = `目前使用 <strong>Google 試算表即時公開 CSV</strong>（載入時間：<span class="mono">${DosingSourceState.loadedAt}</span>），純單向唯讀同步、無 <code>localStorage</code> 寫入、不傳送任何病人資料。`;
+        }
+      } else if (DosingSourceState.mode === "offline") {
+        banner.className = "alert-box alert-amber";
+        banner.innerHTML = `
+          <strong>⚠️ 離線內嵌版（即時查表連線失敗，已自動回退至內嵌權威版 132 格）</strong><br />
+          回退原因：<code>${DosingSourceState.errorReason || "無法連線至公開試算表"}</code><br />
+          目前所有資料庫顯示與「初次給藥建議」MD 查表索引均使用內嵌權威版 <code>Vancomycin_Dosing_Database.csv</code>（132 格），臨床計算不受影響；網路恢復後可點「重新同步公開查表」。<strong>不寫入 <code>localStorage</code>、不傳送任何病人資料。</strong>`;
+        badge.className = "badge b-amber";
+        badge.textContent = "離線內嵌版・132 格";
+        if (auditBox) {
+          auditBox.className = "alert-box alert-amber";
+          auditBox.innerHTML = `目前為 <strong>離線內嵌版</strong>（即時同步失敗：${DosingSourceState.errorReason || "網路無法連線"}），已自動回退至內嵌權威版 132 格，無 <code>localStorage</code> 讀寫。`;
+        }
+      } else {
+        banner.className = "alert-box alert-blue";
+        badge.className = "badge b-slate";
+        badge.textContent = "同步公開查表中…";
+      }
+    }
+
+    async function loadLiveDosingTables(manualTrigger = false) {
+      const btn = document.getElementById("btnReloadLiveCSV");
+      if (btn) { btn.disabled = true; btn.textContent = "同步中…"; }
+      DosingSourceState.mode = "loading";
+      updateDosingSourceUI();
+
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 8000);
+      try {
+        const sep = LIVE_CSV_URL.includes("?") ? "&" : "?";
+        const resp = await fetch(`${LIVE_CSV_URL}${sep}_ts=${Date.now()}`, {
+          method: "GET",
+          cache: "no-store",
+          credentials: "omit",
+          signal: controller.signal
+        });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const csvText = await resp.text();
+        const parsed = parseCSVText(csvText);
+        DOSING_TABLES = parsed;
+        DosingSourceState.mode = "live";
+        DosingSourceState.loadedAt = formatNowTimestamp();
+        DosingSourceState.errorReason = "";
+        renderDatabaseTables();
+        updateDosingSourceUI();
+        syncAndRecalc();
+        if (manualTrigger) showToast("已同步最新 Google 試算表查表（132 格）");
+      } catch (err) {
+        DOSING_TABLES = JSON.parse(JSON.stringify(EMBEDDED_DOSING_TABLES));
+        DosingSourceState.mode = "offline";
+        DosingSourceState.loadedAt = null;
+        DosingSourceState.errorReason = err && err.name === "AbortError" ? "連線逾時（>8 秒）" : (err && err.message ? err.message : "網路或 CORS 無法讀取");
+        renderDatabaseTables();
+        updateDosingSourceUI();
+        syncAndRecalc();
+        if (manualTrigger) showToast("公開查表讀取失敗，已使用離線內嵌版");
+      } finally {
+        clearTimeout(timer);
+        if (btn) { btn.disabled = false; btn.textContent = "重新同步公開查表"; }
+      }
+    }
+
     function exportDosingCSV() {
-      const toLines = (t) => [t.title, ["CrCl (mL/min) \\ Weight", ...t.weights].join(","), ...t.rows.map((r) => [r.crcl, ...r.cells].join(","))];
-      const csv = "\uFEFF" + [...toLines(DOSING_TABLES.severe), "", ...toLines(DOSING_TABLES.general)].join("\n");
+      const esc = (v) => `"${String(v).replace(/"/g, '""')}"`;
+      const header = ["TableType", "CrCl_Range", ...DOSING_TABLES.severe.weights.map(esc)].join(",");
+      const sevLines = DOSING_TABLES.severe.rows.map((r) => ["Severe", esc(r.crcl), ...r.cells.map(esc)].join(","));
+      const genLines = DOSING_TABLES.general.rows.map((r) => ["NonSevere", esc(r.crcl), ...r.cells.map(esc)].join(","));
+      const csv = "\uFEFF" + [header, ...sevLines, ...genLines].join("\n");
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8;" }));
-      a.download = "dosing-tables-readonly.csv";
+      a.download = "Vancomycin_Dosing_Database_export.csv";
       a.click();
-      showToast("已匯出唯讀查表 CSV");
+      showToast("已匯出目前查表 CSV");
     }
 
     // ========================================================================
@@ -2335,21 +3143,21 @@
     // ========================================================================
     const EDU_DATA = {
       sec1: [
-        { title: "一室模式與基本藥動學式", tier: "原論文值 / 教科書標準", formula: "Kel = CL / Vd； t½ = 0.693 / Kel\nCpeak = [Dose×(1−e^(−Kel·Tinf))] / [Tinf·Vd·Kel·(1−e^(−Kel·Tau))]\nCtrough = Cpeak × e^(−Kel·(Tau−Tinf))； 穩態 AUC24 = Daily Dose / CL", plain: "將人體視為單一均勻分佈容積（Vd），以固定清除率（CL）呈一階排除，用來預測任意方案的波峰、波谷與 24 小時總暴露量。", source: "Rybak MJ et al., AJHP 2020; ClinCalc Vancomycin Calculator", pop: "一般成人靜脈給藥一室線性推導。", limit: "忽略給藥後 1–2 小時快速分佈相（α 相），因此輸注結束後 <1 小時不宜抽 Peak。", usage: "全系統穩態濃度與 AUC 的核心計算式，與 ClinCalc 完全對齊。", discuss: "為何穩態 AUC24 僅由「每日總劑量 ÷ CL」決定，與頻次無關？" },
-        { title: "四個族群先驗模型（Masich / Roberts / Adane / Buelga）", tier: "原論文值 + 網站文件值", formula: "① Masich 2020 (ICU+BMI≥30+BW>100): CL=3.23×(CrCl/40)^0.69；Vd=0.78 L/kg\n② Roberts 2011 (ICU+BMI<30): CL=4.58×CrCl(per 1.73m²)/100；Vd=1.53 L/kg\n③ Adane 2015 (非ICU+BMI>40+BW≥120): CL=6.54×CrCl(TBW)/125；Vd=0.51 L/kg\n④ Buelga 2005 (其餘): CL=CrCl×0.06×1.08；Vd=0.98 L/kg", plain: "在無實測血中濃度前，依重症與肥胖程度挑選最接近生理狀態的族群參數。", source: "Masich 2020 (n=53)、Roberts 2011 (n=206)、Adane 2015 (n=31)、Buelga 2005 (n=215)", pop: "涵蓋敗血症肥胖 ICU、一般 ICU、極重度肥胖非 ICU、一般住院成人。", limit: "ICU＋BMI≥30 但體重 ≤100 kg 會落入 Buelga（ClinCalc 盲區），系統明示不隱藏。", usage: "0 點估計與 1 點 Bayesian 先驗基準，並修正原碼 Vd 標籤與算式一致。", discuss: "為何 ICU 病人（Roberts）Vd 高達 1.53 L/kg，而極重度肥胖（Adane）僅 0.51 L/kg？" },
-        { title: "CrCl 前處理（Cockcroft-Gault、AdjBW、IDMS 校正與防呆）", tier: "原論文值 + 本 app 防呆擴充", formula: "AdjBW = IBW + 0.4×(TBW−IBW)；BSA = √(Ht×Wt/3600)\nBuelga (2010 年前)：SCr_conv = SCr_IDMS × 1.065 + 0.067\n本 app 防呆：SCr < 0.4 套用下限 0.4；≥65 歲不進位至 1.0 但提醒肌少症", plain: "依體型選用合適體重（過輕 ABW、肥胖 AdjBW、標準 IBW），並對 2010 年前模型做 IDMS 肌酸酐換算。", source: "Cockcroft-Gault 1976；ClinCalc 文件；本 app 防呆擴充", pop: "成人穩定腎功能族群。", limit: "AKI、透析與嚴重肌少症不適用穩定 CrCl 估算。", usage: "依選用模型自動代入對應 CrCl 版本並於查核區公開。", discuss: "為何 2020 年後不建議盲目將高齡低 SCr 一律進位到 1.0？" },
-        { title: "Bauer / Matzke 舊公式對照", tier: "原論文值 / 教科書來源", formula: "Bauer 2008: CL = (0.695×CrCl/TBW + 0.05)×TBW×0.06；Vd = 0.7 L/kg\nMatzke 1984: CL = (0.689×CrCl + 3.66)×0.06；Vd = CrCl>60 ? 0.72 : 0.89 L/kg", plain: "早期臨床藥學經典迴歸公式，供教學與歷史處方對照。", source: "Matzke et al., AAC 1984 (r=0.8807, n=56)；Bauer 2008 教科書", pop: "早期腎功能正常至不全受試者。", limit: "於重症與肥胖病人常低估 CL 或 Vd。", usage: "僅列於查核區並列對照，不取代四先驗偏好法。", discuss: "為何舊公式在相同 CrCl 下建議劑量常低於現代族群模型？" }
+        { title: "一室模式與基本藥動學式", tier: "原論文值 / 教科書標準", formula: "Kel = CL / Vd； t½ = 0.693 / Kel\nCpeak = [Dose×(1−e^(−Kel·Tinf))] / [Tinf·Vd·Kel·(1−e^(−Kel·Tau))]\nCtrough = Cpeak × e^(−Kel·(Tau−Tinf))； 穩態 AUC24 = Daily Dose / CL", plain: "將人體視為單一均勻分佈容積（Vd），以固定清除率（CL）呈一階排除，用來預測任意方案的波峰、波谷與 24 小時總暴露量。", source: "Rybak MJ et al., AJHP 2020; ClinCalc Vancomycin Calculator", pop: "一般成人靜脈給藥一室線性推導。", limit: "忽略給藥後 1–2 小時快速分佈相（α 相），因此輸注結束後 <1 小時不宜抽 Peak。", usage: "全系統穩態濃度與 AUC 的核心計算式，與 ClinCalc 完全對齊。", discuss: "為何穩態 AUC24 僅由「每日總劑量 ÷ CL」決定，與頻次無關？", answer: "答：穩態時每個間隔進入體內的藥量等於被清除的藥量，清除量 = CL × AUC（AUC 的定義就是濃度對時間積分，乘上 CL 即總清除量）。一天總清除量 = 每日總劑量，故 AUC24 = 每日劑量/CL。頻次（Q8/Q12/Q24）只改變曲線形狀——peak 高低、trough 深淺、波動幅度——不改變曲線下面積，前提是每日總量與 CL 不變。臨床含義：調頻次救不了 AUC 不足，要改每日總量；調頻次是為了控制 trough/peak 與給藥便利。" },
+        { title: "四個族群先驗模型（Masich / Roberts / Adane / Buelga）", tier: "原論文值 + 網站文件值", formula: "① Masich 2020 (ICU+BMI≥30+BW>100): CL=3.23×(CrCl/40)^0.69；Vd=0.78 L/kg\n② Roberts 2011 (ICU+BMI<30): CL=4.58×CrCl(per 1.73m²)/100；Vd=1.53 L/kg\n③ Adane 2015 (非ICU+BMI>40+BW≥120): CL=6.54×CrCl(TBW)/125；Vd=0.51 L/kg\n④ Buelga 2005 (其餘): CL=CrCl×0.06×1.08；Vd=0.98 L/kg", plain: "在無實測血中濃度前，依重症與肥胖程度挑選最接近生理狀態的族群參數。", source: "Masich 2020 (n=53)、Roberts 2011 (n=206)、Adane 2015 (n=31)、Buelga 2005 (n=215)", pop: "涵蓋敗血症肥胖 ICU、一般 ICU、極重度肥胖非 ICU、一般住院成人。", limit: "ICU＋BMI≥30 但體重 ≤100 kg 會落入 Buelga（ClinCalc 盲區），系統明示不隱藏。", usage: "0 點估計與 1 點 Bayesian 先驗基準，並修正原碼 Vd 標籤與算式一致。", discuss: "為何 ICU 病人（Roberts）Vd 高達 1.53 L/kg，而極重度肥胖（Adane）僅 0.51 L/kg？", answer: "答：兩個 Vd 的分母與生理不同。Roberts 的 ICU 病人有敗血症微血管滲漏、大量輸液、組織水腫，vancomycin 親水性藥物分布到擴大的細胞外液，Vd 真的變大。Adane 的 0.51 是「每公斤實際體重」——極重度肥胖者脂肪組織多、vancomycin 幾乎不進脂肪，總 Vd 雖大（0.51×130kg≈66L 與一般人相近），除以很大的實際體重後每公斤數值就小。教學重點：L/kg 必須看分母是哪種體重，跨模型比較要先換算成總 Vd（L）。" },
+        { title: "CrCl 前處理（Cockcroft-Gault、AdjBW、IDMS 校正與防呆）", tier: "原論文值 + 本 app 防呆擴充", formula: "AdjBW = IBW + 0.4×(TBW−IBW)；BSA = √(Ht×Wt/3600)\nBuelga (2010 年前)：SCr_conv = SCr_IDMS × 1.065 + 0.067\n本 app 防呆：SCr < 0.4 套用下限 0.4；≥65 歲不進位至 1.0 但提醒肌少症", plain: "依體型選用合適體重（過輕 ABW、肥胖 AdjBW、標準 IBW），並對 2010 年前模型做 IDMS 肌酸酐換算。", source: "Cockcroft-Gault 1976；ClinCalc 文件；本 app 防呆擴充", pop: "成人穩定腎功能族群。", limit: "AKI、透析與嚴重肌少症不適用穩定 CrCl 估算。", usage: "依選用模型自動代入對應 CrCl 版本並於查核區公開。", discuss: "為何 2020 年後不建議盲目將高齡低 SCr 一律進位到 1.0？", answer: "答：把 SCr 進位到 1.0 是早期經驗法則，會系統性低估 CrCl、導致劑量不足，尤其在肌肉量低但腎功能尚可的老人。現代證據顯示不進位、用實際 SCr 的 Cockcroft–Gault 預測較準；真正該警戒的是肌少症使 SCr 假性偏低，應以臨床判斷（營養、肌肉量、尿量、SCr 趨勢）或 cystatin C 輔助，而不是一律進位。本 app 只設 SCr 下限 0.4 防呆並跳高齡警示，不做 1.0 進位。" },
+        { title: "Bauer / Matzke 舊公式對照", tier: "原論文值 / 教科書來源", formula: "Bauer 2008: CL = (0.695×CrCl/TBW + 0.05)×TBW×0.06；Vd = 0.7 L/kg\nMatzke 1984: CL = (0.689×CrCl + 3.66)×0.06；Vd = CrCl>60 ? 0.72 : 0.89 L/kg", plain: "早期臨床藥學經典迴歸公式，供教學與歷史處方對照。", source: "Matzke et al., AAC 1984 (r=0.8807, n=56)；Bauer 2008 教科書", pop: "早期腎功能正常至不全受試者。", limit: "於重症與肥胖病人常低估 CL 或 Vd。", usage: "僅列於查核區並列對照，不取代四先驗偏好法。", discuss: "為何舊公式在相同 CrCl 下建議劑量常低於現代族群模型？", answer: "答：Bauer/Matzke 是 trough 時代的線性迴歸，係數來自舊檢驗法（非 IDMS、SCr 讀值偏高）與舊族群，估出的 vancomycin CL 約比現代族群模型低三成；CL 估低 → 為達同一 AUC 算出的每日劑量就低（或反過來，同劑量下舊公式預測 AUC 較高）。加上舊公式 Vd 固定/分段、無 ICU/肥胖分層。所以本 app 只把舊公式放查核區對照，不參與建議。" }
       ],
       sec2: [
-        { title: "單點 Bayesian MAP（Burton 1985 文獻標準式）", tier: "原論文值 + 綜述表整理值 (Adane)", formula: "CL = CLpop·e^(η_CL)；Vd = Vdpop·e^(η_Vd)；Var = (σprop·Cpred)² + σadd²\nOBJ = η_CL²/ωCL² + η_Vd²/ωVd² + (Cobs−Cpred)²/Var + ln(Var)", plain: "依族群變異（ω）與殘差誤差（σ）加權折衷「族群先驗」與「單點實測濃度」，找出最合理的個人化 CL 與 Vd。", source: "Burton et al., CPT 1985；Adane ω/σ 採 Nivia 2022 綜述表（BSV CL 26.7%、V 23.9%、σprop 18.9%）", pop: "通用一室 TDM 貝氏回饋目標函數。", limit: "ClinCalc 未公開其內部目標函數與 ω/σ；單點採血時 Vd 易向族群均值收縮（Shrinkage）。", usage: "1 點模式自動執行 13×9 粗網格＋4 起始點 Nelder-Mead，並內建 5 項 Poor Fit 信任度警示。", discuss: "只抽一個 Trough 時，為何 η_CL 變動幅度大而 η_Vd 幾乎接近 0？" },
-        { title: "雙點 Sawchuk-Zaske 一室反算", tier: "原論文值", formula: "Kel = ln(C1 / C2) / (t2 − t1)\nVd = [(Dose/Tinf)(1−e^(−Kel·Tinf))] / [Kel·(Cmax − Cmin·e^(−Kel·Tinf))]", plain: "利用同一給藥間隔內的兩個實測濃度直接反算個人專屬的排除速率與分佈容積，完全不依賴族群先驗。", source: "Sawchuk RJ, Zaske DE et al., CPT 1977;21(3):362-369 (n=60)", pop: "燒傷與重症成人個人化給藥。", limit: "對採血時間紀錄誤差極度敏感；Peak 須於輸注結束後 ≥1 小時採集。", usage: "2 點模式一律自動採用，不保留 Bayesian 開關。", discuss: "哪些極端生理病人最適合使用雙點 Sawchuk-Zaske 而非單點先驗？" }
+        { title: "單點 Bayesian MAP（Burton 1985 文獻標準式）", tier: "原論文值 + 綜述表整理值 (Adane)", formula: "CL = CLpop·e^(η_CL)；Vd = Vdpop·e^(η_Vd)；Var = (σprop·Cpred)² + σadd²\nOBJ = η_CL²/ωCL² + η_Vd²/ωVd² + (Cobs−Cpred)²/Var + ln(Var)", plain: "依族群變異（ω）與殘差誤差（σ）加權折衷「族群先驗」與「單點實測濃度」，找出最合理的個人化 CL 與 Vd。", source: "Burton et al., CPT 1985；Adane ω/σ 採 Nivia 2022 綜述表（BSV CL 26.7%、V 23.9%、σprop 18.9%）", pop: "通用一室 TDM 貝氏回饋目標函數。", limit: "ClinCalc 未公開其內部目標函數與 ω/σ；單點採血時 Vd 易向族群均值收縮（Shrinkage）。", usage: "1 點模式自動執行 13×9 粗網格＋4 起始點 Nelder-Mead，並內建 5 項 Poor Fit 信任度警示。", discuss: "只抽一個 Trough 時，為何 η_CL 變動幅度大而 η_Vd 幾乎接近 0？", answer: "答：Trough 濃度主要由清除速率決定（間隔末端剩多少，取決於 ke=CL/Vd 中 CL 的影響與時間累積），對 Vd 的敏感度低；單一數據點資訊量有限，Bayesian MAP 會把調整集中在最能解釋觀測值、且先驗變異允許的參數上，Vd 缺乏 peak 資訊佐證就被先驗「拉住」接近族群值（shrinkage）。要估個人 Vd 需要 peak 點，這也是雙點 Sawchuk-Zaske 的價值。" },
+        { title: "雙點 Sawchuk-Zaske 一室反算", tier: "原論文值", formula: "Kel = ln(C1 / C2) / (t2 − t1)\nVd = [(Dose/Tinf)(1−e^(−Kel·Tinf))] / [Kel·(Cmax − Cmin·e^(−Kel·Tinf))]", plain: "利用同一給藥間隔內的兩個實測濃度直接反算個人專屬的排除速率與分佈容積，完全不依賴族群先驗。", source: "Sawchuk RJ, Zaske DE et al., CPT 1977;21(3):362-369 (n=60)", pop: "燒傷與重症成人個人化給藥。", limit: "對採血時間紀錄誤差極度敏感；Peak 須於輸注結束後 ≥1 小時採集。", usage: "2 點模式一律自動採用，不保留 Bayesian 開關。", discuss: "哪些極端生理病人最適合使用雙點 Sawchuk-Zaske 而非單點先驗？", answer: "答：先驗模型族群與病人差異大者：重度水腫/燒傷、截肢、極端肥胖或消瘦、懷孕、腎功能快速變化、以及單點 Bayesian 出現 Poor Fit（|eta|/ω>2.5）者。雙點法不依賴族群先驗，用病人自己的 peak/trough 直接算 ke 與 Vd，代價是採血時間必須精確、且需同一間隔內兩點。" }
       ],
       sec3: [
-        { title: "AUC 雙法並列（每日劑量/CL 與 線性＋對數梯形法）", tier: "原論文值 / 2020 指引", formula: "法一：AUC24 = 每日總劑量 / CL\n法二：AUCinf = 0.5×(Ctrough+Cpeak)×Tinf；AUCelim = [(Cpeak−Ctrough)/ln(Cpeak/Ctrough)]×(Tau−Tinf)\nAUC24 = (AUCinf + AUCelim) × (24 / Tau)", plain: "如上方示意圖，輸注期以線性梯形估算、排除期沿指數曲線以對數梯形積分，與法一相互勾稽。", source: "Pai MP et al., Adv Drug Deliv Rev. 2014 (Fig.4–6)；Rybak et al., AJHP 2020", pop: "間歇靜脈輸注穩態與雙點實測面積。", limit: "輸注期線性梯形存在小幅未捕捉面積（Area not captured）；非穩態時雙法會出現偏差。", usage: "主畫面呈現法一，查核區並列雙法，差異 >5% 自動黃色提示。", discuss: "排除期若改用一般線性梯形而非對數梯形，會高估還是低估真實 AUC？" }
+        { title: "AUC 雙法並列（每日劑量/CL 與 線性＋對數梯形法）", tier: "原論文值 / 2020 指引", formula: "法一：AUC24 = 每日總劑量 / CL\n法二：AUCinf = 0.5×(Ctrough+Cpeak)×Tinf；AUCelim = [(Cpeak−Ctrough)/ln(Cpeak/Ctrough)]×(Tau−Tinf)\nAUC24 = (AUCinf + AUCelim) × (24 / Tau)", plain: "如上方示意圖，輸注期以線性梯形估算、排除期沿指數曲線以對數梯形積分，與法一相互勾稽。", source: "Pai MP et al., Adv Drug Deliv Rev. 2014 (Fig.4–6)；Rybak et al., AJHP 2020", pop: "間歇靜脈輸注穩態與雙點實測面積。", limit: "輸注期線性梯形存在小幅未捕捉面積（Area not captured）；非穩態時雙法會出現偏差。", usage: "主畫面呈現法一，查核區並列雙法，差異 >5% 自動黃色提示。", discuss: "排除期若改用一般線性梯形而非對數梯形，會高估還是低估真實 AUC？", answer: "答：高估。排除期濃度是指數衰減的凸曲線，兩點連直線（線性梯形上邊）會位在真實曲線之上，包住的面積偏大；對數梯形假設指數衰減，恰好貼合一室模式排除曲線。輸注期濃度上升段則相反，應用線性梯形。這就是 AUC 法二「線性＋對數」分段的原因。" }
       ],
       sec4: [
-        { title: "2020 ASHP/IDSA/PIDS/SIDP 指引與特殊族群限制", tier: "原論文值（國際共識指引）", formula: "主要目標：AUC24/MIC = 400–600（MIC 預設 1 mg/L 並標示假設）\nLoading Dose：25–30 mg/kg ABW（單次封頂 3,000 mg）；每日 > 4,000 mg 為獨立腎毒性因子", plain: "以 AUC/MIC 取代傳統單看 Trough 15–20，兼顧 MRSA 療效並降低 AKI 風險。", source: "Rybak MJ et al., AJHP 2020;77(11):835-864", pop: "成人嚴重 MRSA 感染；本 MVP 排除 <18 歲、懷孕、AKI、HD/CRRT。", limit: "特殊族群須轉臨床藥師人工評估（透析模組規劃於 Phase 2）。", usage: "作為全系統主目標與安全擋下規則依據。", discuss: "為何 Trough 12–14 mg/L 在許多病人已能達到 AUC24 ≥ 400？" },
-        { title: "頻次轉換排程銜接與高劑量雙門檻（本 app 擴充）", tier: "本 app 擴充（非文獻公式）", formula: "Δt 門檻：<4h 禁堆疊｜<0.5×新Tau 或 Cres>20 跳過｜>1.5×新Tau 且 Cres<10 空窗警示＋橋接次選\n高劑量 OR 雙門檻：>3,000/4,000 mg/day 或 >60/80 mg/kg/day (ABW)", plain: "以疊加原理估算對齊院內標準時間的殘餘濃度與首 24h AUC，並以軟性覆核卡提醒高劑量與瘦小體重暴露。", source: "本院臨床藥師實務定版規格（PRD §5–§6）", pop: "本院標準給藥時間（Q24 09、Q12 09/21、Q8 09/17/01、Q6 05/11/17/23）。", limit: "疊加模擬假設過渡期內腎功能維持穩定。", usage: "條件展開排程銜接卡，軟性提醒不硬擋、不自動降劑量。", discuss: "為何 45 kg 病人給 1000 mg Q8H（3000 mg/day）雖未超 3g，仍須以 66.7 mg/kg/day 觸發覆核？" }
+        { title: "2020 ASHP/IDSA/PIDS/SIDP 指引與特殊族群限制", tier: "原論文值（國際共識指引）", formula: "主要目標：AUC24/MIC = 400–600（MIC 預設 1 mg/L 並標示假設）\nLoading Dose：25–30 mg/kg ABW（單次封頂 3,000 mg）；每日 > 4,000 mg 為獨立腎毒性因子", plain: "以 AUC/MIC 取代傳統單看 Trough 15–20，兼顧 MRSA 療效並降低 AKI 風險。", source: "Rybak MJ et al., AJHP 2020;77(11):835-864", pop: "成人嚴重 MRSA 感染；本 MVP 排除 <18 歲、懷孕、AKI、HD/CRRT。", limit: "特殊族群須轉臨床藥師人工評估（透析模組規劃於 Phase 2）。", usage: "作為全系統主目標與安全擋下規則依據。", discuss: "為何 Trough 12–14 mg/L 在許多病人已能達到 AUC24 ≥ 400？", answer: "答：Trough 只是曲線最低點，AUC 是整段面積。半衰期較長、間隔較短（如 Q8H）的病人曲線平坦，trough 12 時平均濃度約 17–20，AUC24≈平均濃度×24≈400–480。舊目標 trough 15–20 是在 AUC 監測普及前用最低點當代理指標，實際常把 AUC 推到 600 以上、增加腎毒性。2020 指引改以 AUC/MIC 400–600 為主目標正是為了避免這種過度暴露。" },
+        { title: "頻次轉換排程銜接與高劑量雙門檻（本 app 擴充）", tier: "本 app 擴充（非文獻公式）", formula: "Δt 門檻：<4h 禁堆疊｜<0.5×新Tau 或 Cres>20 跳過｜>1.5×新Tau 且 Cres<10 空窗警示＋橋接次選\n高劑量 OR 雙門檻：>3,000/4,000 mg/day 或 >60/80 mg/kg/day (ABW)", plain: "以疊加原理估算對齊院內標準時間的殘餘濃度與首 24h AUC，並以軟性覆核卡提醒高劑量與瘦小體重暴露。", source: "本院臨床藥師實務定版規格（PRD §5–§6）", pop: "本院標準給藥時間（Q24 09、Q12 09/21、Q8 09/17/01、Q6 05/11/17/23）。", limit: "疊加模擬假設過渡期內腎功能維持穩定。", usage: "條件展開排程銜接卡，軟性提醒不硬擋、不自動降劑量。", discuss: "為何 45 kg 病人給 1000 mg Q8H（3000 mg/day）雖未超 3g，仍須以 66.7 mg/kg/day 觸發覆核？", answer: "答：腎毒性風險跟體型相對劑量有關，不只看絕對克數。45 kg 的 3000 mg 相當於 90 kg 病人的 6000 mg 的相對暴露；只看 mg/day 門檻會漏掉小體型病人的高相對劑量。所以本 app 用雙門檻 OR 邏輯（>3000 mg/day 或 >60 mg/kg/day 黃色、>4000 或 >80 橘色），任一觸發就提醒覆核，但不硬擋。" }
       ]
     };
 
@@ -2383,7 +3191,14 @@
             <div class="edu-cell"><b>④ 原始研究族群與樣本數</b>${c.pop}</div>
             <div class="edu-cell"><b>⑤ 適用條件與限制</b>${c.limit}</div>
             <div class="edu-cell"><b>⑥ 本 app 如何使用</b>${c.usage}</div>
-            <div class="edu-cell"><b>⑦ 教學討論點</b>${c.discuss}</div>
+            <div class="edu-discuss-toggle" role="button" tabindex="0" aria-expanded="false" onclick="toggleEduAnswer(this, event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleEduAnswer(this, event);}">
+              <div class="edu-discuss-head">
+                <span class="edu-discuss-label"><span class="edu-discuss-arrow">▸</span>⑦ 教學討論點</span>
+                <span class="edu-discuss-hint">點擊展開解答</span>
+              </div>
+              <div class="edu-discuss-q">${c.discuss}</div>
+              <div class="edu-answer-body hidden" onclick="event.stopPropagation()">${c.answer}</div>
+            </div>
           </div>
         </div>`;
       document.getElementById("eduSec1").innerHTML = EDU_DATA.sec1.map(cardHTML).join("");
@@ -2396,6 +3211,16 @@
           <button class="btn btn-outline" style="padding:3px 9px;font-size:0.75rem;flex-shrink:0;" onclick="navigator.clipboard.writeText(REFS[${i}]).then(()=>showToast('已複製文獻 ${i + 1}'))">複製</button>
         </div>`).join("");
     }
+    function toggleEduAnswer(el, evt) {
+      if (evt && evt.target && evt.target.closest(".edu-answer-body")) return;
+      const ans = el.querySelector(".edu-answer-body");
+      const hint = el.querySelector(".edu-discuss-hint");
+      if (!ans) return;
+      const willOpen = ans.classList.contains("hidden");
+      ans.classList.toggle("hidden", !willOpen);
+      el.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      if (hint) hint.textContent = willOpen ? "點擊收折解答" : "點擊展開解答";
+    }
     function copyAllRefs() { navigator.clipboard.writeText(REFS.join("\n")).then(() => showToast("已複製全部 13 筆參考文獻")); }
 
     // ========================================================================
@@ -2403,14 +3228,18 @@
     // ========================================================================
     function loadCasePreset(key) {
       const set = (id, v) => { document.getElementById(id).value = v; };
-      ["chkPregnant", "chkAKI", "chkHD", "chkCRRT", "pkForceTrans"].forEach((id) => { document.getElementById(id).checked = false; });
+      ["chkPregnant", "chkAKI", "chkHD", "chkCRRT", "pkForceTrans", "chkEnableWashout", "pkHadLD"].forEach((id) => { document.getElementById(id).checked = false; });
+      State.ssManualOverride = false;
+      setWashoutMode("auto", false);
+      set("pkTdmDoseNum", 3); set("pkNDoses", 5); set("woTargetConc", 10); set("woManualHours", 18);
+      document.getElementById("pkNDosesLabel").textContent = "5 劑";
       set("pkCrclOverride", ""); set("pkCustomVd", ""); set("pkModelSelect", "auto"); set("pkLastTime", ""); set("pkTargetNewTau", "auto");
       set("ptMic", 1); set("ptNephro", "unknown");
       State.hdAck = false; State.useBridge = false; State.hdReasons.clear(); State.hdCustomReason = "";
 
       if (key === "case1") { set("ptAge", 50); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 75); set("ptScr", 1.0); set("ptICU", "false"); set("initIndication", 0); }
       else if (key === "case2") { set("ptAge", 45); set("ptSex", "F"); set("ptHeight", 160); set("ptWeight", 130); set("ptScr", 0.9); set("ptICU", "false"); set("initIndication", 6); }
-      else if (key === "case3") { set("ptAge", 68); set("ptSex", "M"); set("ptHeight", 170); set("ptWeight", 70); set("ptScr", 1.4); set("ptICU", "true"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkC1", 22.5); set("pkT1", 11.5); set("pkType1", "trough"); setSampleMode(1); }
+      else if (key === "case3") { set("ptAge", 68); set("ptSex", "M"); set("ptHeight", 170); set("ptWeight", 70); set("ptScr", 1.4); set("ptICU", "true"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkC1", 22.5); set("pkT1", 11.5); set("pkType1", "trough"); set("pkTdmDoseNum", 4); setSampleMode(1); }
       else if (key === "case4") { set("ptAge", 60); set("ptSex", "M"); set("ptHeight", 172); set("ptWeight", 72); set("ptScr", 1.0); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkC1", 32); set("pkT1", 2); set("pkType1", "peak"); set("pkC2", 11); set("pkT2", 11.5); set("pkType2", "trough"); setSampleMode(2); }
       else if (key === "case6") { set("ptAge", 55); set("ptSex", "M"); set("ptHeight", 172); set("ptWeight", 75); set("ptScr", 1.1); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 8); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "12"); setSampleMode(0); }
       else if (key === "case7") { set("ptAge", 48); set("ptSex", "M"); set("ptHeight", 175); set("ptWeight", 80); set("ptScr", 0.8); set("ptICU", "false"); set("pkDose", 1000); set("pkTau", 12); set("pkTinf", 1); set("pkLastTime", "09:00"); set("pkTargetNewTau", "8"); setSampleMode(0); }
@@ -2442,6 +3271,7 @@
     renderEdu();
     updateHDReference();
     syncAndRecalc();
+    loadLiveDosingTables(false);
   </script>
 </body>
 </html>
