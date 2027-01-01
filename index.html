@@ -677,6 +677,116 @@
       line-height: 1.65;
       cursor: text;
     }
+
+    /* Batch 8: HD Measured Pre-HD Trough & 4-Tier Green Highlight Table */
+    .hd-measured-block {
+      text-align: center;
+      padding: 0.75rem 0.5rem 1.35rem;
+      border-bottom: 1px solid var(--slate-200);
+      margin-bottom: 1.25rem;
+    }
+    .hd-measured-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--slate-600);
+      margin-bottom: 0.35rem;
+    }
+    .hd-measured-val-row {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.4rem;
+    }
+    .hd-measured-num {
+      font-size: 2.7rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--blue-600);
+      letter-spacing: -0.5px;
+    }
+    .hd-measured-unit {
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--blue-600);
+    }
+    .hd-measured-note {
+      font-size: 0.8rem;
+      color: var(--slate-500);
+      margin-top: 0.35rem;
+    }
+    .hd-guideline-heading {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--slate-800);
+      margin: 0 0 0.7rem;
+    }
+    .hd-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--slate-200);
+      border-radius: 0.55rem;
+    }
+    table.hd-guideline-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.86rem;
+    }
+    table.hd-guideline-table th {
+      background: var(--slate-100);
+      color: var(--slate-600);
+      font-weight: 700;
+      padding: 0.7rem 1rem;
+      border: none;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    table.hd-guideline-table td {
+      padding: 0.85rem 1rem;
+      border: none;
+      border-bottom: 1px solid var(--slate-200);
+      background: #fff;
+      color: var(--slate-700);
+      line-height: 1.6;
+      transition: background 0.15s ease;
+    }
+    table.hd-guideline-table tr:last-child td { border-bottom: none; }
+    table.hd-guideline-table th:first-child,
+    table.hd-guideline-table td:first-child {
+      width: 28%;
+      min-width: 150px;
+      text-align: center;
+      white-space: nowrap;
+      border-left: 5px solid transparent;
+    }
+    table.hd-guideline-table td:first-child {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 700;
+      color: var(--slate-800);
+    }
+    table.hd-guideline-table tr.hd-tier-active td {
+      background: #e6f9ef;
+      color: #0f172a;
+    }
+    table.hd-guideline-table tr.hd-tier-active td:first-child {
+      border-left: 5px solid #10b981;
+      color: #047857;
+      font-weight: 800;
+    }
+    .hd-soap-btn-wrap {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+    .btn-hd-soap {
+      background: #1a2436;
+      color: #fff;
+      border-radius: 9999px;
+      padding: 0.82rem 2rem;
+      font-size: 0.94rem;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(15,23,42,0.18);
+    }
+    .btn-hd-soap:hover:not(:disabled) {
+      background: #27354d;
+      opacity: 1;
+    }
   </style>
 </head>
 <body>
@@ -1397,54 +1507,90 @@
          分頁 3：洗腎病患評估（保留原格式，依 PRD 擋下轉人工並標示 Phase 2）
          ==================================================================== -->
     <section id="tab-hd" class="space-y-6 hidden">
-      <div class="alert-box alert-rose">
-        <strong>⛔ Phase 2 規劃功能 — 現行 MVP 依 PRD 擋下轉人工評估</strong><br />
-        依本工具現行 MVP 規格，血液透析（HD）與連續性腎臟替代療法（CRRT）病人因透析膜通透率（High-flux vs Low-flux）、透析時間與反彈效應（Rebound）變異極大，<strong>禁止自動產出給藥決策，請轉由臨床藥師人工評估</strong>。以下保留原介面格式與四級分級對照表，僅供靜態教學與流程預覽參考。
-      </div>
-
+      <!-- 原則說明盒 -->
       <div class="card">
         <div class="card-hd">
           <span>洗腎病患（Intermittent HD）給藥評估原則</span>
-          <span class="badge b-amber">Phase 2（靜態參考）</span>
+          <span class="badge b-emerald">完整功能已啟用</span>
         </div>
         <div class="card-bd space-y-3">
           <div class="formula-hint-box">
-            <strong>核心原則：</strong>高通量透析（High-flux HD）單次透析可清除約 30–50% vancomycin，且透析後 3–6 小時會出現組織再分佈反彈（Rebound）。臨床常以「透析前血中濃度（Pre-HD trough）」作為補打劑量依據，並須由藥師結合透析頻率、殘餘腎功能與感染嚴重度人工判讀。
+            <strong>核心原則：</strong>間歇性血液透析（Intermittent HD）單次可清除約 30–50% vancomycin（依透析膜 High-flux / Low-flux 與時間而異），透析後可能發生組織再分佈反彈（Rebound）。本頁直接依抽血之<strong>實測透析前波谷濃度（Measured Pre-HD Trough）</strong>對應四級臨床指引進行分級與處置建議。
           </div>
-          <div class="input-row">
+
+          <div class="input-row" style="border-bottom:none;padding-bottom:0;">
             <div class="input-label-col">
-              <div class="input-label">透析前血中濃度（Pre-HD Trough，僅供對應四級表檢視）</div>
-              <div class="input-warning">本欄位不執行自動給藥決策（Phase 2 啟用）</div>
+              <div class="input-label">實測透析前波谷濃度 (<span class="abbr-tip" data-tip="Measured Pre-HD Trough：於本次血液透析開始前抽取之 vancomycin 血中谷濃度。">Measured Pre-HD Trough</span>)</div>
+              <div class="input-hint">直接以抽血實測濃度進行分級評估（預設 18.0 μg/mL）</div>
             </div>
             <div class="input-ctrl-col">
               <div class="input-group">
-                <input type="number" id="hdPreTrough" value="14.5" step="0.1" oninput="updateHDReference()" />
-                <span class="unit-badge">mcg/mL</span>
+                <input type="number" id="hdPreTrough" value="18.0" min="0" max="150" step="0.1" style="text-align:right;" oninput="updateHDReference()" />
+                <span class="unit-badge">μg/mL</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
+      <!-- 結果卡＋四級分級建議表＋複製 SOAP 膠囊鈕（對齊截圖原格式） -->
       <div class="card">
-        <div class="card-hd"><span>透析前濃度四級分級參考表（靜態對照）</span></div>
-        <div class="card-bd space-y-4">
-          <div class="result-hero hero-rose" id="hdRefHero"></div>
-          <div class="tbl-wrap">
-            <table>
-              <thead><tr><th>分級</th><th>Pre-HD 濃度區間</th><th>一般臨床參考方向（須人工覆核）</th><th>MVP 處置</th></tr></thead>
+        <div class="card-bd">
+          <div class="hd-measured-block">
+            <div class="hd-measured-title">實測透析前波谷濃度 (Measured Pre-HD Trough)</div>
+            <div class="hd-measured-val-row">
+              <span class="hd-measured-num mono" id="hdBigVal">18.0</span>
+              <span class="hd-measured-unit">μg/mL</span>
+            </div>
+            <div class="hd-measured-note">(直接以抽血實測濃度進行分級評估)</div>
+          </div>
+
+          <div class="hd-guideline-heading">實測波谷濃度分級建議 (Clinical Dosing Guideline)</div>
+          <div class="hd-table-wrap">
+            <table class="hd-guideline-table">
+              <thead>
+                <tr>
+                  <th>實測透析前波谷濃度</th>
+                  <th>臨床指引與劑量處置建議</th>
+                </tr>
+              </thead>
               <tbody id="hdTierBody">
-                <tr data-tier="0"><td><strong>第一級（偏低）</strong></td><td class="mono">&lt; 10 mcg/mL</td><td>暴露不足風險高，常需評估補足劑量（如 1000 mg）</td><td><span class="badge b-rose">轉人工評估</span></td></tr>
-                <tr data-tier="1"><td><strong>第二級（偏低至中）</strong></td><td class="mono">10 – 15 mcg/mL</td><td>一般感染或可接受，嚴重感染常需評估補充劑量（如 500–750 mg）</td><td><span class="badge b-rose">轉人工評估</span></td></tr>
-                <tr data-tier="2"><td><strong>第三級（目標區間）</strong></td><td class="mono">15 – 20 mcg/mL</td><td>多數嚴重感染目標範圍，依透析膜清除率評估是否維持原劑量</td><td><span class="badge b-rose">轉人工評估</span></td></tr>
-                <tr data-tier="3"><td><strong>第四級（偏高）</strong></td><td class="mono">&gt; 20 mcg/mL</td><td>蓄積與毒性風險增加，通常評估暫停本次給藥並於下次透析前重測</td><td><span class="badge b-rose">轉人工評估</span></td></tr>
+                <tr data-tier="0">
+                  <td>&lt; 15 μg/mL</td>
+                  <td>濃度過低。建議於透析後追加/提高劑量 250 ~ 500 mg。更改劑量後，建議維持給予 3 劑以上，再進行抽血追蹤。</td>
+                </tr>
+                <tr data-tier="1">
+                  <td>15 to 20 μg/mL</td>
+                  <td>完美達標。建議維持原有之給藥頻次與劑量，並定期常規追蹤。</td>
+                </tr>
+                <tr data-tier="2">
+                  <td>21 to 30 μg/mL</td>
+                  <td>稍嫌過高。建議調降給藥劑量約 250 ~ 500 mg。更改劑量後，建議維持給予 3 劑以上，再進行抽血追蹤。</td>
+                </tr>
+                <tr data-tier="3">
+                  <td>&gt; 30 μg/mL</td>
+                  <td>嚴重蓄積！建議暫停給藥或再次透析，待濃度降至安全範圍後，降低後續劑量 500~1000 mg。新劑量建議維持 3 劑以上再行抽血。</td>
+                </tr>
               </tbody>
             </table>
           </div>
-          <div style="text-align:center;margin-top:0.75rem;">
-            <button class="btn btn-slate btn-capsule" onclick="copyText('soapHDPre', '已複製洗腎轉人工評估 SOAP')">複製洗腎評估 SOAP（轉人工註記）</button>
+
+          <div class="hd-soap-btn-wrap">
+            <button type="button" class="btn btn-hd-soap" onclick="copyText('soapHDPre', '已複製洗腎評估 SOAP 紀錄')">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                <line x1="9" y1="12" x2="15" y2="12"></line>
+                <line x1="9" y1="16" x2="13" y2="16"></line>
+              </svg>
+              <span>複製洗腎評估 SOAP 紀錄</span>
+            </button>
           </div>
-          <pre class="soap-pre mono" id="soapHDPre"></pre>
+
+          <details style="margin-top:1.1rem;">
+            <summary>檢視洗腎評估 SOAP 純文字內容</summary>
+            <pre class="soap-pre mono" id="soapHDPre"></pre>
+          </details>
         </div>
       </div>
     </section>
@@ -1624,7 +1770,7 @@
       <div class="card-bd space-y-3" style="font-size:0.85rem;">
         <div><strong>1. 初次給藥建議（預設）：</strong>輸入病人基本特徵與感染分類（可用規則引擎輔助），立即取得 Loading/Maintenance Dose、AUC/MIC 與查表對照，支援連續輸注與肥胖提醒。</div>
         <div><strong>2. 非洗腎病人評估：</strong>切換 0 點（先驗）、1 點（Burton Bayesian MAP）、2 點（Sawchuk-Zaske），檢視停藥廓清、動態 PK 曲線、推薦方案比對表與頻次轉換銜接。</div>
-        <div><strong>3. 洗腎病患評估：</strong>依現行 MVP 規則轉人工評估（Phase 2 啟用），保留四級分級對照表供靜態參考。</div>
+        <div><strong>3. 洗腎病患評估：</strong>輸入實測透析前波谷濃度（Measured Pre-HD Trough），即時高亮四級臨床指引並一鍵複製 SOAP 紀錄。</div>
         <div><strong>4. 資料庫維護：</strong>第一版唯讀呈現最終定版 <code>Vancomycin_Dosing_Database.csv</code>（132 格），不寫入 <code>localStorage</code>。</div>
         <div><strong>5. 說明與公式：</strong>完整教學卡、Pai et al. 比例梯形法 SVG 圖與 13 筆可複製文獻。</div>
         <div style="text-align:right;margin-top:0.5rem;">
@@ -2922,36 +3068,88 @@
     }
 
     // ========================================================================
-    // 6. 分頁 3：洗腎靜態參考與 SOAP
+    // 6. 分頁 3：洗腎病患評估（實測透析前波谷濃度四級分級與 SOAP）
     // ========================================================================
+    const HD_TIERS = [
+      {
+        range: "< 15 μg/mL",
+        status: "濃度過低",
+        advice: "濃度過低。建議於透析後追加/提高劑量 250 ~ 500 mg。更改劑量後，建議維持給予 3 劑以上，再進行抽血追蹤。"
+      },
+      {
+        range: "15 to 20 μg/mL",
+        status: "完美達標",
+        advice: "完美達標。建議維持原有之給藥頻次與劑量，並定期常規追蹤。"
+      },
+      {
+        range: "21 to 30 μg/mL",
+        status: "稍嫌過高",
+        advice: "稍嫌過高。建議調降給藥劑量約 250 ~ 500 mg。更改劑量後，建議維持給予 3 劑以上，再進行抽血追蹤。"
+      },
+      {
+        range: "> 30 μg/mL",
+        status: "嚴重蓄積！",
+        advice: "嚴重蓄積！建議暫停給藥或再次透析，待濃度降至安全範圍後，降低後續劑量 500~1000 mg。新劑量建議維持 3 劑以上再行抽血。"
+      }
+    ];
+
+    function classifyHDTrough(val) {
+      if (val === null || !Number.isFinite(val) || val < 0) return -1;
+      if (val < 15) return 0;      // < 15 μg/mL
+      if (val <= 20) return 1;     // 15 ~ 20 μg/mL (含邊界 15、20)
+      if (val <= 30) return 2;     // > 20 ~ 30 μg/mL (含邊界 21、30，消除 20~21 小數空窗)
+      return 3;                    // > 30 μg/mL (含 31+)
+    }
+
     function updateHDReference() {
       const val = getNum("hdPreTrough");
-      let tier = 0, txt = "偏低（< 10 mcg/mL）";
-      if (val !== null) {
-        if (val < 10) { tier = 0; txt = "第一級：偏低（< 10 mcg/mL）"; }
-        else if (val < 15) { tier = 1; txt = "第二級：10 – 15 mcg/mL"; }
-        else if (val <= 20) { tier = 2; txt = "第三級：15 – 20 mcg/mL"; }
-        else { tier = 3; txt = "第四級：偏高（> 20 mcg/mL）"; }
+      const tier = classifyHDTrough(val);
+      const validVal = tier >= 0;
+
+      document.getElementById("hdBigVal").textContent = validVal ? val.toFixed(1) : "--";
+      document.querySelectorAll("#hdTierBody tr").forEach((tr) => {
+        tr.classList.toggle("hd-tier-active", validVal && parseInt(tr.dataset.tier, 10) === tier);
+      });
+
+      if (!validVal) {
+        document.getElementById("soapHDPre").textContent = [
+          "【Vancomycin 洗腎病患評估紀錄】",
+          "",
+          "S:",
+          "- 病患接受間歇性血液透析（Hemodialysis, HD），以實測透析前波谷濃度（Measured Pre-HD Trough）進行評估",
+          "",
+          "O:",
+          "- 實測透析前波谷濃度（Measured Pre-HD Trough）：尚未輸入有效數值（請輸入 ≥ 0 之 μg/mL 數值）",
+          "",
+          "A:",
+          "- 分級結果：資料不足，無法評估",
+          "",
+          "P:",
+          "- 請輸入實測透析前波谷濃度後，再依四級臨床指引評估 vancomycin 處置方案"
+        ].join("\n");
+        return;
       }
-      document.querySelectorAll("#hdTierBody tr").forEach((tr) => tr.classList.toggle("hit-row", parseInt(tr.dataset.tier, 10) === tier));
-      document.getElementById("hdRefHero").innerHTML = `
-        <div class="hero-label">現行 MVP 狀態：洗腎分頁擋下轉人工評估（Phase 2 啟用）</div>
-        <div class="hero-big text-rose" style="font-size:1.55rem;">請轉臨床藥師人工評估</div>
-        <div style="font-size:0.82rem;color:var(--slate-700);">輸入之 Pre-HD 濃度（${val !== null ? val : "--"} mcg/mL）僅供靜態對照：${txt}</div>`;
+
+      const info = HD_TIERS[tier];
+      const decimalNote = (val > 20 && val < 21)
+        ? "（註：實測值介於 20–21 之間，採連續區間 >20 至 ≤30 μg/mL 歸入第 3 級）"
+        : "";
+
       document.getElementById("soapHDPre").textContent = [
-        "【Vancomycin 洗腎病患評估（轉人工評估）】",
+        "【Vancomycin 洗腎病患評估紀錄】",
         "",
         "S:",
-        "- 病患接受間歇性血液透析（HD），依現行系統 MVP 規範轉由臨床藥師人工評估",
+        "- 病患接受間歇性血液透析（Hemodialysis, HD），以實測透析前波谷濃度（Measured Pre-HD Trough）進行評估",
         "",
         "O:",
-        `- 透析前血中濃度（Pre-HD trough）：${val !== null ? val + " mcg/mL" : "未輸入"}（靜態分級對照：${txt}）`,
+        `- 實測透析前波谷濃度（Measured Pre-HD Trough）：${val.toFixed(1)} μg/mL（直接以抽血實測濃度進行分級評估）`,
         "",
         "A:",
-        "- 血液透析清除率受透析膜通透率（High-flux vs Low-flux）、透析時數與反彈效應影響，不採自動化一室模型推估",
+        `- 分級結果：${info.range}（${info.status}）${decimalNote}`,
         "",
         "P:",
-        "- 請由臨床藥師結合院內透析給藥規範、殘餘腎功能與感染嚴重度人工決定補打劑量與下次透析前採血時機"
+        `- vancomycin 臨床指引與劑量處置建議：${info.advice}`,
+        " * 評估說明：請併同考量感染嚴重度、透析膜通透率（High-flux vs Low-flux）、透析時數與臨床反應。"
       ].join("\n");
     }
 
